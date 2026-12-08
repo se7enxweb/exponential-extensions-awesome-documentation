@@ -1,0 +1,333 @@
+{
+ "accounts": [
+  {
+   "login": "se7enxweb",
+   "detailed": true,
+   "about": "The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive."
+  },
+  {
+   "login": "ezpublishlegacyprojects",
+   "about": "Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days."
+  },
+  {
+   "login": "ezpublishlegacy",
+   "about": "Archive of Exponential legacy extensions and libraries kept by 7x."
+  },
+  {
+   "login": "brookinsconsulting",
+   "about": "Brookins Consulting, the company 7x grew out of: extensions, tools and solutions from many years of Exponential work."
+  },
+  {
+   "login": "ezecosystem",
+   "about": "Archive of the wider Exponential ecosystem: bundles, tools and community projects."
+  },
+  {
+   "login": "exponentialcms",
+   "about": "Organization of the Exponential project."
+  },
+  {
+   "login": "7xWeb",
+   "about": "Organization of 7x."
+  },
+  {
+   "login": "exponentialcommunity",
+   "about": "Organization of the Exponential community."
+  }
+ ],
+ "never_list": "^alpha[.-]|\\balpha\\.[a-z0-9-]+\\.",
+ "upstream_names": "bundle|ezplatform|ibexa|^layouts-|^content-browser|symfony|^platform|^admin-ui|-kernel$|^netgen-|^media-site|^site-|^ng[a-z]*-bundle|^rest$|^user$|^core|^search$|^solr$|^http-cache$|^graphql|^openapi|^rector|^messenger|^design-|^fieldtype-|^standard-design$|^system-info$|^i18n$|^diff$|^flysystem$|^twig$|^twig-|^polyfill|^php-parser$|^composer|^doctrine|^nusoap$|^adminneo$",
+ "extension_words": "e[zZ] ?publish|exponential|\\bextension\\b|legacy|datatype|template operator|ezjscore|\\bez[a-z]",
+ "fallback": "ext-content",
+ "fallback_other": "libraries",
+ "intro": "> A curated list of the Exponential CMS repositories, extensions and tools of 7x: the kernel, Exponential Layouts, Velocity, SDKs, extensions by area, installers and the upstream projects 7x keeps alive.",
+ "intro2": "Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every repository of every 7x account on one outline.",
+ "legend_intro": "The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated`, else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.",
+ "whole_list_intro": "The [whole list](WHOLE_LIST.md) shows every public repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.",
+ "parent_summaries": {
+  "Extensions": "Extensions add features to an Exponential installation: datatypes, workflows, template operators, modules and designs. They install with Composer, from the App Store in the admin, or as a package. The sections below group them by area.",
+  "Forks of upstream projects": "7x keeps forks of the projects Exponential builds on or grew next to, so that installations keep working when the original stops: Symfony bundles of the platform line, libraries and frameworks. They follow their upstream and carry 7x fixes where needed."
+ },
+ "readme_order": [
+  "kernel",
+  "layouts",
+  "velocity",
+  "sdk",
+  "installers",
+  "docs",
+  "site-packages",
+  "ext-content",
+  "ext-admin",
+  "ext-commerce",
+  "ext-newsletter",
+  "ext-security",
+  "ext-search",
+  "ext-ai",
+  "ext-themes",
+  "ext-dev",
+  "platform-bundles",
+  "libraries"
+ ],
+ "categories": [
+  {
+   "id": "docs",
+   "title": "Documentation and community",
+   "fork": false,
+   "names": [
+    "^doc\\.",
+    "\\.exponential\\.earth$",
+    "^Book-",
+    "^exponential-community$",
+    "^exp_doc$",
+    "demo-site-static$",
+    "^deprecated\\.",
+    "^\\.github$",
+    "^mirror\\."
+   ],
+   "summary": "The documentation sites, books, the project portals and community repositories. Start with the manuals at doc.exponential.earth and the packages shared by the community at share.exponential.earth."
+  },
+  {
+   "id": "layouts",
+   "title": "Exponential Layouts",
+   "names": [
+    "^explayouts",
+    "^expsite_",
+    "^expquery_translator$"
+   ],
+   "summary": "Exponential Layouts is the visual page builder of Exponential: layouts, zones, blocks and mapping rules, edited in a modern admin app and rendered by the kernel. These repositories are the engine, its admin UI and API, the content browser, the standard blocks, the query handlers and the site API it builds on."
+  },
+  {
+   "id": "sdk",
+   "title": "SDKs and npm packages",
+   "names": [
+    "^exponentialcms-",
+    "^create-exponentialcms",
+    "^exponential-editor-assets$"
+   ],
+   "summary": "TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, a query builder, rich text, forms, commerce, live updates and integrations for React, Vue, Svelte, Angular, Next.js, Nuxt, Astro, mobile and desktop frameworks. Published on npm under `@exponentialcms`; scaffold a new app with `create-exponentialcms`."
+  },
+  {
+   "id": "velocity",
+   "title": "Velocity and servers",
+   "names": [
+    "velocity",
+    "qbix",
+    "frankenphp",
+    "roadrunner",
+    "swoole",
+    "^llproxy",
+    "^vcc$"
+   ],
+   "summary": "Velocity (vc) is the persistent PHP application server of Exponential: pre-warmed workers, a response cache and an Apache-style configuration tree. These repositories hold Velocity and the server pieces around it."
+  },
+  {
+   "id": "kernel",
+   "title": "Kernel and distributions",
+   "names": [
+    "^exponential$",
+    "^exponential-(kernel|lib|platform|starter|basic-platform|php-floor)",
+    "^cjw-exponential-(platform|media)",
+    "^exponentialbasicplatformlaravel$",
+    "^prime$",
+    "^ezpublish(-legacy)?$",
+    "^ezpublish-legacy-(kernel|lib)"
+   ],
+   "summary": "The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, the Platform lines (Legacy, Nexus, DXP) and their starters. Install the kernel with Composer or with the one-command installer."
+  },
+  {
+   "id": "installers",
+   "title": "Installers and tooling",
+   "names": [
+    "installer",
+    "^xne$",
+    "satis",
+    "^flex",
+    "recipes$",
+    "code-style",
+    "git-hooks",
+    "post-install",
+    "^exp_package_registry$",
+    "^exp_app_(store|market)$",
+    "^sdc_pusher$",
+    "^ezupdate$",
+    "static-(site|publish)",
+    "^exp_code$",
+    "^ezplatform-code-style$",
+    "composer-.*plugin"
+   ],
+   "summary": "Tools to install, upgrade and run Exponential: the one-command installer, Composer installers and plugins, the App Store and package registry, xne for verified upgrades, static site publishing and the in-browser developer workbench."
+  },
+  {
+   "id": "platform-bundles",
+   "title": "Platform, Ibexa and Netgen bundles",
+   "parent": "Forks of upstream projects",
+   "fork": true,
+   "names": [
+    "bundle",
+    "ezplatform",
+    "ibexa",
+    "^layouts-",
+    "^content-browser",
+    "^platform",
+    "^admin-ui",
+    "-kernel$",
+    "^netgen-",
+    "^media-site",
+    "^site-",
+    "^rest$",
+    "^user$",
+    "^core",
+    "^search$",
+    "^solr$",
+    "^http-cache$",
+    "^graphql",
+    "^openapi",
+    "^design-",
+    "^fieldtype-",
+    "^standard-design$",
+    "^system-info$",
+    "^i18n$",
+    "^ezpublish-(community|tools)",
+    "^Netgen",
+    "^NovaeZ",
+    "^Ez[A-Z]",
+    "^Cjw[A-Z]",
+    "^Eab[A-Z]",
+    "^AlmaviaCX",
+    "^Edgar",
+    "^ezmigration",
+    "^query-translator",
+    "^repository-forms$",
+    "^content-forms$",
+    "^LegacyBridge$",
+    "^legacy-bridge$"
+   ],
+   "parents": "^(ibexa|ezsystems|netgen|netgen-layouts|Novactive|kaliop-uk|lolautruche|code-rhapsodie|KeyteqLabs|Keyteq|FriendsOfSymfony|sensiolabs|KnpLabs|platformsh|arfaram|eab-dev|Open-Wide|bdunogier|tutei|emodric|heliopsis|dspe)$",
+   "summary": "Forks of the Symfony bundles of the Exponential Platform line (eZ Platform, Ibexa) and of Netgen, Novactive, Kaliop, Open Wide and other vendors, kept installable for the Platform distributions.",
+   "detailed": false,
+   "not_extension": true
+  },
+  {
+   "id": "site-packages",
+   "title": "Site packages and site projects",
+   "parent": "Extensions",
+   "extension": true,
+   "names": [
+    "-ezpackage$",
+    "_site$",
+    "^clone\\.",
+    "digg",
+    "hackernews",
+    "sitepackage",
+    "^ezwebin$",
+    "^ezdemo$"
+   ],
+   "words": "site (installer )?packages?|package for (the )?site",
+   "summary": "Site packages install a complete site with content classes, content and design through the setup wizard or the installer, and site projects are complete sites built on Exponential."
+  },
+  {
+   "id": "ext-ai",
+   "title": "AI and MCP",
+   "parent": "Extensions",
+   "extension": true,
+   "names": [
+    "^tron$",
+    "^expai",
+    "mcp"
+   ],
+   "words": "\\bmcp\\b|\\bllm|openai|chatgpt|artificial intelligence|\\bai[- ](powered|assist|content|agent)",
+   "summary": "Exponential Intelligence: AI content creation in the editor and Exponential Tron, the open MCP server that lets AI agents read and work with an Exponential site."
+  },
+  {
+   "id": "ext-themes",
+   "title": "Themes and designs",
+   "parent": "Extensions",
+   "extension": true,
+   "names": [
+    "theme",
+    "bootstrap",
+    "^cjw_tmv$",
+    "design$",
+    "_design",
+    "skin"
+   ],
+   "words": "\\btheme|\\bbootstrap|\\bskin|responsive design|design extension|site design|admin design",
+   "summary": "Front-end and admin designs: the media, simple and React themes, the classic and responsive admin designs, Bootstrap integrations and design extensions."
+  },
+  {
+   "id": "ext-commerce",
+   "title": "Commerce",
+   "parent": "Extensions",
+   "extension": true,
+   "words": "shop|payment|paypal|stripe|paystack|e-?commerce|basket|\\bcart\\b|\\border|price|invoice|coupon|\\bvat\\b|currency|authorize\\.net|ezauthorize|xrowecommerce|checkout|sylius|product",
+   "summary": "The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net and more, with prices, VAT, discounts, orders and product catalogs."
+  },
+  {
+   "id": "ext-newsletter",
+   "title": "Newsletter and mail",
+   "parent": "Extensions",
+   "extension": true,
+   "words": "newsletter|\\bmail|smtp|notification|subscri|mailchimp|mailing",
+   "summary": "Newsletters, mailing lists, notifications and mail transport for Exponential sites, led by the CJW Newsletter."
+  },
+  {
+   "id": "ext-security",
+   "title": "Security and users",
+   "parent": "Extensions",
+   "extension": true,
+   "words": "secur|captcha|2fa|two-factor|totp|\\bauth|login|password|ldap|\\bsso\\b|oauth|openid|shield|spam|firewall|permission|\\brole|\\buser|session|registration|account|privacy|gdpr|cookie",
+   "summary": "Login, two-factor authentication, single sign-on, captchas, spam protection, the request shield firewall, permissions and user management."
+  },
+  {
+   "id": "ext-search",
+   "title": "Search and SEO",
+   "parent": "Extensions",
+   "extension": true,
+   "words": "search|solr|ezfind|elastic|sitemap|\\bseo\\b|meta ?data|metatag|robots|google analytics|statistics|\\brss\\b|feed",
+   "summary": "Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: everything that helps visitors and search engines find content."
+  },
+  {
+   "id": "ext-admin",
+   "title": "Admin UI and editing",
+   "parent": "Extensions",
+   "extension": true,
+   "names": [
+    "^exp_adminui$",
+    "^expui$",
+    "^expwt$",
+    "^ezoe",
+    "^exp_oe_",
+    "^ezwt$",
+    "admin"
+   ],
+   "words": "\\badmin|toolbar|online editor|\\beditor|tinymce|wysiwyg|ckeditor|fckeditor|dashboard|backend|\\bui\\b|interface|drag|upload",
+   "summary": "The admin interface and editing tools: the admin UI port, the website toolbar, online editors (TinyMCE, Tiptap), uploaders, dashboards and editorial helpers."
+  },
+  {
+   "id": "ext-dev",
+   "title": "Developer, API and performance",
+   "parent": "Extensions",
+   "extension": true,
+   "words": "cache|valkey|redis|memcache|debug|\\bcli\\b|command line|script|cron|queue|\\bapi\\b|rest|soap|graphql|json|\\blog|monitor|profil|database|\\bdb\\b|mysql|postgres|oracle|sqlite|mongo|cluster|performance|\\bsmarty\\b|twig|template operator|operator|developer|\\bgit\\b|deploy|migration|import|export|sync",
+   "summary": "APIs, template operators, caching backends, database drivers, job queues, import and export, command line tools and other building blocks for developers."
+  },
+  {
+   "id": "ext-content",
+   "title": "Content, datatypes and workflows",
+   "parent": "Extensions",
+   "extension": true,
+   "summary": "Datatypes, content classes, workflows, relations, media, forms, calendars, comments and the many other extensions that shape what editors can create and how it is published."
+  },
+  {
+   "id": "libraries",
+   "title": "Libraries and frameworks",
+   "parent": "Forks of upstream projects",
+   "summary": "Forks of the libraries and frameworks Exponential depends on or works next to: Symfony components, Zeta (expcomponents), Twig, Flysystem, database tools and other PHP and JavaScript projects.",
+   "detailed": false,
+   "not_extension": true
+  }
+ ],
+ "default_sources": [
+  "https://raw.githubusercontent.com/se7enxweb/exponential/HEAD/composer.json",
+  "https://raw.githubusercontent.com/se7enxweb/exponential-php-floor/HEAD/composer.json"
+ ]
+}

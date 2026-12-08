@@ -1,0 +1,41 @@
+{
+ "accounts": {
+  "7xWeb": 0,
+  "brookinsconsulting": 354,
+  "exponentialcms": 0,
+  "exponentialcommunity": 0,
+  "ezecosystem": 234,
+  "ezpublishlegacy": 799,
+  "ezpublishlegacyprojects": 987,
+  "se7enxweb": 1095
+ },
+ "built": "2026-12-08",
+ "primary_by_category": {
+  "AI and MCP": 2,
+  "Admin UI and editing": 36,
+  "Commerce": 23,
+  "Content, datatypes and workflows": 206,
+  "Developer, API and performance": 78,
+  "Documentation and community": 14,
+  "Exponential Layouts": 18,
+  "Installers and tooling": 31,
+  "Kernel and distributions": 23,
+  "Libraries and frameworks": 111,
+  "Newsletter and mail": 13,
+  "Platform, Ibexa and Netgen bundles": 394,
+  "SDKs and npm packages": 41,
+  "Search and SEO": 35,
+  "Security and users": 38,
+  "Site packages and site projects": 13,
+  "Themes and designs": 18,
+  "Velocity and servers": 1
+ },
+ "primary_by_status": {
+  "approved": 191,
+  "community": 130,
+  "default": 94,
+  "deprecated": 36,
+  "pending": 659,
+  "supported": 79
+ }
+}
