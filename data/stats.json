@@ -1,41 +1,49 @@
 {
  "accounts": {
   "7xWeb": 0,
-  "brookinsconsulting": 354,
+  "brookinsconsulting": 236,
   "exponentialcms": 0,
   "exponentialcommunity": 0,
-  "ezecosystem": 234,
-  "ezpublishlegacy": 799,
+  "ezecosystem": 10,
+  "ezpublishlegacy": 653,
   "ezpublishlegacyprojects": 987,
-  "se7enxweb": 1095
+  "se7enxweb": 645
+ },
+ "ambiguous": {
+  "strong": 0,
+  "weak": 167
  },
  "built": "2026-12-08",
+ "lists": {
+  "exponential": 2531,
+  "none": 61,
+  "platform": 878
+ },
  "primary_by_category": {
   "AI and MCP": 2,
-  "Admin UI and editing": 36,
+  "Admin UI and editing": 38,
   "Commerce": 23,
-  "Content, datatypes and workflows": 206,
-  "Developer, API and performance": 78,
+  "Content, datatypes and workflows": 226,
+  "Developer, API and performance": 80,
   "Documentation and community": 14,
   "Exponential Layouts": 18,
-  "Installers and tooling": 31,
-  "Kernel and distributions": 23,
-  "Libraries and frameworks": 111,
+  "Installers and tooling": 16,
+  "Kernel and distributions": 7,
+  "Libraries": 56,
   "Newsletter and mail": 13,
-  "Platform, Ibexa and Netgen bundles": 394,
   "SDKs and npm packages": 41,
-  "Search and SEO": 35,
+  "Search and SEO": 34,
   "Security and users": 38,
-  "Site packages and site projects": 13,
+  "Site packages and site projects": 20,
   "Themes and designs": 18,
   "Velocity and servers": 1
  },
  "primary_by_status": {
   "approved": 191,
-  "community": 130,
+  "community": 128,
   "default": 94,
   "deprecated": 36,
-  "pending": 659,
+  "pending": 211,
   "supported": 79
  }
 }

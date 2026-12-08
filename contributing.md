@@ -9,6 +9,7 @@ next rebuild overwrites the change. Change the source instead:
 
 - A repository's description, README, topics or `composer.json` on GitHub: the list reads them on the next rebuild.
 - The categories, their summaries and the accounts in `scripts/config.json`.
+- Which list a repository belongs to in `scripts/domains.json`. The file is shared with the [Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation) and [Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation) lists and must stay identical in both, so each repository appears in exactly one of them.
 - The generator itself in `scripts/build.py`.
 
 Rebuild locally with `python3 scripts/build.py` (needs `GITHUB_TOKEN` or a logged-in `gh`), or from the

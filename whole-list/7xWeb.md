@@ -1,6 +1,6 @@
 # 7xWeb
 
-Organization of 7x. 0 public repositories on [github.com/7xWeb](https://github.com/7xWeb).
+Organization of 7x. 0 of its public repositories belong to this list; see [github.com/7xWeb](https://github.com/7xWeb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 

@@ -1,8 +1,10 @@
 # Awesome Exponential [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of the Exponential CMS repositories, extensions and tools of 7x: the kernel, Exponential Layouts, Velocity, SDKs, extensions by area, installers and the upstream projects 7x keeps alive.
+> A curated list of Exponential CMS repositories, extensions and tools: the kernel, Exponential Layouts, Velocity, the SDKs, extensions by area, site packages, designs, installers and tooling. Exponential only: every entry runs on the Exponential kernel.
 
-Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every repository of every 7x account on one outline.
+Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See [Awesome Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation).
+
+Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every Exponential repository of every 7x account on one outline.
 
 ## Contents
 
@@ -24,9 +26,7 @@ Exponential is a PHP content management system with more than twenty years of hi
   - [AI and MCP](#ai-and-mcp)
   - [Themes and designs](#themes-and-designs)
   - [Developer, API and performance](#developer-api-and-performance)
-- [Forks of upstream projects](#forks-of-upstream-projects)
-  - [Platform, Ibexa and Netgen bundles](#platform-ibexa-and-netgen-bundles)
-  - [Libraries and frameworks](#libraries-and-frameworks)
+- [Libraries](#libraries)
 - [Whole list](#whole-list)
 
 ## Status legend
@@ -37,43 +37,7 @@ The status of each entry comes from the public metadata of its repository: the G
 
 ## Kernel and distributions
 
-The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, the Platform lines (Legacy, Nexus, DXP) and their starters. Install the kernel with Composer or with the one-command installer.
-
-- [cjw-exponential-media-site-data](https://github.com/se7enxweb/cjw-exponential-media-site-data) - CJW Exponential Platform Nexus - JAC Example site installation data - Used By Exponential Platform Nexus and CJW Exponential Platform Nexus (Starter).
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `se7enxweb/cjw-exponential-media-site-data` · PHP ^7.1.3 or ^8.0 · License: GPL-2.0-only
-
-  </details>
-
-- [cjw-exponential-platform-nexus](https://github.com/se7enxweb/cjw-exponential-platform-nexus) - CMS is Platform Legacy Netgen Media-Site + Layouts + PHP 8.5 + Composer vendor files included by default. Fork this distro of Exponential which supports a 7x Exponential Nexus v1.0.0.0.3 - Based Symfony 3.4 Kernel ...
-
-  <details><summary>⏳ Status pending</summary>
-
-  "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
-
-  Exponential Platform has made it beyond it's end of life in 2022 and survived. Current releases are primarily aimed at easing the requirements to support current versions of the PHP language like PHP 8.3, 8.4, 8.5 and beyond php9
-
-  7x is the North American corporation driving The Continued General Use, Support, Development, Hosting, Design of Exponential Platform Enterprise Open Source Content Management System in 2026.
-
-  Composer: `se7enxweb/cjw-exponential-platform-nexus` · PHP ^7.1.3 or ^7.2 or ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 · License: GPL-2.0-or-later · PHP
-
-  </details>
-
-- [cjw-exponential-platform-nexus-starter](https://github.com/se7enxweb/cjw-exponential-platform-nexus-starter) - This CJW Exponential Platform Nexus Starter is a ready to run installation of Exponential Platform Nexus 1.0.0.6 (Fine tuned for SQLite Database Usage). Now Stable. Please Fork and Develop With This Software in Freedom!
-
-  <details><summary>⏳ Status pending</summary>
-
-  "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
-
-  Exponential Platform has made it beyond it's end of life in 2022 and survived. Current releases are primarily aimed at easing the requirements to support current versions of the PHP language like PHP 8.3, 8.4, 8.5 and beyond php9
-
-  7x is the North American corporation driving The Continued General Use, Support, Development, Hosting, Design of Exponential Platform Enterprise Open Source Content Management System in 2026.
-
-  Composer: `se7enxweb/cjw-exponential-platform-nexus` · PHP ^7.1.3 or ^7.2 or ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 · License: GPL-2.0-or-later · PHP
-
-  </details>
+The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, its starter and the Basic line. Install the kernel with Composer or with the one-command installer.
 
 - [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential CMS Version 6.0.15-alpha11. Stable release in 2026/Q4. Please Fund Our Work with a GitHub Sponsor Subscription.
 
@@ -98,14 +62,6 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
   "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
 
   Composer: `se7enxweb/exponentialbasic` · PHP ^8.2 · License: GPL-2.0-or-later · PHP
-
-  </details>
-
-- [exponential-kernel](https://github.com/se7enxweb/exponential-kernel) - Kernel (Repository, MVC layer, REST) for Exponential Platform.
-
-  <details><summary>⏳ Status pending</summary>
-
-  No package metadata.
 
   </details>
 
@@ -139,140 +95,6 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
 
   </details>
 
-- [exponential-platform](https://github.com/se7enxweb/exponential-platform) - 7x Exponential Platform 3.2.9 CMS / DXP based on the last free versions of eZ Platform. Symfony / New Stack Only. No Exponential 6.x Legacy Support for this see Exponential Platform Legacy v3.x and v4.x and v5.x.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  7x is the North American corporation driving the continued general use, support, development, hosting, and design of Exponential Platform Open Source Content Management System.
-
-  Composer: `se7enxweb/exponential-platform` · PHP ^7.3 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · Shell · Fork of `ezsystems/ezplatform`
-
-  </details>
-
-- [exponential-platform-dxp](https://github.com/se7enxweb/exponential-platform-dxp) - 7x Exponential Platform DXP Meta Package (v5/v4; Maintained by 7x; Provides Freedom Enabled Version of Ibexa DXP OSS) /.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is a metapackage for Symfony Flex-based Eponential Platform DXP (Stable; Open Source) installation.
-
-  Learn more about our commercial product - 7x Eponential DXP.
-
-  A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to time Ibexa BUL is granted by having a valid Ibexa DXP formerly eZ Platform Enterprise subscription, as described at: For the full ...
-
-  Composer: `se7enxweb/exponential-platform-dxp` · PHP )=8.3 · License: (GPL-2.0-or-later or proprietary)
-
-  </details>
-
-- [exponential-platform-dxp-php-floor](https://github.com/se7enxweb/exponential-platform-dxp-php-floor) - PHP-version floor metapackage for Exponential Platform DXP 4.6 skeletons (pulls patched graphql-php on PHP 7.4).
-
-  <details><summary>⏳ Status pending</summary>
-
-  A Composer metapackage that lets the Exponential Platform DXP 4.6 projects (the DXP 4.6 skeletons and Exponential Platform Legacy 4.6) install on every PHP version they declare, from PHP 7.4 on, with Composer's security blocking on. It holds no code.
-
-  A project requires "se7enxweb/exponential-platform-dxp-php-floor": "^1.0". Because the fork replaces webonyx/graphql-php at its own version, Packagist reports the upstream advisories against it: the project lists their ids under ...
-
-  Composer: `se7enxweb/exponential-platform-dxp-php-floor` · PHP )=8.0 · License: GPL-2.0-or-later
-
-  </details>
-
-- [exponential-platform-dxp-skeleton](https://github.com/se7enxweb/exponential-platform-dxp-skeleton) - 7x Exponential Platform DXP 2.0.0.2 (Skeleton; v5; Maintained by 7x; Provides Ibexa DXP OSS 5.0.6) Ready right now for installation, general use and website / store / blog / app development projects -.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is a website skeleton for Exponential Platform DXP (Stable; Platform v5; Open Source). No LegacyBridge, no classic legacy kernel — just the clean, forward-only Symfony 7.4 LTS new stack running the full Exponential Platform v5 OSS DXP content engine.
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform DXP codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  Composer: `se7enxweb/exponential-platform-dxp-skeleton` · PHP )=8.3 · License: (GPL-2.0-or-later or proprietary) · PHP
-
-  </details>
-
-- [exponential-platform-dxp-starter](https://github.com/se7enxweb/exponential-platform-dxp-starter) - 7x : Exponential Platform DXP Starter Distribution - EPDSD - The ready to run installation (Fine tuned for SQLite Database Usage With Composer vendor directory requirements provided). Currently In Public Beta. Stable.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is a website skeleton for Exponential Platform DXP (Stable; Platform v5; Open Source). No LegacyBridge, no classic legacy kernel — just the clean, forward-only Symfony 7.4 LTS new stack running the full Exponential Platform v5 OSS DXP content engine.
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform DXP codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  Composer: `se7enxweb/exponential-platform-dxp-skeleton` · PHP )=8.3 · License: (GPL-2.0-or-later or proprietary) · PHP
-
-  </details>
-
-- [exponential-platform-legacy](https://github.com/se7enxweb/exponential-platform-legacy) - A clean distribution of Exponential Platform. Your supported if you start with v2, v3, v4, v5 GPL Stable with Exponential (Legacy) Included (now with SQLite support). Please fork this repository yourself!
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is a website skeleton for Exponential Platform Legacy (Stable; Open Source).
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform Legacy codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  Composer: `se7enxweb/exponential-platform-legacy` · PHP ^7.1.3 or ^8.0 · License: GPL-2.0-or-later · PHP · Fork of `emodric/ezplatform-legacy`
-
-  </details>
-
-- [exponential-platform-legacy-alpha1](https://github.com/se7enxweb/exponential-platform-legacy-alpha1) - Sources that include vendor dir in first draft at tracking changes required to boot this powerful simple Symfony based cms with PHP 8.2+ (Testing surrounds this version for initial compatiblity) all features tested as ...
-
-  <details><summary>⏳ Status pending</summary>
-
-  VCL
-
-  </details>
-
-- [exponential-platform-legacy-starter](https://github.com/se7enxweb/exponential-platform-legacy-starter) - 7x : Exponential Platform Legacy Starter Distribution - EPLSD - The ready to run installation of Exponential Platform v5 (Fine tuned for SQLite Database Usage With Composer vendor directory requirements provided).
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is the DXP v5 Starter Skeleton with full Legacy Bridge support by default — the recommended starting point for all new Exponential Platform Legacy v5 projects.
-
-  This Starter Distribution is Powered By SQLite Database Default Configuration which works imeediatly in the browser upon installation.
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform Legacy codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  Composer: `se7enxweb/exponential-platform-legacy` · PHP )=8.3 · License: (GPL-2.0-or-later or proprietary) · PHP
-
-  </details>
-
-- [exponential-platform-nexus](https://github.com/se7enxweb/exponential-platform-nexus) - 7x Exponential Platform Nexus (CMS/DXP) is Platform v2/v3/v4/v5 + Exponential v6.x (Legacy) + Netgen Media Site + NG Layouts + Symfony 7.4/5.4/3.4 PHP 8.0-8.5 Compatibility.
-
-  <details><summary>⏳ Status pending</summary>
-
-  "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
-
-  Exponential Platform has made it beyond it's end of life in 2022 and survived. Current releases are primarily aimed at easing the requirements to support current versions of the PHP language like PHP 8.3, 8.4, 8.5 and beyond php9
-
-  7x is the North American corporation driving The Continued General Use, Support, Development, Hosting, Design of Exponential Platform Enterprise Open Source Content Management System in 2026.
-
-  Composer: `se7enxweb/exponential-platform-nexus` · PHP ^7.1.3 or ^7.2 or ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 · License: GPL-2.0-or-later · PHP
-
-  </details>
-
-- [exponential-platform-nexus-starter](https://github.com/se7enxweb/exponential-platform-nexus-starter) - 7x : Exponential Platform Nexus Starter Distribution - EPNSD - The ready to run installation of Exponential 6.0.13 (Fine tuned for SQLite Database Usage With Composer vendor directory requirements provided).
-
-  <details><summary>⏳ Status pending</summary>
-
-  This skeleton is developed and maintained by 7x (se7enx.com) and is used as the canonical starting point for client projects built on Exponential Platform v5 OSS with the Netgen Media Site technology stack.
-
-  The Nexus v5 skeleton targets: - Symfony 7.4 LTS new-stack kernel - PHP 8.4+ (PHP 8.5 is the tested and recommended runtime) - Ibexa DXP 5.x Open Source Edition - Netgen Layouts 2.0.x with Ibexa Site API integration - Netgen Media Site content model and demo ...
-
-  PHP )=8.4 · License: proprietary · Twig
-
-  </details>
-
-- [exponential-platform-v4x-dxp-skeleton](https://github.com/se7enxweb/exponential-platform-v4x-dxp-skeleton) - 7x Exponential Platform v4.6.x DXP (Skeleton; v4; Maintained by 7x; Provides Ibexa DXP OSS v4.6.x) Ready for installation, general use and web development projects -.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is a website skeleton for Exponential Platform DXP (Stable; Open Source).
-
-  This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform DXP codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
-
-  Composer: `se7enxweb/exponential-platform-v4x-dxp-skeleton` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 · License: (GPL-2.0-or-later or proprietary)
-
-  </details>
-
 - [exponential-starter](https://github.com/se7enxweb/exponential-starter) - 7x : Exponential Starter Distribution - ESD - The ready to run installation of Exponential 6.0.13 (Fine tuned for SQLite Database Usage With Composer vendor directory requirements provided). Currently In Public Beta.
 
   <details><summary>⏳ Status pending</summary>
@@ -299,20 +121,6 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
 
   </details>
 
-- [prime](https://github.com/se7enxweb/prime) - 7x Prime v2.9.0.x - The official continuation of the original Symfony v2.x Framework maintained by 7x. For general use for end user website development with PHP 8.x.
-
-  <details><summary>⏳ Status pending</summary>
-
-  The Symfony 2.8.52 codebase was the final upstream release of the Symfony 2.x line. Thousands of production applications built on this component library remained in active use because the architecture — a composable component system, powerful routing, full DI ...
-
-  7x Prime (v2.9) is the first release branch that brings this codebase fully into the PHP 8.x era.
-
-  7x is a North American web software corporation with over 24 years of experience building and maintaining PHP web applications and content platforms.
-
-  Composer: `se7enxweb/prime` · PHP ^8.0 · License: MIT · PHP
-
-  </details>
-
 ## Exponential Layouts
 
 Exponential Layouts is the visual page builder of Exponential: layouts, zones, blocks and mapping rules, edited in a modern admin app and rendered by the kernel. These repositories are the engine, its admin UI and API, the content browser, the standard blocks, the query handlers and the site API it builds on.
@@ -321,7 +129,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts (explayouts) is a visual page builder for Exponential 6 / Exponential Legacy. It is the main integration extension of the Exponential Layouts suite: it owns the explayouts_* database tables, renders layouts, zones and blocks on the ...
+  Exponential Layouts (explayouts) is a visual page builder for Exponential 6 / Exponential Legacy. It is the main integration extension of the Exponential Layouts suite: it owns the explayouts database tables, renders layouts, zones and blocks on the ...
 
   It is an Exponential Legacy port inspired by the netgen/layouts-ibexa package. Instead of Symfony services and Doctrine, it uses eZPersistentObject value classes, INI-driven block/layout type definitions (explayouts.ini) and legacy module views.
 
@@ -337,6 +145,8 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   It is an Exponential Legacy port inspired by the netgen/layouts-ibexa package: it covers the roles of that bundle's content providers, value converters/loaders, URL generators and validators as plain PHP classes without a Symfony service container.
 
+  Using Exponential Layouts API under the terms of the GNU GPL is free (as in freedom).
+
   Composer: `se7enxweb/explayouts-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -345,9 +155,11 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Content Browser (explayoutscontentbrowser) is the content browser backend for Exponential Layouts on Exponential Legacy / Exponential 6.
+  Exponential Layouts Content Browser (explayouts_content_browser) is the content browser backend for Exponential Layouts on Exponential Legacy / Exponential 6.
 
-  It is used by the Exponential Layouts admin UI, the sibling content browser extensions (explayoutscontentbrowsercore, explayoutscontentbrowserui) and the collection query extensions (explayoutsrelationlistquery, explayoutstagsquery, explayoutssite_api) to let ...
+  It is used by the Exponential Layouts admin UI, the sibling content browser extensions explayouts_content_browser_core, explayouts_content_browser_ui and the collection query extensions explayouts_relation_list_query, explayouts_tags_query ...
+
+  Using Exponential Layouts Content Browser under the terms of the GNU GPL is free (as in freedom).
 
   Composer: `se7enxweb/explayouts-content-browser` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -357,7 +169,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Content Browser Core (explayoutscontentbrowser_core) provides the content browser core backend services for Exponential Layouts on Exponential Legacy / Exponential 6.
+  Exponential Layouts Content Browser Core (explayouts_content_browser_core) provides the content browser core backend services for Exponential Layouts on Exponential Legacy / Exponential 6.
+
+  Using Exponential Layouts Content Browser Core under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy.
+
+  Extension dependencies - explayouts_content_browser — provides the expLayoutsContentBrowserItem value object returned by the backend. Activate it first.
 
   Composer: `se7enxweb/explayouts-content-browser-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -367,7 +185,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Content Browser UI (explayoutscontentbrowserui) is the server-rendered content browser UI for Exponential Layouts on Exponential Legacy / Exponential 6.
+  Exponential Layouts Content Browser UI (explayouts_content_browser_ui) is the server-rendered content browser UI for Exponential Layouts on Exponential Legacy / Exponential 6.
+
+  Using Exponential Layouts Content Browser UI under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy.
+
+  PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
   Composer: `se7enxweb/explayouts-content-browser-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -381,6 +205,8 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   It is an Exponential Legacy port inspired by the netgen/layouts-core package. The services are intentionally thin: they use the Exponential Legacy environment (database, cache, permissions) rather than the Doctrine/Symfony stack of the upstream package.
 
+  Using Exponential Layouts Core under the terms of the GNU GPL is free (as in freedom).
+
   Composer: `se7enxweb/explayouts-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -389,7 +215,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Relation List Query (explayoutsrelationlist_query) provides relation list collection query handlers for Exponential Layouts on Exponential Legacy / Exponential 6.
+  Exponential Layouts Relation List Query (explayouts_relation_list_query) provides relation list collection query handlers for Exponential Layouts on Exponential Legacy / Exponential 6.
+
+  Using Exponential Layouts Relation List Query under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy.
+
+  PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
   Composer: `se7enxweb/explayouts-relation-list-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -399,7 +231,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Site API (explayoutssiteapi) is the Site API bridge between Exponential Layouts and expsite_api on Exponential Legacy / Exponential 6.
+  Exponential Layouts Site API (explayouts_site_api) is the Site API bridge between Exponential Layouts and expsite_api on Exponential Legacy / Exponential 6.
+
+  Using Exponential Layouts Site API under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy.
+
+  PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
   Composer: `se7enxweb/explayouts-site-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -409,9 +247,11 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Standard (explayoutsstandard) is the standard block handler set for Exponential Layouts on Exponential 6 / Exponential Legacy.
+  Exponential Layouts Standard (explayouts_standard) is the standard block handler set for Exponential Layouts on Exponential 6 / Exponential Legacy.
 
-  It is an Exponential Legacy port inspired by the netgen/layouts-standard package. Note that the explayouts extension also ships its own built-in handler set (expLayouts*BlockHandler); the default explayouts.ini wires those built-ins, and this extension offers ...
+  It is an Exponential Legacy port inspired by the netgen/layouts-standard package. Note that the explayouts extension also ships its own built-in handler set (expLayoutsBlockHandler); the default explayouts.ini wires those built-ins, and this extension offers ...
+
+  Using Exponential Layouts Standard under the terms of the GNU GPL is free (as in freedom).
 
   Composer: `se7enxweb/explayouts-standard` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -421,7 +261,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts Tags Query (explayoutstagsquery) provides the tags collection query handler for Exponential Layouts on Exponential Legacy / Exponential 6.
+  Exponential Layouts Tags Query (explayouts_tags_query) provides the tags collection query handler for Exponential Layouts on Exponential Legacy / Exponential 6.
+
+  Using Exponential Layouts Tags Query under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy.
+
+  PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
   Composer: `se7enxweb/explayouts-tags-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -433,7 +279,9 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Exponential Layouts UI (explayouts_ui) is the admin user interface extension for Exponential Layouts on Exponential 6 / Exponential Legacy.
 
-  It is an Exponential Legacy port inspired by the netgen/layouts-ui package. Its module views (one class per view under classes/runnable/views/explayoutsui/) are thin controllers over the explayoutscore services and the explayouts value objects; its own ...
+  It is an Exponential Legacy port inspired by the netgen/layouts-ui package. Its module views (one class per view under classes/runnable/views/explayouts_ui/) are thin controllers over the explayouts_core services and the explayouts value objects; its own ...
+
+  Using Exponential Layouts UI under the terms of the GNU GPL is free (as in freedom).
 
   Composer: `se7enxweb/explayouts-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -443,9 +291,13 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Layouts UI API (explayoutsuiapi) is the JSON HTTP API and SPA shell for the Exponential Layouts admin UI on Exponential 6 / Exponential Legacy.
+  Exponential Layouts UI API (explayouts_ui_api) is the JSON HTTP API and SPA shell for the Exponential Layouts admin UI on Exponential 6 / Exponential Legacy.
 
   It is an Exponential Legacy port inspired by the netgen/layouts-ui package (and the app endpoints of netgen/layouts-core).
+
+  Using Exponential Layouts UI API under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential version - Make sure you use Exponential 6 / Exponential Legacy (required) or higher.
 
   Composer: `se7enxweb/explayouts-ui-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript
 
@@ -457,6 +309,10 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   The lib/ directory is the upstream netgen/query-translator library, unmodified. Only the expQueryTranslator adapter in classes/ is custom. Tags (#tag) are mapped to content class identifiers because that is the most common filtering need in this legacy stack.
 
+  Using Exponential Query Translator under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher.
+
   Composer: `se7enxweb/expquery-translator` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -467,7 +323,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   The service/value-object split mirrors netgen/ibexa-site-api (LoadService, FilterService, Content and Location values), reimplemented directly on eZContentObject and eZContentObjectTreeNode with no Symfony dependencies.
 
-  Query key defaults: parentid 2, limit 25, offset 0, sortby array( 'name', true ). contenttypeidentifier becomes ClassFilterType=include + ClassFilterArray. findContent() always uses depth 1; only findLocations() honours depth.
+  Query key defaults: parent_id 2, limit 25, offset 0, sort_by array( 'name', true ). content_type_identifier becomes ClassFilterType=include + ClassFilterArray. findContent() always uses depth 1; only findLocations() honours depth.
 
   Composer: `se7enxweb/expsite-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -477,9 +333,11 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Site App (extension name: expsiteapp) is the application-level glue for Exponential CMS (Exponential) sites: the designated place for per-project design overrides and installation customizations, layered over the simple site design shipped by ...
+  How it fits in: sevenx_themes_simple provides the composer-managed, read-only simple design. expsite_app sits on top of it in the design cascade so that a project can override any simple template without touching managed code.
 
-  How it fits in: sevenxthemessimple provides the composer-managed, read-only simple design. expsite_app sits on top of it in the design cascade so that a project can override any simple template without touching managed code.
+  Using Exponential Site App under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher.
 
   Composer: `se7enxweb/expsite-app` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -493,6 +351,8 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   settings/design.ini.append.php registers expsite_core as a design extension. The path helper reads the breadcrumb root from content.ini (NodeSettings) RootNode.
 
+  Using Exponential Site Core under the terms of the GNU GPL is free (as in freedom).
+
   Composer: `se7enxweb/expsite-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -501,9 +361,11 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Exponential Site Data Media (extension name: expsitedatamedia) is the media demo content data pack for Exponential CMS (Exponential), feature-ripped from netgen/media-site-data.
-
   The pack is a fork of netgen/media-site-data, stripped of templates and refactored into a plain data pack (SQL delta + storage payload) for the Exponential simple site installation.
+
+  Using Exponential Site Data Media under the terms of the GNU GPL is free (as in freedom).
+
+  Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher, with a SQLite database at var/storage/sqlite3/sqlite.db (the import path is fixed in installDataPack()).
 
   Composer: `se7enxweb/expsite-data-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -516,6 +378,8 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
   CLI entry point: bin/php/install.php (kernel eZScript bootstrap, runs runFullInstall()).
 
   Each phase is public and can be used on its own, so custom deployment scripts can compose the individual steps with extra phases in between.
+
+  Package-level dependency resolution is handled by the Exponential 6 kernel package installer, which installs a package's declared dependencies before the package itself; this extension complements that by wiring up the extension activation and data-pack side.
 
   Composer: `se7enxweb/expsite-installer` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -559,7 +423,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  The browser libraries of Exponential Code (extension expcode), as an Exponential extension (exponentialeditor_assets): Monaco Editor 0.57.0, codicons 0.0.36, xterm.js 6.0.0 with its fit addon 0.11.0, unchanged npm releases pinned and checked against the ...
+  The browser libraries of Exponential Code (extension exp_code), as an Exponential extension (exponential_editor_assets): Monaco Editor 0.57.0, codicons 0.0.36, xterm.js 6.0.0 with its fit addon 0.11.0, unchanged npm releases pinned and checked against the ...
 
   Composer: `se7enxweb/exponential-editor-assets` · License: MIT or CC-BY-4.0 · JavaScript
 
@@ -595,9 +459,9 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  The typed TypeScript client of the feature sets of the Exponential API contract that a default installation exposes, for applications and servers that call an Exponential site over REST: health, search, media, languages, SEO, URL aliases, webhooks, accounts ...
+  The typed TypeScript client of the feature sets of the Exponential API contract, for applications and servers that call an Exponential site over REST: the sets of the kernel health, search, media, languages, SEO, URL aliases, webhooks, accounts, users ...
 
-  No peer dependencies. Node.js 20 or later, or any runtime with a standard fetch see Runtime compatibility. The site needs Exponential 6.0.15 or later main with the content API and the feature sets you call switched on: rest.ini (ApiOperationSettings) ...
+  No peer dependencies. Node.js 20 or later, or any runtime with a standard fetch (see Runtime compatibility). The site needs Exponential 6.0.15 or later (main) with the content API and the feature sets you call switched on: rest.ini (ApiOperationSettings) ...
 
   JavaScript
 
@@ -631,7 +495,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  The shared CI of the Exponential TypeScript SDK. Every @exponentialcms/* package keeps its own repository, releases and docs; this repository holds what must stay the same in all of them.
+  The shared CI of the Exponential TypeScript SDK. Every @exponentialcms/ package keeps its own repository, releases and docs; this repository holds what must stay the same in all of them.
 
   release.json holds the version every package is published at next; repos.json the repositories. Every package is released at the same version, and every internal dependency range is ^ .
 
@@ -709,7 +573,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   Developer tools for the Exponential CMS TypeScript SDK, without a browser extension: a client middleware that records each request operation, document hash, status, duration, retries, cache tags, schema hash, request id, cache state, rate limit, GraphQL ...
 
-  Peer dependency: @exponentialcms/client ^1.0.0 the client whose requests are recorded. Most apps install both as development dependencies npm i -D @exponentialcms/client @exponentialcms/devtools; install the devtools as a regular dependency only if a ...
+  Peer dependency: @exponentialcms/client ^1.0.0 (the client whose requests are recorded). Most apps install both as development dependencies (npm i -D @exponentialcms/client @exponentialcms/devtools); install the devtools as a regular dependency only if a ...
 
   TypeScript
 
@@ -757,7 +621,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  Eleventy 3 integration for the Exponential CMS, for developers who build static sites from Exponential content: filters for rich text and images, an async shortcode, global data from queries, and collections for _data files that read every page with cursors ...
+  Eleventy 3 integration for the Exponential CMS, for developers who build static sites from Exponential content: filters for rich text and images, an async shortcode, global data from queries, and collections for data files that read every page with cursors ...
 
   Peer dependencies: @exponentialcms/client ^1.0.0, @exponentialcms/query ^1.0.0, @exponentialcms/richtext ^1.0.0, and @11ty/eleventy ^3.0.0 (optional: the package never imports it). Exponential 6.0 or later with the GraphQL API switched on.
 
@@ -1007,7 +871,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  VitePress integration for the Exponential CMS, for developers who build documentation or content sites from Exponential: a data loader for *.data.ts files and the routes of (slug).paths.ts files, with rich text as Markdown that VitePress cannot compile as a ...
+  VitePress integration for the Exponential CMS, for developers who build documentation or content sites from Exponential: a data loader for .data.ts files and the routes of (slug).paths.ts files, with rich text as Markdown that VitePress cannot compile as a ...
 
   Peer dependencies: @exponentialcms/client ^1.0.0, @exponentialcms/query ^1.0.0, @exponentialcms/richtext ^1.0.0; vitepress ^1.0.0 and vue ^3.4.0 are optional (the root entry imports neither; the /vue entry needs vue, which every VitePress site has).
 
@@ -1055,35 +919,11 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
 Tools to install, upgrade and run Exponential: the one-command installer, Composer installers and plugins, the App Store and package registry, xne for verified upgrades, static site publishing and the in-browser developer workbench.
 
-- [code-style](https://github.com/se7enxweb/code-style) - This package contains Ibexa Coding Standards which are aimed to include plugins for code style tools, plugins for CI, IDE settings, Git hooks, GitHub templates related to contributions, etc.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This package doesn't follow strict SemVer BC promise due to maintenance reasons. Backward compatibility is guaranteed within a single minor release, instead of a major one.
-
-  This ensures that composer will install v2.2.* patch releases only. Minor releases might receive configuration updates either needed by Ibexa DXP packages or other changes forced by PHP CS Fixer package itself.
-
-  Composer: `ibexa/code-style` · PHP )=7.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/code-style`
-
-  </details>
-
-- [composer-authstore-plugin](https://github.com/se7enxweb/composer-authstore-plugin) - The AuthStore plugin gives you the ability to store the credentials in a separate file. That way you do not need to enter your credentials every time you run composer.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Last year I was working on a PR for Composer which up to now is not merged in master. Kudos to Manuel Lemos from phpclasses.org for pointing out that the new Plugin API of Composer might help to apply the PR without patching Composer.
-
-  { "config": { "basic-auth": { "satis.loc": { "username": "myusername", "password": "mypassword" } } } }
-
-  Composer: `bitexpert/composer-authstore-plugin` · License: Apache-2.0 · PHP · Fork of `lolautruche/composer-authstore-plugin`
-
-  </details>
-
 - [exp_app_market](https://github.com/se7enxweb/exp_app_market) - The app market of Exponential: paid and free apps from partners, licenses, warranty, support and guarantees, payouts.
 
   <details><summary>✅ Officially Supported</summary>
 
-  The paid side of the Exponential App Store, for the store sites only (appstore.exponential.earth for Exponential Partners, appstore.se7enx.com for 7x Partners). Every other site runs expappstore to browse and install; the registry is exppackageregistry.
+  The paid side of the Exponential App Store, for the store sites only (appstore.exponential.earth for Exponential Partners, appstore.se7enx.com for 7x Partners). Every other site runs exp_app_store to browse and install; the registry is exp_package_registry.
 
   Composer: `se7enxweb/exp_app_market` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
 
@@ -1119,8 +959,6 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   Then set (Registry) PublicURL and (Storage) DataDir (outside the web root) in settings/override/exppackageregistry.ini.append.php, and the vhost rules of doc/hosting.md.
 
-  GNU General Public License v2.0 (or any later version). The version normalization follows composer/semver and the metadata minification composer/metadata-minifier (both MIT).
-
   Composer: `se7enxweb/exp_package_registry` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -1139,7 +977,9 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   One command to install Exponential: install, log in, go live.
 
-  On a terminal you get five seconds to choose something else: Quickstart / Custom install / Pick a recipe / Plan only. Without a terminal, or with --yes, quickstart runs.
+  On a terminal you get five seconds to choose something else: Quickstart / Site package / Custom install / Pick a recipe / Plan only. Without a terminal, or with --yes, quickstart runs.
+
+  IIS with PHP over FastCGI as Administrator. installer.bat runs only the install.ps1 whose sha256 it pins, and passes every option and the exit code through. Details: docs/en/windows.md.
 
   Composer: `se7enxweb/exponential-installer` · PHP )=8.1 · License: GPL-2.0-or-later · PHP
 
@@ -1185,16 +1025,6 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   </details>
 
-- [ezplatform-code-style](https://github.com/se7enxweb/ezplatform-code-style) - This package contains Ibexa Coding Standards which are aimed to include plugins for code style tools, plugins for CI, IDE settings, Git hooks, GitHub templates related to contributions, etc.
-
-  <details><summary>⏳ Status pending</summary>
-
-  See FAQ for common questions about contributing to Ibexa-related packages.
-
-  Composer: `se7enxweb/ezplatform-code-style` · PHP )=7.1 · License: (GPL-2.0-or-later) · PHP · Fork of `ezsystems/ezplatform-code-style`
-
-  </details>
-
 - [ezpublish-legacy-installer](https://github.com/se7enxweb/ezpublish-legacy-installer) - Not inteaded to be used directly by end users. This is a custom composer installer for Exponential extensions.
 
   <details><summary>⏳ Status pending</summary>
@@ -1206,14 +1036,6 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
   Then run PHP composer.phar install (assuming you have already properly installed Composer of course :wink:).
 
   Composer: `se7enxweb/ezpublish-legacy-installer` · PHP ^5.4 or ^7.0 or ^8.1 · License: GPL-2.0 · PHP · Fork of `ezsystems/ezpublish-legacy-installer`
-
-  </details>
-
-- [ezpublish5universalinstaller](https://github.com/se7enxweb/ezpublish5universalinstaller) - A collection of tools to create deployment scripts for eZPublish5 / eZPlatform.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `kaliop/ezpublish5universalinstaller` · License: GPL-2.0 · PHP · Fork of `kaliop-uk/ezpublish5universalinstaller`
 
   </details>
 
@@ -1239,67 +1061,9 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   The current version of eZ XML Installer is 0.0.1. You can find details about changes for this version in doc/changelogs/
 
+  The XML structure of each action is defined by the handler. The proccess definition will be executed step by step downwards from top.
+
   Composer: `se7enxweb/ezxmlinstaller-ls` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezxmlinstaller`
-
-  </details>
-
-- [flex](https://github.com/se7enxweb/flex) - Composer plugin for 7x Symfony (v5.4++).
-
-  <details><summary>⏳ Status pending</summary>
-
-  Symfony Flex helps developers create Symfony applications, from the most simple micro-style projects to the more complex ones with dozens of dependencies.
-
-  Composer: `se7enxweb/symfony-flex` · PHP )=8.0 · License: MIT · PHP · Fork of `symfony/flex`
-
-  </details>
-
-- [flex-test](https://github.com/se7enxweb/flex-test) - Repository of the flex-test project.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `crevillo/flex-test` · PHP ^7.4 or ^8.0 · License: TTL-2.0 · PHP · Fork of `crevillo/flex-test`
-
-  </details>
-
-- [ibexa-recipes](https://github.com/se7enxweb/ibexa-recipes) - Here is the repository for ibexa/ and ezsystems/ packages. In order to use the recipes, configure your project with flex.ibexa.co server:.
-
-  <details><summary>⏳ Status pending</summary>
-
-  A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to time Ibexa BUL is granted by having a valid Ibexa DXP formerly eZ Platform Enterprise subscription, as described at: For the full ...
-
-  Twig · Fork of `ibexa/recipes`
-
-  </details>
-
-- [installers](https://github.com/se7enxweb/installers) - A Multi-Framework Composer Library Installer.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This is for PHP package authors to require in their composer.json. It will install their package to the correct location based on the specified package type.
-
-  The goal of Installers is to be a simple package type to install path map. Users can also customize the install path per package and package authors can modify the package name upon installing.
-
-  Installers isn't intended on replacing all custom installers. If your package requires special installation handling then by all means, create a custom installer to handle it.
-
-  Composer: `composer/installers` · PHP ^7.2 or ^8.0 · License: MIT · PHP · Fork of `composer/installers`
-
-  </details>
-
-- [netgen-git-hooks](https://github.com/se7enxweb/netgen-git-hooks) - Various Git hooks used by Netgen websites.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `netgen/git-hooks` · PHP ^8.1 · License: MIT · PHP · Fork of `netgen/git-hooks`
-
-  </details>
-
-- [netgen-recipes](https://github.com/se7enxweb/netgen-recipes) - Repository.
-
-  <details><summary>⏳ Status pending</summary>
-
-  This repo holds all Symfony Flex recipes which can't be put into the official symfony/recipes-contrib repo because of incompatible license like GPL.
-
-  Makefile · Fork of `netgen/recipes`
 
   </details>
 
@@ -1319,59 +1083,11 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   </details>
 
-- [platform-legacy-installer-bundle](https://github.com/se7enxweb/platform-legacy-installer-bundle) - Repository of the platform-legacy-installer-bundle project.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `crevillo/ezplatform-legacy-installer-bundle` · License: GPL-2.0 · PHP · Fork of `crevillo/platform-legacy-installer-bundle`
-
-  </details>
-
-- [post-install](https://github.com/se7enxweb/post-install) - This source code is available separately under the following licenses:.
-
-  <details><summary>⏳ Status pending</summary>
-
-  A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to time Ibexa BUL is granted by having a valid Ibexa DXP formerly eZ Platform Enterprise subscription, as described at: For the full ...
-
-  Composer: `ibexa/post-install` · PHP )=8.3 · License: proprietary · PHP · Fork of `ibexa/post-install`
-
-  </details>
-
-- [satis](https://github.com/se7enxweb/satis) - Simple static Composer repository generator - For a full private Composer repo use Private Packagist.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Satis is a tool that allows PHP developers to create a private package repository for their projects' dependencies. It provides increased control over package distribution, improved security, and faster package installations, by creating a static Composer ...
-
-  Satis requires a recent PHP version, it does not run with unsupported PHP versions. Check the composer.json file for details.
-
-  If you choose to archive packages as part of your build, over time you can be left with useless files. With the purge command, you can delete these files.
-
-  Composer: `composer/satis` · PHP ^8.1 · License: MIT · PHP · Fork of `composer/satis`
-
-  </details>
-
 - [sdc_pusher](https://github.com/se7enxweb/sdc_pusher) - Repository of the sdc_pusher project.
 
   <details><summary>⏳ Status pending</summary>
 
   PHP
-
-  </details>
-
-- [sevenx-recipes](https://github.com/se7enxweb/sevenx-recipes) - Repository for use with Exponential Platform DXP.
-
-  <details><summary>⏳ Status pending</summary>
-
-  PHP
-
-  </details>
-
-- [site-installer-bundle](https://github.com/se7enxweb/site-installer-bundle) - This bundle installs various Netgen Site projects.
-
-  <details><summary>⏳ Status pending</summary>
-
-  Composer: `netgen/site-installer-bundle` · PHP ^8.1 · License: GPL-2.0-only · PHP · Fork of `netgen/site-installer-bundle`
 
   </details>
 
@@ -1408,10 +1124,6 @@ The documentation sites, books, the project portals and community repositories. 
 - [Book-Building-An-eZPublish-Site](https://github.com/se7enxweb/Book-Building-An-eZPublish-Site) - The Book, "Building a Exponential Site" is a valuable eZ Book published about Exponential was released under the GNU Free Documentation License GFDL.
 
   <details><summary>⏳ Status pending</summary>
-
-  The original authors and publisher of the book were ez.no and have given 7x the freedom via original document license assignment to release their work again as a GNU Free Documentation Licensed Book in 2024.
-
-  Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version
 
   published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
 
@@ -1459,9 +1171,9 @@ The documentation sites, books, the project portals and community repositories. 
 
   This repository provides a complete and accurate mirror static html of the website for the 3.x - 3. 4 era
 
-  The complete license agreement is included in the LICENSE.md file.
+  Using Exponential Core Documentation under the terms of the GNU GFDL is free (as in freedom).
 
-  Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License,Version 1.2 or any later version published by the Free Soft- ware Foundation; with no Invariant Sections, no Front-Cover Texts, and no ...
+  Simply visit our publicly hosted mirror of this repository at
 
   HTML
 
@@ -1481,9 +1193,9 @@ The documentation sites, books, the project portals and community repositories. 
 
   This repository provides a complete and accurate mirror static html of the website mini site documentation for the 3.0 - 3.3 era
 
-  The complete license agreement is included in the LICENSE.md file.
+  Using Exponential SDK Documentation under the terms of the GNU GFDL is free (as in freedom).
 
-  Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License,Version 1.2 or any later version published by the Free Soft- ware Foundation; with no Invariant Sections, no Front-Cover Texts, and no ...
+  Simply visit our publicly hosted mirror of this repository at
 
   HTML
 
@@ -1495,7 +1207,7 @@ The documentation sites, books, the project portals and community repositories. 
 
   The Exponential documentation site as an Exponential site: the static documentation export  imported into content classes made for documentation, shown in two designs.
 
-  Every class has a metadata attribute in the Meta category. - The import. extension/expdoc/bin/php/doc-import-pages.php (or ./console exp:doc:import) runs the static import of expstatichtmlimports with the documentation's type, --doc-html, and its rules ...
+  Every class has a metadata attribute in the Meta category. - The import. extension/exp_doc/bin/php/doc-import-pages.php (or ./console exp:doc:import) runs the static import of exp_static_html_imports with the documentation's type, --doc-html, and its rules ...
 
   Composer: `se7enxweb/exp_doc` · PHP )=7.4 · License: GPL-2.0-or-later · Smarty
 
@@ -1565,9 +1277,9 @@ Site packages install a complete site with content classes, content and design t
 
   The source of CJW Multisite, the starter site package of the CJW Themes Jumper design (design starter) for Exponential: one folder per package, unpacked.
 
-  Each folder has a package.xml (name, version, dependencies, install items), a documents/LICENCE and the files the package installs.
-
   Without the extension the install logs the missing files and the site has no design.
+
+  The help pages of an Exponential installation describe every way: doc/help/site-packages/cjw-multisite/.
 
   PHP
 
@@ -1601,9 +1313,9 @@ Site packages install a complete site with content classes, content and design t
 
   <details><summary>⏳ Status pending</summary>
 
-  The Exponential package (.ezpkg) of se7enxweb/expappmarket, the App Market (paid apps) of the store sites, for sites installed from packages (the setup wizard, the package servers).
+  The Exponential package (.ezpkg) of se7enxweb/exp_app_market, the App Market (paid apps) of the store sites, for sites installed from packages (the setup wizard, the package servers).
 
-  The payload follows the extension: every release of expappmarket updates this repository in the same step. The payload is the v1.0.3 release tag tree of expappmarket.
+  The payload follows the extension: every release of exp_app_market updates this repository in the same step. The payload is the v1.0.3 release tag tree of exp_app_market.
 
   PHP
 
@@ -1613,11 +1325,19 @@ Site packages install a complete site with content classes, content and design t
 
   <details><summary>⏳ Status pending</summary>
 
-  The Exponential package (.ezpkg) of se7enxweb/expappstore, the App Store of the administration, for sites installed from packages (the setup wizard, the package servers).
+  The Exponential package (.ezpkg) of se7enxweb/exp_app_store, the App Store of the administration, for sites installed from packages (the setup wizard, the package servers).
 
-  The payload follows the extension: every release of expappstore updates this repository in the same step. The payload is the v1.1.7 release tag tree of expappstore.
+  The payload follows the extension: every release of exp_app_store updates this repository in the same step. The payload is the v1.1.7 release tag tree of exp_app_store.
 
   PHP
+
+  </details>
+
+- [ezcomments-ezpackage](https://github.com/se7enxweb/ezcomments-ezpackage) - EZ Comments introduces a number features which extend the functionality for commenting on content online. These features are the following: the possibility of editing own & other's comments better anonymous users ...
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `ezsystems/ezcomments`
 
   </details>
 
@@ -1626,6 +1346,30 @@ Site packages install a complete site with content classes, content and design t
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   Composer: `se7enxweb/ezdemo` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezdemo-ls-extension`
+
+  </details>
+
+- [ezdemo-ezpackage](https://github.com/se7enxweb/ezdemo-ezpackage) - Exponential demo design, released with Exponential Etna (4.7), for 5.x see also corresponding DemoBundle.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Smarty · Fork of `ezsystems/ezdemo`
+
+  </details>
+
+- [ezflow-ezpackage](https://github.com/se7enxweb/ezflow-ezpackage) - Dynamic Content Layouts.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `ezsystems/ezflow`
+
+  </details>
+
+- [ezgmaplocation-ezpackage](https://github.com/se7enxweb/ezgmaplocation-ezpackage) - Exponential Google Mapping Location solution within an extension.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `ezsystems/ezgmaplocation`
 
   </details>
 
@@ -1641,11 +1385,35 @@ Site packages install a complete site with content classes, content and design t
 
   </details>
 
+- [ezstarrating-ezpackage](https://github.com/se7enxweb/ezstarrating-ezpackage) - Star Rating is an extension that allows the addition of a rating system to Exponential content objects via a dedicated datatype. The current version allows ratings between 1 and 5 stars; users can vote once per session.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `ezsystems/ezstarrating`
+
+  </details>
+
 - [ezwebin](https://github.com/se7enxweb/ezwebin) - (READ-ONLY) Subtree split from se7enxweb/ezwebin-ezpackage, for everyone to use via composer installation tool.
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   Composer: `se7enxweb/ezwebin` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwebin-ls-extension`
+
+  </details>
+
+- [ezwebin-ezpackage](https://github.com/se7enxweb/ezwebin-ezpackage) - Future home of a refreshed design extension for Exponential.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Smarty · Fork of `ezsystems/ezwebin`
+
+  </details>
+
+- [ezwt-ezpackage](https://github.com/se7enxweb/ezwt-ezpackage) - Exponential website toolbar extension. Great for editing small to medium sized website content by untrained end users.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Smarty · Fork of `ezsystems/ezwt`
 
   </details>
 
@@ -1655,7 +1423,7 @@ Site packages install a complete site with content classes, content and design t
 
   The source of Plain site, the stripped site package of Exponential: one folder per package, unpacked. The setup wizard, the kickstarter and exp:install download the built archive (.ezpkg) from the package server, exponential.packages.exponential.earth; this ...
 
-  The package is built and tested for Exponential 6.0.15. It was written by eZ Systems (vendor "eZ systems", package format 3.8.0, version 1.1-2) and is kept here with its original files, headers and license.
+  The folder has a package.xml (name, version, dependencies, install items) and the files the package installs. It needs no other package and no content classes beyond those of a new installation.
 
   PHP
 
@@ -1667,7 +1435,7 @@ Site packages install a complete site with content classes, content and design t
 
   The source of the 7x site packages of Exponential: one folder per package, unpacked. The setup wizard, the kickstarter and exp:install download the built archives (.ezpkg) from the package server, exponential.packages.exponential.earth; this repository is ...
 
-  Each folder has a package.xml (name, version, dependencies, install items), a documents/LICENCE and the files the package installs.
+  The page layouts of the two multisite websites are not in these packages. The installer seeds them from the share/.dba files of the sevenx_themes_media and explayouts extensions, which the Exponential installation must have.
 
   PHP
 
@@ -1711,11 +1479,9 @@ Site packages install a complete site with content classes, content and design t
 
 Datatypes, content classes, workflows, relations, media, forms, calendars, comments and the many other extensions that shape what editors can create and how it is published.
 
-- [accolorpicker](https://github.com/se7enxweb/accolorpicker) - Choose color from color picker tool box If you need a datatype where you can choose a color from a color picker toolbox then this extension (datatype) is for you.
+- [accolorpicker](https://github.com/se7enxweb/accolorpicker) - Repository of the accolorpicker project.
 
   <details><summary>☑️ Officially Approved</summary>
-
-  Choose color from color picker tool box If you need a datatype where you can choose a color from a color picker toolbox then this extension (datatype) is for you. Just put an extension in the extension folder, activate it via admin and regenerate autoloads.
 
   Composer: `se7enxweb/accolorpicker` · License: GPL-2.0 · JavaScript · Fork of `trentinodigitale/accolorpicker`
 
@@ -1729,9 +1495,23 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   If you already have the (ExtensionSettings) block, just add the second line.
 
-  This file may be distributed and/or modified under the terms of the "GNU General Public License" version 2 as published by the Free Software Foundation
+  This file is provided AS IS with NO WARRANTY OF ANY KIND, INCLUDING THE WARRANTY OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
 
   Composer: `se7enxweb/addcollabrule` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/addcollabrule`
+
+  </details>
+
+- [alcapon](https://github.com/se7enxweb/alcapon) - Give your Exponential installation the power of Capistrano.
+
+  <details><summary>⏳ Status pending</summary>
+
+  AlCapON is a simple recipe for Capistrano, the well-known deployment toolbox. It helps you dealing with simple task such as pushing your code to your webserver(s), clearing cache, etc.
+
+  IMPORTANT: this package is currently under development, please consider testing it on a preproduction environment before going further. Please also do read the "Known bugs" section carefully.
+
+  CAPISTRANO dependency : we recommand not to use Capistrano )= 2.15 which for some reason broke something see alafon/alcapon#7 and
+
+  Ruby · Fork of `dspe/alcapon`
 
   </details>
 
@@ -1771,9 +1551,9 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension which provides a simple event (output filter) which tidys website html output before it is sent to the browser.
 
-  The complete license agreement is included in the LICENSE file.
+  Using BC Markup Tidy Output Filter under the terms of the GNU GPL is free (as in freedom).
 
-  BC Markup Tidy Output Filter is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License or at your option a later version.
+  Regenerate Exponential Platform / Exponential autoloads (Required).
 
   Composer: `brookinsconsulting/bcmarkuptidyoutputfilter` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcmarkuptidyoutputfilter`
 
@@ -1949,9 +1729,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  expenhancedlink is an Exponential 4 datatype implementation of the ngenhancedlink field type. It is ported from the Netgen ibexa-fieldtype-enhanced-link package so that content classes and demo data using ngenhancedlink can be installed and rendered on ...
-
-  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+  exp_enhanced_link is an Exponential 4 datatype implementation of the ngenhancedlink field type. It is ported from the Netgen ibexa-fieldtype-enhanced-link package so that content classes and demo data using ngenhancedlink can be installed and rendered on ...
 
   Composer: `se7enxweb/exp_enhanced_link` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
 
@@ -1962,8 +1740,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   The Base package provides the basic infrastructure that all packages rely on. Therefore every component relies on this package.
-
-  This is the Exponential Components fork of zetacomponents/Base, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Base component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -1977,8 +1753,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   A component that allows you to use configuration files in different formats. The formats include the standard .ini file, and an array based format.
 
-  This is the Exponential Components fork of zetacomponents/Configuration, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Configuration component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-configuration` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Configuration`
@@ -1990,8 +1764,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   A set of classes to do different actions with the console (also called shell). It can render a progress bar, tables and a status bar and contains a class for parsing command line options.
-
-  This is the Exponential Components fork of zetacomponents/ConsoleTools, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components ConsoleTools component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -2005,8 +1777,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   A component for creating pie charts, line graphs and other kinds of diagrams.
 
-  This is the Exponential Components fork of zetacomponents/Graph, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Graph component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-graph` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Graph`
@@ -2018,8 +1788,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending</summary>
 
   This class allows you to analyse image files in different ways. At least the MIME type of the file is returned. In some cases (JPEG, TIFF and GIF) additional information is gathered as well.
-
-  This is the Exponential Components fork of zetacomponents/ImageAnalysis, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components ImageAnalysis component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -2033,8 +1801,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   A set of classes to apply different filters on images, such as colour changes, resizing and special effects.
 
-  This is the Exponential Components fork of zetacomponents/ImageConversion, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components ImageConversion component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-image-conversion` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/ImageConversion`
@@ -2046,8 +1812,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   The MvcTools component provides functionality for request parsing, routing, dispatching, views and response writing. With the tools in this component you can very easily build an MVC framework.
-
-  This is the Exponential Components fork of zetacomponents/MvcTools, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components MvcTools component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -2061,8 +1825,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This component allows you to store an arbitrary data structures to a fixed database table. The component provides all the functionality needed to fetch, list, delete etc these datastructures.
 
-  This is the Exponential Components fork of zetacomponents/PersistentObject, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components PersistentObject component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-persistent-object` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/PersistentObject`
@@ -2074,8 +1836,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   The SignalSlot component implements a mechanism for inter and intra object communication through the use of signals and slots.
-
-  This is the Exponential Components fork of zetacomponents/SignalSlot, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components SignalSlot component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -2089,8 +1849,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Provides access to common system variables, such as CPU type and speed, and the available amount of memory.
 
-  This is the Exponential Components fork of zetacomponents/SystemInformation, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components SystemInformation component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-system-information` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/SystemInformation`
@@ -2102,8 +1860,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   This component allows you to set up and run your own WebDAV (RFC 2518) server, to enable online content editing for the users of your system through the WebDAV HTTP extension.
-
-  This is the Exponential Components fork of zetacomponents/Webdav, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Webdav component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -2117,11 +1873,21 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The purpose of the Workflow component is to provide the core functionality of an activity-based workflow system including the definition and execution of workflow specifications.
 
-  This is the Exponential Components fork of zetacomponents/Workflow, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Workflow component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-workflow` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Workflow`
+
+  </details>
+
+- [exponential-extensions-awesome-documentation](https://github.com/se7enxweb/exponential-extensions-awesome-documentation) - Exponential Awesome! A curated awesome list of Exponential CMS repositories, extensions and tools! (Sorry for the wait!).
+
+  <details><summary>⏳ Status pending</summary>
+
+  Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week.
+
+  The status of each entry comes from the public metadata of its repository: the GitHub topics supported, approved, community or deprecated, else extra.exponential.status in composer.json, else in extension.xml.
+
+  Python
 
   </details>
 
@@ -2131,9 +1897,9 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This repository provides a complete and accurate mirror static html of the website http:/doc.ez.no
 
-  The complete license agreement is included in the LICENSE.md file.
+  Using Exponential Legacy : Documentation under the terms of the GNU GFDL is free (as in freedom).
 
-  Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License,Version 1.2 or any later version published by the Free Soft- ware Foundation; with no Invariant Sections, no Front-Cover Texts, and no ...
+  Simply visit our publicly hosted mirror of this repository at
 
   HTML · Fork of `brookinsconsulting/doc.mirror.ezpublishlegacy.com`
 
@@ -2173,7 +1939,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension is based on QH Autosave by Quoc-Huy NGUYEN DINH
 
-  The admin's preview pane is Exp.autosave.Preview. The edit templates of this extension (design/admin and design/ezwebin, content/edit/autosave.tpl) show both in use.
+  {exp_config} {ezscript_require array 'ezjsc::jquery', 'exp::core::shared', 'exp::io', 'exp::autosave'  } Exp.readyfunction $ { var as = new Exp.autosave.AutoSubmit{ form: '#editform', action ...
 
   Composer: `se7enxweb/ezautosave` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezautosave`
 
@@ -2239,6 +2005,22 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [ezeventdemo](https://github.com/se7enxweb/ezeventdemo) - Repository of the ezeventdemo project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `arfaram/ezeventdemo`
+
+  </details>
+
+- [ezexceed-guide](https://github.com/se7enxweb/ezexceed-guide) - The actual documentation site uses GitHub pages and the gh-pages branch is merged in from master.
+
+  <details><summary>⏳ Status pending</summary>
+
+  HTML · Fork of `brookinsconsulting/ezexceed-guide`
+
+  </details>
+
 - [ezexceed-site](https://github.com/se7enxweb/ezexceed-site) - Ezexceed.com.
 
   <details><summary>🤝 Official Community Project</summary>
@@ -2246,6 +2028,14 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
   Composer: `se7enxweb/ezexceed-site` · PHP )=8.0 · HTML · Fork of `brookinsconsulting/ezexceed-site`
+
+  </details>
+
+- [ezextensions](https://github.com/se7enxweb/ezextensions) - Exponential extensions (archive).
+
+  <details><summary>⏳ Status pending</summary>
+
+  Smarty · Fork of `mosarg/ezextensions`
 
   </details>
 
@@ -2283,6 +2073,16 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [ezformtoken](https://github.com/se7enxweb/ezformtoken) - This repository is not used anymore, the code has been moved in the Exponential repository in the extension folder.
+
+  <details><summary>⏳ Status pending</summary>
+
+  If you are about to create a pull request, please do it against the Exponential repository.
+
+  Fork of `ezsystems/ezformtoken`
+
+  </details>
+
 - [ezgmaplocation](https://github.com/se7enxweb/ezgmaplocation) - (READ-ONLY) Subtree split from se7enxweb/ezgmaplocation-ezpackage, for use via composer.
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
@@ -2307,7 +2107,17 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   eZ Image Editor uses: - jQuery - jQuery UI - Some jQuery plugins: - colorpicker - Jcrop
 
+  Q: Why do I get a message "The image is not loaded because of a server error." after I click 'Edit' button in image attribute? A: That is because there is a connection error. Please check log file to see the log.
+
   Composer: `se7enxweb/ezie` · License: GPL-2.0-or-later · JavaScript · Fork of `ezsystems/ezie` · Replaced by `expimageeditor`
+
+  </details>
+
+- [ezini](https://github.com/se7enxweb/ezini) - Repository of the ezini project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `OpencontentCoop/ezini`
 
   </details>
 
@@ -2337,6 +2147,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Please read the update instructions located in the update folder of the extension to get further information about how to migrate from one version to another.
 
+  Some problems are more common than others. The most common ones are listed in the FAQ.
+
   Composer: `se7enxweb/ezlightbox` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezlightbox`
 
   </details>
@@ -2348,6 +2160,14 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   The mbpaex extension allows you to define a lifetime for how long passwords should be valid. Once a password has expired it the extension will ask the user to create a new password.
 
   Composer: `se7enxweb/ezmbpaex` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezmbpaex`
+
+  </details>
+
+- [eznetbeans](https://github.com/se7enxweb/eznetbeans) - Repository of the eznetbeans project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Java · Fork of `tutei/eznetbeans`
 
   </details>
 
@@ -2381,6 +2201,26 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [ezpublish-configurator](https://github.com/se7enxweb/ezpublish-configurator) - A way to configure Exponential, when using a multi stage environment.
+
+  <details><summary>⏳ Status pending</summary>
+
+  A way to configure Exponential 4 installations, when using a multi stage environment for instance int, stage or prod.
+
+  Here is a small configuration file that holds sensitive database credentials.
+
+  Composer: `psd/ezpublish-configurator` · PHP )=5.3.3 · PHP · Fork of `p7s1digital/ezpublish-configurator`
+
+  </details>
+
+- [ezpublish-documentation](https://github.com/se7enxweb/ezpublish-documentation) - Exponential Documentation (from mugo.ca Partners).
+
+  <details><summary>⏳ Status pending</summary>
+
+  HTML · Fork of `mugoweb/ezpublish-legacy-doc`
+
+  </details>
+
 - [ezpublish-newrelic](https://github.com/se7enxweb/ezpublish-newrelic) - Repository of the ezpublish-newrelic project.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -2389,11 +2229,75 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [ezpublish-version-tester](https://github.com/se7enxweb/ezpublish-version-tester) - Smoke test for known wersions of eZ: install via composer and run test suite if available.
+
+  <details><summary>⏳ Status pending</summary>
+
+  The purpose of this repository is to verify which versions of eZPublish5 and eZPlatform can be successfully installed using composer, if possible including execution of the behat-based test suite(s).
+
+  Fork of `kaliop-uk/ezpublish-version-tester`
+
+  </details>
+
+- [ezpublishblog_imagemap](https://github.com/se7enxweb/ezpublishblog_imagemap) - Free Exponential Extension.
+
+  <details><summary>⏳ Status pending</summary>
+
+  JavaScript · Fork of `dhossl/eZ-Publish-Blog`
+
+  </details>
+
+- [eZPublishProxyConnect](https://github.com/se7enxweb/eZPublishProxyConnect) - Vanilla Proxy Connect plugin for Exponential.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `lolautruche/eZPublishProxyConnect`
+
+  </details>
+
+- [ezregion](https://github.com/se7enxweb/ezregion) - EZ region is an extension to the Exponential 2.x web cms. eZ region is not a killer app, but it made Exponential one for me!
+
+  <details><summary>⏳ Status pending</summary>
+
+  eZ region is an extention to the Exponential  web cms package.
+
+  eZ region provides a lookup table of what some call regions or states, depending on the country.
+
+  eZ region is an added dependacy to eZ address. eZ region was based off the eZ country module. eZ regions are each associated with an eZ country. eZ region design is dependant on the eZ address and eZ country modules.
+
+  PHP · Fork of `brookinsconsulting/ezregion`
+
+  </details>
+
 - [eZRSS2](https://github.com/se7enxweb/eZRSS2) - Extend original eZRSS from Exponential.
 
   <details><summary>☑️ Officially Approved</summary>
 
   Composer: `se7enxweb/ezrss2` · PHP )=8.0 · PHP · Fork of `dspe/eZRSS2`
+
+  </details>
+
+- [ezscan](https://github.com/se7enxweb/ezscan) - Repository of the ezscan project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Shell · Fork of `OpencontentCoop/ezscan`
+
+  </details>
+
+- [ezsh](https://github.com/se7enxweb/ezsh) - PsySH implementation for Exponential 5+.
+
+  <details><summary>⏳ Status pending</summary>
+
+  eZ Debug Shell is an interactive CLI debugger for eZ Platform. It is built on top of PsySH and thus acts as a Read-eval-print-loop (aka repl).
+
+  It allows you to debug live code in the context of an Exponential application, avoiding to create CLI commands.
+
+  This will install ezsh executable into the ~/.composer/vendor/bin folder.
+
+  Starting from here, you'll be able to evaluate any kind of code in the context of your project.
+
+  Composer: `lolautruche/ezsh` · License: MIT · PHP · Fork of `lolautruche/ezsh`
 
   </details>
 
@@ -2415,6 +2319,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The eZ Star Rating module contains images and CSS from Komodo media
 
+  (if you already have the (ExtensionSettings) block, just add the second line)
+
   Composer: `se7enxweb/ezstarrating` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezstarrating-ls-extension`
 
   </details>
@@ -2429,6 +2335,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Login to user facing website where the ezwebin website toolbar (ezwt) extension is activated. Required.
 
+  Style Editor will be displayed in website toolbar icon list.
+
   Composer: `se7enxweb/ezstyleeditor` · PHP )=5.0.0 · License: GPL-2.0-or-later · JavaScript · Fork of `ezsystems/ezstyleeditor`
 
   </details>
@@ -2440,6 +2348,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   It is for site builders and editors who need customer feedback forms, member questionnaires, registrations, quizzes or simple polls without writing code.
 
   To use it on some siteaccesses only, put ActiveAccessExtensions()=ezsurvey into those siteaccesses' site.ini.append.php instead, and keep it active in the admin siteaccess.
+
+  (sql/postgresql/schema.sql plus indices.sql, and sql/oracle/schema.sql, for the other databases.) The classes can also be imported in Setup ) Packages ) Import new package from extension/ezsurvey/packages/.
 
   Composer: `se7enxweb/ezsurvey` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `ezsystems/ezsurvey`
 
@@ -2508,6 +2418,36 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   Edit classes and add attributes using the relevant datatype.
 
   Composer: `se7enxweb/ezuniquedatatypes` · License: GPL-2.0 · PHP · Fork of `eab-dev/ezuniquedatatypes`
+
+  </details>
+
+- [ezupgrade](https://github.com/se7enxweb/ezupgrade) - Stand-alone application (not an Exponential extension) automating the process of upgrading an Exponential installation.
+
+  <details><summary>⏳ Status pending</summary>
+
+  eZUpgrade is stand-alone application (not an Exponential extension) automating the process of upgrading an Exponential installation.
+
+  Using eZUpgrade is as easy as checking it out on the server where the upgraded installation will reside, inputting some configuration settings, and running ezupgrade from the command line.
+
+  eZUpgrade makes a point of doing as little as possible to the original (source) installation. Still, the application is delivered as-is without any warranties of any kind.
+
+  PHP · Fork of `ezcommunity/ezupgrade`
+
+  </details>
+
+- [ezurlfilterchinese](https://github.com/se7enxweb/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
+
+  <details><summary>⏳ Status pending</summary>
+
+  This project is provided as is, completely free of use and charge.
+
+  It has undergone the very minimal testing, and I take no responsibility for anything it might cause to your website, carreer, kids or anything. Sorry
+
+  This extension enables Exponential  URLs to be transliterated from Chinese to non UTF-8 characters.
+
+  Uncompress the archive in your Exponential extension/ folder. Enable the extension as usual.
+
+  PHP · Fork of `bdunogier/ezurlfilterchinese`
 
   </details>
 
@@ -2633,6 +2573,18 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [jdfilter](https://github.com/se7enxweb/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
+
+  <details><summary>⏳ Status pending</summary>
+
+  URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess. Will create URLs for Chinese translation of an object using (by default) the English name of the object, if an English translation exists. See
+
+  Only works with Simplified Chinese (Chi-CN) but could be modified/extended.
+
+  PHP · Fork of `eab-dev/jdfilter`
+
+  </details>
+
 - [jvembedtag](https://github.com/se7enxweb/jvembedtag) - Collection of custom tags for Exponential, to embed external content like from Spotify, YouTube, DailyMotion or Vimeo.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -2726,6 +2678,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   This Exponential extension comes with a new datatype for images. The datatype features an enhanced image upload interface supporting drag and drop of images.
 
   The array key is the ratio identifier 'standard' or 'square'. So a single attribute instance is able to store multiple images (that's different to the Exponential standard image datatype). Do not confuse 'ratio' with image aliases.
+
+  It will upload a given $imagePath (with optional fileName and creationTime) to the image server. The imagePath can be a local image or remote image specified as a URL.
 
   Composer: `mugoweb/mugo_dam` · License: GPL-2.0-only · PHP · Fork of `mugoweb/mugo_dam`
 
@@ -2981,7 +2935,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This is a simple tool to send configuration files to this @mail web service.
 
-  $t = new nxcSerenataTemplate( 'CONFIRMATION' ); $t-)setHeader( 'user', 'SUPER' ); $t-)set( 'Activity', 'Y' ); $t-)set( 'TOTALCOSTOF_STAY', '888' );
+  $t = new nxcSerenataTemplate( 'CONFIRMATION' ); $t-)setHeader( 'user', 'SUPER' ); $t-)set( 'Activity', 'Y' ); $t-)set( 'TOTAL_COST_OF_STAY', '888' );
 
   $config = $t-)getEML(); nxcSerenata::get()-)send( ' ', $config ); // or $t-)send( ' ' );
 
@@ -2993,9 +2947,13 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  The complete license agreement is included in the doc/LICENSE file.
+  Using NXC Social Networks under the terms of the GNU GPL is free (as in freedom).
 
-  NXC Social Networks is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 2 of the License.
+  Exponential version - Make sure you use Exponential version 5.x (required) or higher.
+
+  PHP Extensions - Make sure you have the PHP curl extension installed
+
+  Read the FAQ - Some problems are more common than others. The most common ones are listed in the the doc/FAQ.
 
   Composer: `nxc/nxc_social_networks` · License: GPL-2.0 · PHP · Fork of `nxc/nxc_social_networks`
 
@@ -3168,6 +3126,12 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   <details><summary>☑️ Officially Approved</summary>
 
   It is aimed at developers who want a starting point for a Dropbox import, not at site editors looking for a finished tool.
+
+  The dashboard also reads AccessType (FullDropbox, the default, or AppFolder) from the same group.
+
+  Files are created through the kernel's upload handling, so the class used for each file type comes from upload.ini ((CreateSettings) MimeClassMap()), as for a file uploaded in the admin.
+
+  These are the steps the extension was designed for. With the code as it is they do not complete (see Current state).
 
   Composer: `se7enxweb/ocdropbox` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/ocdropbox`
 
@@ -3397,8 +3361,6 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Grazie a questa licenza, qualsiasi utente gode delle quattro libertà fondamentali: Libertà di eseguire il programma come si desidera, per qualsiasi scopo (libertà 0).
-
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
   Composer: `opencontent/octranslate` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/octranslate`
@@ -3441,9 +3403,9 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Grazie a questa licenza, qualsiasi utente di OpenAgenda gode delle quattro libertà fondamentali: Libertà di eseguire il programma come si desidera, per qualsiasi scopo (libertà 0).
-
   1-bis A tal fine, le pubbliche amministrazioni prima di procedere all’acquisto, secondo le procedure di cui al codice di cui al decreto legislativo n.
+
+  1-ter Ove dalla valutazione comparativa di tipo tecnico ed economico, secondo i criteri di cui al comma 1-bis, risulti motivatamente l’impossibilità di accedere a soluzioni già disponibili all’interno della pubblica amministrazione, o a software liberi o a ...
 
   Composer: `opencontent/openpa_agenda-ls` · License: GPL-2.0 · JavaScript · Fork of `OpencontentCoop/openpa_agenda`
 
@@ -3499,13 +3461,13 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
-- [openpa_sensor](https://github.com/se7enxweb/openpa_sensor) - OpenSegnalazioni favorisce il dialogo con i cittadini: raccoglie suggerimenti, osservazioni e segnalazioni legate al territorio di competenza; permette al cittadino di seguire la procedura in tempo reale; supporta la ...
+- [openpa_sensor](https://github.com/se7enxweb/openpa_sensor) - Grazie a questa licenza, qualsiasi utente di OpenSegnalazioni gode delle quattro libertà fondamentali: Libertà di eseguire il programma come si desidera, per qualsiasi scopo (libertà 0).
 
   <details><summary>🤝 Official Community Project</summary>
 
-  OpenSegnalazioni favorisce il dialogo con i cittadini: raccoglie suggerimenti, osservazioni e segnalazioni legate al territorio di competenza; permette al cittadino di seguire la procedura in tempo reale; supporta la gestione delle procedure interne all’ente ...
+  1-bis A tal fine, le pubbliche amministrazioni prima di procedere all’acquisto, secondo le procedure di cui al codice di cui al decreto legislativo n.
 
-  Grazie a questa licenza, qualsiasi utente di OpenSegnalazioni gode delle quattro libertà fondamentali: Libertà di eseguire il programma come si desidera, per qualsiasi scopo (libertà 0).
+  1-ter Ove dalla valutazione comparativa di tipo tecnico ed economico, secondo i criteri di cui al comma 1-bis, risulti motivatamente l’impossibilità di accedere a soluzioni già disponibili all’interno della pubblica amministrazione, o a software liberi o a ...
 
   Composer: `opencontent/openpa_sensor-ls` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/openpa_sensor`
 
@@ -3575,7 +3537,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   OWOrFilter (for OpenWide Object Relations Filter) provides an extended attribute filter for "Object relation" and "Object relations" datatypes. This filter supports basic logical operators. This will work with single relations as well as multiple.
 
-  {def $nodeList = fetch(content, list, hash(parentnodeid, XX, extendedattributefilter, hash( 'id', 'orfilter', 'params', array( array('classe1/attribut1', 61) ) )))}
+  {def $nodeList = fetch(content, list, hash(parent_node_id, XX, extended_attribute_filter, hash( 'id', 'orfilter', 'params', array( array('classe1/attribut1', 61) ) )))}
 
   Composer: `se7enxweb/oworfilter` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWOrFilter`
 
@@ -3597,6 +3559,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The Exponential legacy installer places the extension in extension/owtranslate. Then continue with step 2 of the manual installation.
 
+  Open the Translation tab and choose Generation in the left menu (/translate/generation). Tick the extensions to scan and press Send generation.
+
   Composer: `se7enxweb/owtranslate` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWTranslate`
 
   </details>
@@ -3613,9 +3577,11 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+  The Power content module allows one-click publishing or pre-filling of attributes, similar to the Object Creator extension  However, it uses content/edit for the final processing.
 
-  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+  This module has one big advantage: it can deal with any type of attribute, even new custom ones.
+
+  The main idea is to add new attributes that are going to contain the values you want instead of the default ones on ez publish. This module associate these new fields with standard fields that exist when editing with the default edit template.
 
   Composer: `se7enxweb/powercontent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `heliopsis/powercontent`
 
@@ -3729,6 +3695,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Per poter compilare i sorgenti (CSS / JS) è richiesta l’installazione di Node.js / npm.
 
+  le directory design/designitalia/stylesheets design/designitalia/javascript conterranno i file CSS e JavaScript compilati.
+
   Composer: `opencontent/trentinofamiglia` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/trentinofamiglia`
 
   </details>
@@ -3743,7 +3711,17 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   You can create a fork, make some changes and do pull requests.
 
+  You can do it all online, just learn how to use GitHub and enjoy social coding.
+
   Composer: `se7enxweb/tuteisocial` · PHP )=8.0 · PHP · Fork of `tutei/tuteisocial`
+
+  </details>
+
+- [vagrant-ezpublish](https://github.com/se7enxweb/vagrant-ezpublish) - Repository of the vagrant-ezpublish project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Puppet · Fork of `dspe/vagrant-ezpublish`
 
   </details>
 
@@ -3796,6 +3774,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
   It is for site builders who want a forum inside their Exponential site rather than a separate forum application. Expect to adapt the templates to your design: the extension ships working but plain templates.
 
   Better still, copy the templates you want to change into your own design extension and keep this one untouched.
+
+  This creates xrowforum_notification, xrowforum_viewcount, xrowforum_rank, xrowforum_pm_messages and xrowforum_pm_network. The scripts drop these tables first if they exist.
 
   Composer: `se7enxweb/xrowforum` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `xrowgmbh/xrowforum`
 
@@ -3867,9 +3847,9 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Use these functions according to eZJscore extension: - xrowsass - xrowsassrequire - xrowsassload - xrowsassfiles
+  Use these functions according to eZJscore extension: - xrowsass - xrowsass_require - xrowsass_load - xrowsassfiles
 
-  optional The packer generates a copy of the packed file which has a static filename This could be useful for providing the css-file for external services. path: example.com/var/cache/public/ _packed.css
+  optional The packer generates a copy of the packed file which has a static filename This could be useful for providing the css-file for external services. path: example.com/var/cache/public/ packed.css
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
@@ -3897,7 +3877,9 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   This extension implements a solution to provide the ability to change the administration UI locale (language) on the fly. This solution requires and provides an extension based kernel class overrides to store cache by siteaccess name + locale identifier and ...
 
-  The complete license agreement is included in the LICENSE file.
+  Using BC Document Reader under the terms of the GNU GPL is free (as in freedom).
+
+  How to complete the following dependencies setup (if not already provided by your installation) is covered later in the README.md documentation
 
   Composer: `se7enxweb/bcswitchadminlanguage` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcswitchadminlanguage`
 
@@ -3916,6 +3898,10 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
   <details><summary>☑️ Officially Approved</summary>
 
   Provides a template fetch function and an Ajax call to interface with various whois servers.
+
+  $whois = fetch( 'whois', 'info', hash( 'domain', $domain_name )) Information held at the Registrar {if $whois.expiry_date} Expiry date: {$whois.expiry_date/wash} {/if} {if $whois.registrar} Registrar: {$whois.registrar/wash} {/if} {if $whois.owner} Owner ...
+
+  $.ez 'ezjscwhois::info::'+domain, {http_accept: 'JSON'}, function ezp_data  { if  ezp_data.error_text  { alert ezp_data.error_text ; } else { $"#whoisfeedback".html " Domain details: " ;
 
   Composer: `se7enxweb/eabwhois` · PHP )=8.0 · PHP · Fork of `eab-dev/eabwhois`
 
@@ -3954,6 +3940,8 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
   Originally based on SmileFCKeditor by Smile (2006). Maintained and updated for PHP 8 compatibility and modern browser support.
 
   Copy or symlink the expfckeditorhtmlblock directory into your Exponential extension/ folder.
+
+  Edit fckeditor/fckconfig.js and modify the FCKConfig.ToolbarSets("Default") array to enable or reorder toolbar buttons.
 
   Composer: `se7enxweb/expfckeditorhtmlblock` · License: GPL-2.0-or-later · JavaScript · Fork of `brookinsconsulting/smilefckeditor` · Replaced by `se7enxweb/exp_oe_tiptap`
 
@@ -4063,6 +4051,18 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   </details>
 
+- [ezoe](https://github.com/se7enxweb/ezoe) - Online Editor for Exponential.
+
+  <details><summary>⏳ Status pending</summary>
+
+  This repository is not used anymore, the code has been moved in the Exponential repository in the extension folder.
+
+  If you are about to create a pull request, please do it against the Exponential repository.
+
+  Fork of `ezsystems/ezoe`
+
+  </details>
+
 - [ezoe_smilies](https://github.com/se7enxweb/ezoe_smilies) - Stub for an Exponential Online Editor smilies plugin.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -4079,7 +4079,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The current version is 2.3.16. The changes of this version are in doc/changelogs/2.3.16.md, older ones in doc/changelogs/.
 
-  GNU General Public License v2.0 (or any later version). The complete license is in the LICENSE file.
+  See INSTALL: installation, configuration, the settings reference of every feature, the console commands and the cronjobs.
 
   Composer: `se7enxweb/ezoracle` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezoracle`
 
@@ -4103,13 +4103,19 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>⛔ Officially Deprecated</summary>
 
-  This extension is distributed as GNU General Public License v2. A copy of the GPL v2 can be found in the ezpostgresqlcluster/LICENSE file.This extension provides an implementation of the Exponential clustering feature for PostgreSQL databases.
-
   See: ezpostgresqlcluster/INSTALL.md (the file named INSTALL in the same directory you found this file)
 
   Official status: Officially Deprecated for Exponential 6 (replaced by kernel).
 
   Composer: `se7enxweb/ezpostgresqlcluster` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezpostgresqlcluster` · Replaced by `kernel`
+
+  </details>
+
+- [eZRestDebugger](https://github.com/se7enxweb/eZRestDebugger) - Debugger application for Exponential REST interface.
+
+  <details><summary>⏳ Status pending</summary>
+
+  JavaScript · Fork of `lolautruche/eZRestDebugger`
 
   </details>
 
@@ -4169,9 +4175,9 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>☑️ Officially Approved</summary>
 
-  mugoviewextras == An extension to manage page elements around the content area. It allows administrators to configure those areas (view_extras) in the admin interface.
+  mugo_view_extras == An extension to manage page elements around the content area. It allows administrators to configure those areas (view_extras) in the admin interface.
 
-  This is useful if you have template not in context of a nodeid and you use another template in the same request which sets the default viewextra array.
+  This is useful if you have template not in context of a node_id and you use another template in the same request which sets the default view_extra array.
 
   Composer: `se7enxweb/mugo_view_extras` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_view_extras`
 
@@ -4235,7 +4241,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The biggest difference is that the input will be validated against a regular expression. This enables you to make sure the input meets certain criteria.
 
-  It can act like a regular "Text line" datatype by allowing all input (regexp: /.*/).
+  It can act like a regular "Text line" datatype by allowing all input (regexp: /./).
 
   Composer: `se7enxweb/regexpline` · License: GPL-2.0-or-later · PHP · Fork of `xrowgmbh/regexpline`
 
@@ -4245,7 +4251,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  sevenxdse** puts a full database editor into the Exponential administration. It embeds AdminNeo (a maintained fork of Adminer) as a module of its own, behind the administration's login and role policies, so an administrator can browse and edit tables, run ...
+  sevenx_dse puts a full database editor into the Exponential administration. It embeds AdminNeo (a maintained fork of Adminer) as a module of its own, behind the administration's login and role policies, so an administrator can browse and edit tables, run SQL ...
 
   It is meant for site administrators and developers who already have full control of an installation and need direct access to its database now and then: checking a row, repairing data after a failed import, exporting a table, running a one-off query.
 
@@ -4279,6 +4285,8 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   or download a release archive from GitHub releases and unpack it to extension/xrowadmin.
 
+  Log in to the administration interface: the Admin tab appears in the top menu for every user whose role grants admin/menu (see Permissions).
+
   Composer: `se7enxweb/xrowadmin` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `xrowgmbh/xrowadmin`
 
   </details>
@@ -4299,9 +4307,9 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The functoinality is depending on the features set of the OData Producer fpr PHP Project.
 
-  /folder /folder(NodeID=2) /folder(NodeID=2)?$skip=10 /folder(NodeID=2)?$skip=100&$top=100 /folder(NodeID=2)?$skip=10&$orderby=contentpublished asc /folder(NodeID=2)?$skip=10&$orderby=contentpublished desc ...
+  /folder /folder(NodeID=2) /folder(NodeID=2)?$skip=10 /folder(NodeID=2)?$skip=100&$top=100 /folder(NodeID=2)?$skip=10&$orderby=content_published asc /folder(NodeID=2)?$skip=10&$orderby=content_published desc ...
 
-  Possible "order by" Paramenter - contentpublished - contentmodified - contentstate - section - priority - path - owner - name - classname - class_identifier - depth
+  Possible "order by" Paramenter - content_published - content_modified - content_state - section - priority - path - owner - name - class_name - class_identifier - depth
 
   Composer: `xrow/xrowodata-ls` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/xrowodata`
 
@@ -4317,7 +4325,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   For using your own font styles install this on your server and configure the xrowsvg.ini
 
-  (Settings) * set here your own templates for loading this in evg-editor in the backend during editing an object
+  (Settings)  set here your own templates for loading this in evg-editor in the backend during editing an object
 
   Composer: `xrow/xrowsvg-ls` · License: GPL-2.0 · JavaScript · Fork of `xrowgmbh/xrowsvg`
 
@@ -4373,7 +4381,11 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   BC Website Statistics is a certified extension for Exponential providing the submission of information, page view statistics and order purchase statistics to google.
 
-  The complete license agreement is included in the doc/LICENSE file.
+  Make sure you use Exponential version 4.0.0 or higher. Recommended 4.0.0. Tested with 4.0.0
+
+  Make sure you have PHP 5.1 or higher. Recommended 5.2. Tested with 5.2.3
+
+  Make sure you have installed Exponential on a webserver that is reachable from the internet.
 
   Composer: `se7enxweb/bcwebsitestatistics` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcwebsitestatistics`
 
@@ -4400,6 +4412,8 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
   exppaystack lets the Exponential shop take payments through Paystack: cards and M-Pesa mobile money (and every other channel Paystack offers your account), in KES, USD or any currency Paystack enables for you.
 
   The buyer's browser is never trusted: an order is marked paid only after Paystack's API says that this exact reference was a successful payment of this exact order, amount and currency.
+
+  The secret key never goes into an INI file, a template or Git.
 
   Composer: `se7enxweb/exppaystack` · PHP ^7.4 or ^8.0 · License: GPL-2.0-or-later · PHP
 
@@ -4443,7 +4457,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   The current version of eZ PayPal Payment Gateway is (ExtensionVersion). You can find details about changes for this version in doc/changelogs/CHANGELOG-(ExtensionVersion)
 
-  eZ PayPal Payment Gateway is dual licensed. You can choose between the GNU GPL and the Exponential Professional Licence.
+  Make sure you have installed Exponential on a webserver that is reachable by the PayPal service.
 
   Composer: `se7enxweb/ezpaypal` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `mugoweb/ezpaypal` · Replaced by `se7enxweb/sevenx_paypal`
 
@@ -4525,7 +4539,9 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   The Exponential legacy installer places the extension in extension/nxc_saferpay.
 
-  The extension reads saferpay.ini. Do not edit the copy in extension/nxcsaferpay/settings/; put your values in settings/override/saferpay.ini.append.php.
+  The extension reads saferpay.ini. Do not edit the copy in extension/nxc_saferpay/settings/; put your values in settings/override/saferpay.ini.append.php.
+
+  These are the defaults of every new transaction. Your code can override each of them per transaction (see Usage).
 
   Composer: `se7enxweb/nxc_saferpay` · PHP )=8.0 · PHP · Fork of `nxc/nxc_saferpay`
 
@@ -4657,8 +4673,6 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   The component allows you construct and/or parse Mail messages conforming to the mail standard. It has support for attachments, multipart messages and HTML mail. It also interfaces with SMTP to send mail or IMAP, POP3 or mbox to retrieve e-mail.
 
-  This is the Exponential Components fork of zetacomponents/Mail, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Mail component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-mail` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Mail`
@@ -4672,6 +4686,8 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
   eZ Newsletter (eznewsletter) is a newsletter extension for Exponential 6.x. Editors write a newsletter issue as an ordinary content object, choose who receives it, preview it, and a cronjob sends it to the subscribers of one or more subscription lists.
 
   It is meant for site owners and integrators who want newsletters managed inside the CMS rather than in an external mailing service.
+
+  When the type is not personalized, (name) is replaced with an empty string.
 
   Composer: `se7enxweb/eznewsletter` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `xrowgmbh/eznewsletter` · Replaced by `se7enxweb/cjw_newsletter`
 
@@ -4823,8 +4839,6 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   The purpose of the Authentication component is to provide support for different means of identification and authentication of users using different providers and protocols.
 
-  This is the Exponential Components fork of zetacomponents/Authentication, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Authentication component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-authentication` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Authentication`
@@ -4836,8 +4850,6 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
   <details><summary>⏳ Status pending</summary>
 
   The purpose of the Authentication component is to provide support for different means of identification and authentication of users using different providers and protocols.
-
-  This is the Exponential Components fork of zetacomponents/AuthenticationDatabaseTiein, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Authentication Database Tiein component on current ...
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -4864,6 +4876,8 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
   A companion extension for accessing your datas within eZ Publish.
 
   Configuration is made in ezgithub.ini. Please take a look at the original file in the settings folder of this extension.
+
+  {def $content = fetch(github-project, content, hash(username, $username, project, $project))}
 
   Composer: `se7enxweb/ezgithub` · PHP )=8.0 · PHP · Fork of `lolautruche/eZGithub`
 
@@ -4901,9 +4915,11 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Copy the ezwt extension to your existing Exponential installation, then enable it in the Administration Interface (in the Extensions menu under the Setup tab).
 
-  {def $userhash = concat( $currentuser.roleidlist/implode( '' ), '', $currentuser.limitedassignmentvaluelist/implode( '_' ) )}
+  {def $user_hash = concat( $current_user.role_id_list/implode( '' ), '', $current_user.limited_assignment_value_list/implode( '' ) )}
 
   Wrapping cache blocks around eZ Website Toolbar in pagelayout.tpl template prevent additional SQL calls to database server.
+
+  In content/edit.tpl or its override file, include: {include uri='design:parts/website_toolbar_edit.tpl'}
 
   Composer: `se7enxweb/ezwt` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwt-ls-extension` · Replaced by `se7enxweb/expwt`
 
@@ -4929,9 +4945,11 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>⛔ Officially Deprecated</summary>
 
-  This file may be distributed and/or modified under the terms of the GNU General Public License version 2 as published by the Free Software Foundation and appearing in the file LICENSE.GPL included in the packaging of this file.
+  This datatype was developed to make it possible to send binary files collected from forms as multipart MIME emails.
 
-  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+  The Enhanced eZBinaryfile datatype makes it possible to use the information collector functionality to allow anonymous users to send files as attachments.
+
+  Enhanced eZBinaryfile can be used to allow people to attach documents to contact forms.
 
   Composer: `netgen/enhancedezbinaryfile` · License: GPL-2.0-only · PHP · Fork of `netgen/enhancedezbinaryfile`
 
@@ -4971,7 +4989,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Extension is based on jQuery component and runs smoothly with eZ JS Core.
 
-  For better faceting results we created new type of field for Solr. Existing ezfdftext can be used but it likes to concatenate words so suggestions will not be relevant.
+  For better faceting results we created new type of field for Solr. Existing ezf_df_text can be used but it likes to concatenate words so suggestions will not be relevant.
 
   Composer: `se7enxweb/ngsuggest` · PHP )=8.0 · JavaScript · Fork of `netgen/ngsuggest`
 
@@ -5015,11 +5033,11 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   </details>
 
-- [occookielaw](https://github.com/se7enxweb/occookielaw) - L'estensione inietta automaticamente nel pagelayout il template occookielaw/design/standard/templates/injectinpage_layout.tpl ricavato da.
+- [occookielaw](https://github.com/se7enxweb/occookielaw) - L'estensione inietta automaticamente nel pagelayout il template occookielaw/design/standard/templates/inject_in_page_layout.tpl ricavato da.
 
   <details><summary>☑️ Officially Approved</summary>
 
-  L'estensione inietta automaticamente nel pagelayout il template occookielaw/design/standard/templates/injectinpage_layout.tpl ricavato da
+  L'estensione inietta automaticamente nel pagelayout il template occookielaw/design/standard/templates/inject_in_page_layout.tpl ricavato da
 
   Non serve inserire template a mano, il filtro di output sostituisce il testo con il contenuto del template.
 
@@ -5111,6 +5129,8 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   If you already have the (ExtensionSettings) block, just add the second line.
 
+  To use, simply add a reCAPTCHA attribute to your content class.
+
   Composer: `se7enxweb/recaptcha` · PHP )=7.2.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/recaptcha`
 
   </details>
@@ -5121,9 +5141,11 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   7x Two-Factor and Social Authentication extension for Exponential 6.x.
 
-  sevenxauthentication2fa adds two-factor authentication and OAuth social-login handlers to Exponential 6.x. It is built to work on Exponential 6.x installations with minimal dependencies, while remaining compatible with PHP 8.5.8.
+  sevenx_authentication_2fa adds two-factor authentication and OAuth social-login handlers to Exponential 6.x. It is built to work on Exponential 6.x installations with minimal dependencies, while remaining compatible with PHP 8.5.8.
 
   Then activate the extension and regenerate autoloads as described above.
+
+  If settings/site.ini already contains LoginHandler()=standard, that line should be removed or commented so the override order takes effect.
 
   Composer: `se7enxweb/sevenx_authentication_2fa` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP
 
@@ -5219,9 +5241,9 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   This extension implements a solution to provides a template operator and fetch functions that provide additional Exponential RSS feed functionality within templates.
 
-  The complete license agreement is included in the LICENSE file.
+  Using BC RSS Feeds under the terms of the GNU GPL is free (as in freedom).
 
-  BC RSS Feeds is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License or at your option a later version.
+  The solution is configured to work virtually by default once properly installed.
 
   Composer: `se7enxweb/bcrssfeeds` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcrssfeeds`
 
@@ -5261,8 +5283,6 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   This component handles parsing and creating RSS1, RSS2 and Atom feeds, with support for different feed modules (dc, content, creativeCommons, geo, iTunes).
 
-  This is the Exponential Components fork of zetacomponents/Feed, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Feed component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-feed` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Feed`
@@ -5281,6 +5301,16 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   </details>
 
+- [ezfind-solr-scripts](https://github.com/se7enxweb/ezfind-solr-scripts) - EZ Find init scripts.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Once installed, better schedule a night restart to free java ram
+
+  Shell · Fork of `Opencontent/ezfind-solr-scripts`
+
+  </details>
+
 - [ezmemcachedcluster](https://github.com/se7enxweb/ezmemcachedcluster) - (Deprecated) A previous labs feature for using memcache(d) for caching DFS Cluster metadata.
 
   <details><summary>⛔ Officially Deprecated</summary>
@@ -5291,21 +5321,9 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   You might consider PHPMemcachedAdmin for debugging purpose. It will help you check keys stored in Memcached.
 
+  Additionnaly, any errors occuring via index_cluster.php (like while serving binary files) are logged in the default PHP's error_log.
+
   Composer: `se7enxweb/ezmemcachedcluster` · PHP )=8.0 · PHP · Fork of `ezcommunity/ezmemcachedcluster`
-
-  </details>
-
-- [ezplatformsearch](https://github.com/se7enxweb/ezplatformsearch) - EZ Platform Search is an Exponential extension that integrates eZ Platform search capabilities into Exponential.
-
-  <details><summary>🤝 Official Community Project</summary>
-
-  eZ Platform Search is an Exponential extension that integrates eZ Platform search capabilities into Exponential legacy.
-
-  This extension is useful when you wish to run eZ Platform with legacy administration installed and you don't want to maintain two search indexes, one for eZ Platform and one for legacy.
-
-  This extension is aiming to support only legacy search with SearchViewHandling configuration value set to default, thus it will not work if you directly used eZ Find (either in PHP or templates).
-
-  Composer: `netgen/ezplatformsearch` · License: GPL-2.0-only · PHP · Fork of `netgen/ezplatformsearch`
 
   </details>
 
@@ -5327,9 +5345,11 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   The eZRSSFeed extension contains a configurable rssfeed toolbar for displaying rssfeeds on your site. It also contains a rssfeed template operator for fetching rssfeeds into a template
 
-  The complete license agreement is included in the LICENSE file.
+  Using eZ RSS Feed under the terms of the GNU GPL is free (as in freedom).
 
-  eZ RSS Feed is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License or at your option a later version.
+  This solution was created to provide a simple way to fetch and display rss feed content within your own website templates.
+
+  Extract the ezrssfeed.tar.gz in your Exponential extension directory.
 
   Composer: `brookinsconsulting/ezrssfeed` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/ezrssfeed`
 
@@ -5368,6 +5388,12 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
   <details><summary>☑️ Officially Approved</summary>
 
   HwSEO contains helpers used for SEO purposes in Exponential (tested and developed on community project 2011.7).
+
+  A common example is the default language switcher, which will redirect to the URL containing the alias from the current translation.
+
+  The hwseoredirect operator checks if the current node is using the correct translation of the URL alias and redirects to the translated one in case of another translation (will send a 301 response to redirect to in the example above).
+
+  Use the operator in your pagelayout.tpl after you got the pagedata object.
 
   Composer: `se7enxweb/hwseo` · PHP )=8.0 · PHP · Fork of `holzweg/hwseo`
 
@@ -5487,8 +5513,6 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   OW RobotsTxt provide a content class and its override to manage robot.txt on production and no-production environnement.
 
-  This program is free software; you can redistribute it and/or modify it under the terms of version 2.0 of the GNU General Public License as published by the Free Software Foundation.
-
   Composer: `se7enxweb/owrobotstxt` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWRobotsTxt`
 
   </details>
@@ -5503,21 +5527,9 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   You can use OWSeo variables like "SiteName", "PathString" or "ContentName" in your rules
 
-  It's also possible to use attribute names like "{attributeidentifier}" in rules to create dynamic content. You can use condition with "/" {attributeidentifier1/attribute_identifier2} : if a content is not defined, it will use the other field
+  It's also possible to use attribute names like "{attribute_identifier}" in rules to create dynamic content. You can use condition with "/" {attribute_identifier1/attribute_identifier2} : if a content is not defined, it will use the other field
 
   Composer: `se7enxweb/owseo` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSeo`
-
-  </details>
-
-- [SevenxExpPlatformNGSubtreeCopyWithLayouts](https://github.com/se7enxweb/SevenxExpPlatformNGSubtreeCopyWithLayouts) - Exponential Platform Nexus v5 / Ibexa DXP OSS + NG Layouts - Copy Subtree and Retain Section, Object State, NG Layout Assignment Meta Datas. Great for active developers!
-
-  <details><summary>⏳ Status pending</summary>
-
-  Ibexa's built-in LocationService::copySubtree() creates new locations with new IDs but loses three pieces of metadata that are not part of content versions: the Netgen Layouts resolver rules, the section assignment, and the object state assignments.
-
-  The project's existing composer.json autoload entry "App\\": "src/" covers this namespace automatically — no additional PSR-4 entry is needed and none was added adding a second overlapping entry triggers Symfony's DebugClassLoader to double-include the bundle ...
-
-  Composer: `se7enxweb/exp-platform-ng-subtree-copy-with-layouts` · PHP )=8.2 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -5599,7 +5611,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   Base frontend extension for Exponential 6 (Exponential fork) that ships Bootstrap 5 and Bootstrap Icons — fully local, with no CDN dependency. Contains pure, unmodified Bootstrap; it is not tied to any specific customer, theme or corporate design.
 
-  The Bootstrap files themselves are unmodified vendor downloads from getbootstrap.com and icons.getbootstrap.com and are covered by the MIT license of the Bootstrap authors. The glue templates of this extension are GPLv2.
+  The extension registers itself via settings/design.ini.append.php (DesignExtensions()=cjw_bootstrap5) in the universal fallback design standard — so it works regardless of which design (SiteDesign) the siteaccess uses, and does not need to be copied into your ...
 
   Composer: `se7enxweb/cjw-bootstrap5` · PHP )=8.0 · License: GPL-2.0-or-later · SCSS
 
@@ -5625,9 +5637,9 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   The events of the TMV event database (Tourismusverband Mecklenburg-Vorpommern, infomax imxplatform JSON API) for Exponential 6, imported as content objects.
 
-  The templates use the design starter of cjwthemesjumper (content/itemparts/image.tpl, parts/pager.tpl, the cjwi* image aliases).
+  The templates use the design starter of cjw_themes_jumper (content/item_parts/image.tpl, parts/pager.tpl, the cjw_i image aliases).
 
-  The classes come with the cjwmultisitedemocontent package (Nexus v2 TmvBundle package tmv_classes-1.0-1).
+  The classes come with the cjw_multisite_democontent package (Nexus v2 TmvBundle package tmv_classes-1.0-1).
 
   See INSTALL.md; the changes per release are in CHANGELOG.md.
 
@@ -5703,6 +5715,8 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   Per poter compilare i sorgenti (CSS / JS) è richiesta l’installazione di Node.js / npm.
 
+  le directory design/designitalia/stylesheets design/designitalia/javascript conterranno i file CSS e JavaScript compilati.
+
   Composer: `opencontent/openpa_designitalia-ls` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/openpa_designitalia`
 
   </details>
@@ -5739,7 +5753,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   <details><summary>⛔ Officially Deprecated</summary>
 
-  sevenxthemesadmin3 is an extension that allows the integration of a new responsible admin siteaccesss design for the Exponential Administration UI. Supports mobile devices like cell phones and tablets!
+  sevenx_themes_admin3 is an extension that allows the integration of a new responsible admin siteaccesss design for the Exponential Administration UI. Supports mobile devices like cell phones and tablets!
 
   7x is a web design, developement, support and hosting company from North America operating for over 24 years. Formerly known as Brookins Consulting a leader in both the Exponential Partner Community and Exponential Open Source Project.
 
@@ -5755,9 +5769,9 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   This project is an independent extension maintained by 7x for Exponential.
 
-  sevenxthemesadmin_classic is actively maintained and intended for production use where editors need a classic, server-rendered administration interface next to the installation's default administration design.
+  sevenx_themes_admin_classic is actively maintained and intended for production use where editors need a classic, server-rendered administration interface next to the installation's default administration design.
 
-  The switch itself, its toolbar tool (adminuiswitch), its policy and its session handling are part of the Exponential kernel. The extension ships no kernel overrides, no module and no toolbar tool of its own.
+  The switch itself, its toolbar tool (admin_ui_switch), its policy and its session handling are part of the Exponential kernel. The extension ships no kernel overrides, no module and no toolbar tool of its own.
 
   Composer: `se7enxweb/sevenx_themes_admin_classic` · PHP )=5.6 · License: GPL-2.0-or-later · Smarty · Replaced by `kernel`
 
@@ -5767,9 +5781,9 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  7x Themes: Media (extension directory: sevenxthemesmedia) provides the media site design for Exponential 6 / Exponential: the Netgen media-site theme, originally written in Twig, converted to native eZ4 .tpl templates and now hand-maintained — every template ...
+  7x Themes: Media (extension directory: sevenx_themes_media) provides the media site design for Exponential 6 / Exponential: the Netgen media-site theme, originally written in Twig, converted to native eZ4 .tpl templates and now hand-maintained — every ...
 
-  54 operators registered via autoloads/eztemplateautoload.php and activated by (TemplateSettings) ExtensionAutoloadPath()=sevenxthemesmedia, including ngsite, app, exponential, path, contentlink, image, ngimagealias, intro, title, enhancedlink, embedimage ...
+  54 operators registered via autoloads/eztemplateautoload.php and activated by (TemplateSettings) ExtensionAutoloadPath()=sevenx_themes_media, including ngsite, app, exponential, path, content_link, image, ng_image_alias, intro, title, enhanced_link ...
 
   Composer: `se7enxweb/sevenx-themes-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript
 
@@ -5779,11 +5793,9 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
-  The design reactmedia for Exponential 6: the media design of sevenxthemes_media, rendered by React.
+  The design react_media for Exponential 6: the media design of sevenx_themes_media, rendered by React.
 
-  Status: 0.0.1.0, early development. Only the page layout and the front page are rendered by React so far; every other page comes from media through the design chain.
-
-  Activate the extension (ActiveExtensions()=sevenxthemesreact) and give a siteaccess the design list react_media, media, ezwebin, standard, base. doc/siteaccess/react/ sets up a test siteaccess next to the media site, on the same content.
+  Status: 0.0.1.4, early development. React renders the front page, landing and topic pages, articles, blog posts, news, categories, recipes and galleries, and the site map each switched on by name in ssr/site.config.json; the tag cloud and the forgotten ...
 
   Composer: `se7enxweb/sevenx-themes-react` · PHP ^7.4 or ^8.0 · License: MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later · TypeScript
 
@@ -5809,7 +5821,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   I would appreciate feedback on wether the new version is working without problems for you, and what operations you have used.
 
-  This is a command line utility to do the same operations on lots of selected objects/nodes. For instance to move, copy or delete a bunch of nodes.
+  This is intended as a command line tool, allthough it has been set up as a cronjob in case that could come in handy for some tasks.
 
   Composer: `se7enxweb/batchtool` · PHP )=8.0 · PHP · Fork of `arnebratt/Batchtool`
 
@@ -5835,9 +5847,11 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   This extension which provides a simple ajax based alternative to the default shop/orderlist module view report.
 
-  The complete license agreement is included in the LICENSE file.
+  Using BC eZ Extension Skeleton under the terms of the GNU GPL is free (as in freedom).
 
-  BC eZ Extension Skeleton is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License or at your option a later version.
+  Some problems are more common than others. The most common ones are listed in the the doc/FAQ.md
+
+  Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
   Composer: `brookinsconsulting/bcezextensionskeleton` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcezextensionskeleton`
 
@@ -5879,7 +5893,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Extension : dataimport Requires : Exponential 4.x.x Authors : Marius Eliassen Philipp Kamps (pkamps(at_).mugo.ca)
+  Extension : data_import Requires : Exponential 4.x.x Authors : Marius Eliassen Philipp Kamps (pkamps(at).mugo.ca)
 
   Summary : The purpose of that extension is to import data from a given data source (like xml/csv documents) into the Exponential content tree. This extension is under the GPL.
 
@@ -5927,6 +5941,8 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   This is a fork of eZChangeclass by Bartek Modzelewski. Two forks of it were in circulation and neither was safe to run here.
 
+  The OpenContent fork fixed that and added guards, but carried its own faults: a conversion that failed part way through was never rolled back, and the batch script could not terminate if an object refused to convert.
+
   Composer: `se7enxweb/expchangeclass` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
 
   </details>
@@ -5936,8 +5952,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   A solution for caching, supporting multiple backends allowing you to specify the best performing solution for your caching-problem.
-
-  This is the Exponential Components fork of zetacomponents/Cache, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Cache component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -5951,8 +5965,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   A lightweight database layer on top of PHP's PDO that allows you to utilize a database without having to take care of differences in SQL dialects.
 
-  This is the Exponential Components fork of zetacomponents/Database, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Database component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-database` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Database`
@@ -5965,8 +5977,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   This component provides a set of classes that help you to debug an application. It provides timers and report generators for different formats that give a summary of warnings and errors that occurred within your application.
 
-  This is the Exponential Components fork of zetacomponents/Debug, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components Debug component on current PHP versions.
-
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-debug` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Debug`
@@ -5978,8 +5988,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   Allows you to log events or audit trails into files or other storage spaces in different formats.
-
-  This is the Exponential Components fork of zetacomponents/EventLog, maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else who uses the Zeta Components EventLog component on current PHP versions.
 
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
@@ -6020,6 +6028,14 @@ APIs, template operators, caching backends, database drivers, job queues, import
   Approval workflow event with support for selecting multiple approvers, and author selected approvers. It also allows the approves to edit the pending objects, and can be used to create multistep approval workflows.
 
   Composer: `se7enxweb/ezapprove2` · PHP )=8.0 · PHP · Fork of `eab-dev/ezapprove2`
+
+  </details>
+
+- [ezcommunity2-contributions](https://github.com/se7enxweb/ezcommunity2-contributions) - (Deprecated Contribution Archives) eZ Community 2.x PHP/MySQL CMS based on Exponential 2.x.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `brookinsconsulting/ezcommunity2-contributions`
 
   </details>
 
@@ -6109,6 +6125,14 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   </details>
 
+- [ezpnormalizelatlng](https://github.com/se7enxweb/ezpnormalizelatlng) - An Exponential script extension which provides a simple example of how to normalize content attribute data / content.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `brookinsconsulting/ezpnormalizelatlng`
+
+  </details>
+
 - [ezprestapi](https://github.com/se7enxweb/ezprestapi) - Exponential 6 REST API v2 content provider for updating Exponential Content Remotely. Great for smarter developers!
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
@@ -6132,6 +6156,14 @@ APIs, template operators, caching backends, database drivers, job queues, import
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/ezprestapi).
 
   Composer: `se7enxweb/ezprestapiprovider` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezprestapiprovider` · Replaced by `se7enxweb/ezprestapi`
+
+  </details>
+
+- [ezprofilerblock](https://github.com/se7enxweb/ezprofilerblock) - Repository of the ezprofilerblock project.
+
+  <details><summary>⏳ Status pending</summary>
+
+  PHP · Fork of `arfaram/ezprofilerblock`
 
   </details>
 
@@ -6223,6 +6255,8 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Optional options: --offset=VALUE Offset from the starting row --limit=VALUE Limit number of imported records
 
+  Handlers are responsible for parsing the input data and mapping the data to an Exponential content object. See the examples directory for an extension containing a sample handler which imports data from an Excel 2007 file.
+
   PHP · Fork of `holzweg/hwezimport`
 
   </details>
@@ -6245,7 +6279,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   As you can see the script takes the extension name as a parameter. We also redirect the output of the script into a file that we place into the German translation folder.
 
-  To export a translation file as a CSV, build a URL like this mugoi18n/csv/&lt;extensionname&gt;/&lt;locale&gt;
+  To export a translation file as a CSV, build a URL like this mugo_i18n/csv/&lt;extension_name&gt;/&lt;locale&gt;
 
   Composer: `se7enxweb/mugo_i18n` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_i18n`
 
@@ -6316,8 +6350,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
   <details><summary>☑️ Officially Approved</summary>
 
   Netgen Symfony Tools is an Exponential 4 extension that provides a way to include Twig templates, as well as running Symfony sub-requests, directly from the Exponential templates.
-
-  This extension is published under GNU GPLv2 license and as such can be freely used and modified.
 
   Composer: `se7enxweb/ngsymfonytools` · License: GPL-2.0-or-later · PHP · Fork of `netgen/ngsymfonytools`
 
@@ -6401,13 +6433,15 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   </details>
 
-- [occronjobs](https://github.com/se7enxweb/occronjobs) - An Exponential extension that brings the site's cronjobs into the administration interface. From the admin you can:.
+- [occronjobs](https://github.com/se7enxweb/occronjobs) - It is meant for site administrators and integrators who want to check or re-run a cronjob without opening a shell on the server, for example after an import failed or while testing a new cronjob part.
 
   <details><summary>☑️ Officially Approved</summary>
 
-  It is meant for site administrators and integrators who want to check or re-run a cronjob without opening a shell on the server, for example after an import failed or while testing a new cronjob part.
-
   The extension was written by OpenContent and is maintained by 7x for Exponential 6.x.
+
+  All settings are in extension/occronjobs/settings/occronjobs.ini. Override them in settings/override/occronjobs.ini.append.php rather than editing the file.
+
+  Without the tab the pages are reached through the Crontab viewer link the extension adds to the Setup menu ((Leftmenu_setup)).
 
   Composer: `se7enxweb/occronjobs` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/occronjobs`
 
@@ -6442,6 +6476,10 @@ APIs, template operators, caching backends, database drivers, job queues, import
   <details><summary>🤝 Official Community Project</summary>
 
   Il principale vantaggio è la possibilità di cacheare pagine in base allo User Context utilizzando il metodo usato da FosHttpCache
+
+  Per l'invalidamento della cache è previsto un header custom X-Instance configurabile in site.ini
+
+  E' consigliato impostare l'header anche a livello di VirtualHost in modo da taggare anche gli asset e le immagini.
 
   Composer: `opencontent/ocfoshttpcache-ls` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocfoshttpcache`
 
@@ -6521,7 +6559,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   OW Script Logger provides a class to log events in different files depending on the script started. The logs are also recorded in database and visible from the back-end.
 
-  This program is free software; you can redistribute it and/or modify it under the terms of version 2.0 of the GNU General Public License as published by the Free Software Foundation.
+  Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
   Composer: `se7enxweb/owscriptlogger` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWScriptLogger`
 
@@ -6536,6 +6574,8 @@ APIs, template operators, caching backends, database drivers, job queues, import
   In this case, you can use OWSimpleOperator. You will save time and you will have more readable and maintainable operators.
 
   If an operator argument is optional, you have to set the default value to null.
+
+  If you want more than 10 arguments for your operator, you have to override the $max_operator_parameter attribute.
 
   Composer: `se7enxweb/owsimpleoperator` · PHP )=5.0.0 · License: GPL-3.0-or-later · PHP · Fork of `brookinsconsulting/OWSimpleOperator`
 
@@ -6561,18 +6601,6 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   </details>
 
-- [sevenx_exponential_platform_v5_database_translator](https://github.com/se7enxweb/sevenx_exponential_platform_v5_database_translator) - The solution in one sentence -- Intercept every SQL query just before it hits the wire and every result row just after it comes back from the wire — rewriting legacy names outbound and Ibexa names inbound — so neither ...
-
-  <details><summary>🤝 Official Community Project</summary>
-
-  An Exponential extension that makes a fully unmodified Exponential kernel operate transparently on top of an Ibexa DXP 5.0+ database schema — the database whose tables are named ibexa rather than the legacy ez, ezcobj, ezcontentobject prefixes.
-
-  It works by subclassing the three concrete DB handler classes (eZMySQLiDB, eZSQLite3DB, and eZPostgreSQLDB) and intercepting every SQL statement and every result row at the lowest possible layer, rewriting legacy names outbound and Ibexa names inbound, so the ...
-
-  Composer: `se7enxweb/sevenx_exponential_platform_v5_database_translator` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP
-
-  </details>
-
 - [sevenx_smarty](https://github.com/se7enxweb/sevenx_smarty) - Exponential extension which provides for a brand new way to use smarty based template engine templates enhanced with Exponential features for any Exponential compatible installations via a separate extension providing ...
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
@@ -6593,7 +6621,9 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Cache entries are stored in Redis/Valkey with TTL based expiry, generation locks and reverse node / subtree indexes so that publishing content selectively purges the affected cache entries.
 
-  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+  If the kernel does not yet contain these calls, the same hooks can be applied as a manual patch. The current rollout (which kernels are already patched) is tracked in /root/bin/doc/SEVENX_VALKEY_CACHE_ROLLOUT.md.
+
+  Then activate the extension and regenerate autoloads as described above.
 
   Composer: `se7enxweb/sevenx_valkey_cache` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
 
@@ -6605,9 +6635,11 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   The sitelink operator is the root operator for all of the operators provided by this class by returning the URL string for the given input value.
 
-  An integer value representing the id of an object. If this input option is desired, the node\id parameter must** be set to false.
+  An integer value representing the id of an object. If this input option is desired, the node\id parameter must be set to false.
 
   Specify if the returned URL string should be an absolute or relative URL.
+
+  Allow internal PHP debugging to be used for a single use of sitelink without the debug output for all calls to sitelink.
 
   Composer: `se7enxweb/sitelink` · PHP )=8.0 · PHP · Fork of `ezpublishlegacy/sitelink`
 
@@ -6631,9 +6663,9 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  strreplace is an Exponential extension that exposes PHP's native strreplace() function as the {ezstr_replace} template operator, allowing search-and-replace operations directly inside Exponential templates.
+  str_replace is an Exponential extension that exposes PHP's native str_replace() function as the {ezstr_replace} template operator, allowing search-and-replace operations directly inside Exponential templates.
 
-  The extension registers a single template operator, ezstrreplace, which wraps PHP's built-in strreplace(). It is lightweight, dependency-free, and compatible with any Exponential installation.
+  The extension registers a single template operator, ezstr_replace, which wraps PHP's built-in str_replace(). It is lightweight, dependency-free, and compatible with any Exponential installation.
 
   If the (ExtensionSettings) block already exists, just append the second line.
 
@@ -6664,6 +6696,10 @@ APIs, template operators, caching backends, database drivers, job queues, import
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   The master and 5.x branches are compatible with Exponential 5.x+
+
+  Using Swark under the terms of the GNU GPL is free (as in freedom).
+
+  Make sure you use Exponential version 5.x (required) or higher.
 
   Composer: `se7enxweb/swark` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/swark`
 
@@ -6697,7 +6733,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   ﻿Microsoft SQL Server database extension for Exponential 4.x and SQL Server 2005/2008
 
-  2.1. Copy the proper dll from extension/mssql/share/sqlsrv to your PHP extension directory 2.2. Edit the php.ini php.ini extension=phpsqlsrv53tsvc9.dll
+  2.1. Copy the proper dll from extension/mssql/share/sqlsrv to your PHP extension directory 2.2. Edit the php.ini php.ini extension=php_sqlsrv_53_ts_vc9.dll
 
   1. Install the dblib PHP extension ) yum install php-5.3-mssql-zend-server 2. Add the following line to the /etc/freetds.conf
 
@@ -6707,528 +6743,70 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   </details>
 
-## Forks of upstream projects
+## Libraries
 
-7x keeps forks of the projects Exponential builds on or grew next to, so that installations keep working when the original stops: Symfony bundles of the platform line, libraries and frameworks. They follow their upstream and carry 7x fixes where needed.
+Libraries the Exponential kernel and its extensions depend on, and forks 7x keeps alive for them: expcomponents (Zeta Components), SOAP, mail and other PHP and JavaScript projects.
 
-### Platform, Ibexa and Netgen bundles
-
-Forks of the Symfony bundles of the Exponential Platform line (eZ Platform, Ibexa) and of Netgen, Novactive, Kaliop, Open Wide and other vendors, kept installable for the Platform distributions.
-
-- [.github](https://github.com/se7enxweb/.github) - Default community health files.
-- [admin-ui](https://github.com/se7enxweb/admin-ui) - This repository is dedicated to the Ibexa Admin UI Bundle, which contains all the necessary parts to run the Ibexa DXP Back ...
-- [admin-ui-assets](https://github.com/se7enxweb/admin-ui-assets) - To prepare a tag for release you have to run the following command from the root directory of the bundle:.
-- [admin-ui-styles](https://github.com/se7enxweb/admin-ui-styles) - Npm package providing base styles for building admin UI interfaces.
-- [alcapon](https://github.com/se7enxweb/alcapon) - Give your Exponential installation the power of Capistrano.
-- [AlmaviaCXCalameoBundle](https://github.com/se7enxweb/AlmaviaCXCalameoBundle) - Repository of the AlmaviaCXCalameoBundle project.
-- [AlmaviaCXIbexaRichTextExtraBundle](https://github.com/se7enxweb/AlmaviaCXIbexaRichTextExtraBundle) - Bundle that extend the Ibexa Richtext Editor with new features.
-- [AlmaviaCXIbexaTranslationUiBundle](https://github.com/se7enxweb/AlmaviaCXIbexaTranslationUiBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [AlmaviaCXRestrictedSiteAccessBundle](https://github.com/se7enxweb/AlmaviaCXRestrictedSiteAccessBundle) - AlmaviaCX Restricted SiteAccess Bundle provide a restriction of one or more siteaccess by IP addresses for ibexa 4.x in case it ...
-- [AlmaviaCXSyllabsBundle](https://github.com/se7enxweb/AlmaviaCXSyllabsBundle) - Bundle which provide an interface for the Syllabs API.
-- [automated-translation](https://github.com/se7enxweb/automated-translation) - A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to ...
-- [BcDocumentReaderBundle](https://github.com/se7enxweb/BcDocumentReaderBundle) - This bundle implements a solution to detect file download links within XMLBlock content object attribute content and display the ...
-- [BehatBundle](https://github.com/se7enxweb/BehatBundle) - Bundle for common reusable sentance implementations & other common needs for Behat testing in eZ bundles/projects.
-- [better-ibexa-admin-ui](https://github.com/se7enxweb/better-ibexa-admin-ui) - Implements an enhanced administration UI for Ibexa DXP.
-- [bundle-generator](https://github.com/se7enxweb/bundle-generator) - Symfony Bundle generator for Ibexa DXP based projects.
-- [CjwAdminBundle](https://github.com/se7enxweb/CjwAdminBundle) - Technology Study for an AngularJS/eZ REST API based backend.
-- [CjwConfigProcessorBundle](https://github.com/se7enxweb/CjwConfigProcessorBundle) - A bundle for the content management system Ibexa Platform / eZPlatform and the popular Symfony framework.
-- [CjwMultiSiteBundle](https://github.com/se7enxweb/CjwMultiSiteBundle) - Allows multiple fully independant sites within a single eZ Platform installation.
-- [CjwPublishToolsBundle](https://github.com/se7enxweb/CjwPublishToolsBundle) - For Exponential 5 and Symfony.
-- [CjwSummerCampBundle](https://github.com/se7enxweb/CjwSummerCampBundle) - Stuff for eZ Summercamp 2014.
-- [cli](https://github.com/se7enxweb/cli) - The unified tool for managing your Platform.sh services from the command line.
-- [CommentsBundle](https://github.com/se7enxweb/CommentsBundle) - Comment bundle for eZ Platform integrating with Disqus & Facebook and allowing custom integrations.
-- [compatibility-layer](https://github.com/se7enxweb/compatibility-layer) - Repository of the compatibility-layer project.
-- [content-browser](https://github.com/se7enxweb/content-browser) - Netgen Content Browser is a Symfony bundle that provides an interface which selects items from any kind of backend and returns ...
-- [content-browser-docs](https://github.com/se7enxweb/content-browser-docs) - Developer docs for Netgen Content Browser.
-- [content-browser-ezplatform](https://github.com/se7enxweb/content-browser-ezplatform) - Netgen Content Browser & eZ Platform integration.
-- [content-browser-ibexa](https://github.com/se7enxweb/content-browser-ibexa) - Netgen Content Browser & Ibexa DXP integration.
-- [content-forms](https://github.com/se7enxweb/content-forms) - This package provides form-based integration for the Symfony Forms into Content and User objects in Kernel.
-- [cookbook-bundle](https://github.com/se7enxweb/cookbook-bundle) - Exponential Platform / eZ Platform Cookbook Examples. Good Docs!
-- [core](https://github.com/se7enxweb/core) - Exponential Platform DXP (Core v4/v5).
-- [core-persistence](https://github.com/se7enxweb/core-persistence) - This source code is available separately under the following licenses:.
-- [core-search](https://github.com/se7enxweb/core-search) - This source code is available separately under the following licenses:.
-- [crevillo-ezplatform-legacy](https://github.com/se7enxweb/crevillo-ezplatform-legacy) - Install eZ Platfrom and Exponential in one go.
-- [crevillo-ezplatform-sylius](https://github.com/se7enxweb/crevillo-ezplatform-sylius) - Exponential aka eZPlatform and sylius together in one distro.
-- [datatables-bundle](https://github.com/se7enxweb/datatables-bundle) - For Symfony.
-- [ddev-ibexa4-solr](https://github.com/se7enxweb/ddev-ibexa4-solr) - Ibexa 4 Apache Solr installation for DDEV.
-- [DebugManGame](https://github.com/se7enxweb/DebugManGame) - Bug hunting game played on Web Summer Camp.
-- [DemoBundle](https://github.com/se7enxweb/DemoBundle) - Represent a front end web site on Exponential 5, for newer examples for eZ Platform see ezplatform-demo.
-- [design-engine](https://github.com/se7enxweb/design-engine) - This package allows to define fallback order for templates and assets.
-- [design-system](https://github.com/se7enxweb/design-system) - Main repository for Design System - Assets, React Components and Storybook.
-- [design-system-twig](https://github.com/se7enxweb/design-system-twig) - Repository for Design System components made in twig for Symfony.
-- [diff](https://github.com/se7enxweb/diff) - Implementation for PHP, factored out of PHPUnit into a stand-alone component.
-- [docker-development-setup](https://github.com/se7enxweb/docker-development-setup) - Netgen's Docker Development Setup.
-- [docker-redis-cluster](https://github.com/se7enxweb/docker-redis-cluster) - Run a Redis cluster behind a HaProxy server.
-- [doctrine-dbal-schema](https://github.com/se7enxweb/doctrine-dbal-schema) - This Symfony Bundle provides basic abstraction layer for cross-DBMS schema import.
-- [doctrine-schema](https://github.com/se7enxweb/doctrine-schema) - This Symfony Bundle provides basic abstraction layer for cross-DBMS schema import.
-- [DoctrineBundle](https://github.com/se7enxweb/DoctrineBundle) - Symfony Bundle for Doctrine ORM and DBAL.
-- [DoctrineMongoDBBundle](https://github.com/se7enxweb/DoctrineMongoDBBundle) - Integrates Doctrine MongoDB ODM with Symfony.
-- [DpnXmlSitemapBundle](https://github.com/se7enxweb/DpnXmlSitemapBundle) - This bundle generates XML sitemaps for your favourite search engine by extracting sitemap information out of your application's ...
-- [dspe-MyBashConfig](https://github.com/se7enxweb/dspe-MyBashConfig) - This is my .bashrc and .gitconfig file. Use it is at your own risk !
-- [EabCommentBundle](https://github.com/se7enxweb/EabCommentBundle) - An integration of FOSCommentBundle with Exponential.
-- [EabFancyGalleryBundle](https://github.com/se7enxweb/EabFancyGalleryBundle) - A simple gallery bundle for Exponential, using FancyBox.
-- [EabImageFilterBundle](https://github.com/se7enxweb/EabImageFilterBundle) - Exponential 5 bundle for image variation filters.
-- [EabRelatedNodesBundle](https://github.com/se7enxweb/EabRelatedNodesBundle) - Exponential 5 bundle providing a very simple Related Nodes (Related Locations) datatype for Exponential 5.
-- [EabShareButtonsBundle](https://github.com/se7enxweb/EabShareButtonsBundle) - An Exponential 5 bundle extending EzSystemsShareButtonsBundle to add a provider for Pinterest.
-- [EasyAdminBundle](https://github.com/se7enxweb/EasyAdminBundle) - EasyAdmin is a fast, beautiful and modern admin generator for Symfony applications.
-- [EdgarCronBundle](https://github.com/se7enxweb/EdgarCronBundle) - This bundle offer a command that you should use as a cronjob :.
-- [EdgarEzTFABundle](https://github.com/se7enxweb/EdgarEzTFABundle) - Repository of the EdgarEzTFABundle project.
-- [EdgarEzUIAuditBundle](https://github.com/se7enxweb/EdgarEzUIAuditBundle) - This bundle offers interface to configure and exploit information provided when content created, deleted ...
-- [EdgarEzUICronBundle](https://github.com/se7enxweb/EdgarEzUICronBundle) - This bundle offer a command that you should use as a cronjob :.
-- [EmbedTagBundle](https://github.com/se7enxweb/EmbedTagBundle) - Exponential 5 bundle providing custom tags for embedding content (YouTube, Vimeo, DailyMotion...).
-- [eslint-config-ibexa](https://github.com/se7enxweb/eslint-config-ibexa) - If there are is no ui-dev modules, remove corresponding paths from two last commands.
-- [EWZRecaptchaBundle](https://github.com/se7enxweb/EWZRecaptchaBundle) - This bundle provides easy reCAPTCHA form field for Symfony.
-- [example-3rd-party-extension](https://github.com/se7enxweb/example-3rd-party-extension) - This package contains the currency-exchange-rate functionality for Ibexa DXP.
-- [ExtendFormBuilderFieldsBundle](https://github.com/se7enxweb/ExtendFormBuilderFieldsBundle) - Demo Bundle - Extending FormBuilder Fields using eZ Platform Enterprise v2.3+.
-- [ez-amp-bundle](https://github.com/se7enxweb/ez-amp-bundle) - EZ Platform Bundle that provides Accelerated Mobile Pages (AMP) Support.
-- [ez-beginner-tutorial](https://github.com/se7enxweb/ez-beginner-tutorial) - Here are the needed files: assets (CSS, images, JavaScript), complete HTML the files in a state as they are after each step.
-- [ez-class-select-bundle](https://github.com/se7enxweb/ez-class-select-bundle) - Exponential 5 / eZPlatform fieldtype to allow for the selection of classes.
-- [ez-support-tools](https://github.com/se7enxweb/ez-support-tools) - Bundle, provides functionality for system information and in the future tools for identifying issues.
-- [ez47-vagrant](https://github.com/se7enxweb/ez47-vagrant) - Works with Vagrant 1.6.2, VirtualBox 4.3.6. This VagrantFile provide all necessary tools to use Exponential 4.7.
-- [ez5-vagrant](https://github.com/se7enxweb/ez5-vagrant) - Install Exponential 5.x with Vagrant.
-- [ez5_cheatsheet](https://github.com/se7enxweb/ez5_cheatsheet) - In order to have a better experience with this cheatsheet, please visit: (beta version).
-- [EzAccordionBlockBundle](https://github.com/se7enxweb/EzAccordionBlockBundle) - Adding Landingpage accordion block in eZ Platform 1.x Enterprise Edition.
-- [EzBlogBundle](https://github.com/se7enxweb/EzBlogBundle) - Repository showing you step by step how to create a simple blog in pure Exponential 5.
-- [EzCDNBundle](https://github.com/se7enxweb/EzCDNBundle) - This bundle aims to replace or add CDN domain to specific resource provided by web page.
-- [ezcomments-ezpackage](https://github.com/se7enxweb/ezcomments-ezpackage) - EZ Comments introduces a number features which extend the functionality for commenting on content online.
-- [ezcommunity2-contributions](https://github.com/se7enxweb/ezcommunity2-contributions) - (Deprecated Contribution Archives) eZ Community 2.x PHP/MySQL CMS based on Exponential 2.x.
-- [EzCoreExtraBundle](https://github.com/se7enxweb/EzCoreExtraBundle) - Extra features for eZ Platform (v1.x compatible with Exponential 5.4).
-- [ezcs](https://github.com/se7enxweb/ezcs) - This repository contains the configuration for various tools to check the eZ coding standards in different languages.
-- [EzCustomScheduleBlockTemplateBundle](https://github.com/se7enxweb/EzCustomScheduleBlockTemplateBundle) - Customizing eZ Platform 1.x schedule block template.
-- [ezdatabasemigrationschema](https://github.com/se7enxweb/ezdatabasemigrationschema) - This bundle comes with several commands to export, import and drop database table(s) using schema files during or after site ...
-- [ezdataflow-bundle](https://github.com/se7enxweb/ezdataflow-bundle) - Import/export bundle for eZ Platform / Ibexa Content based on Code-Rhapsodie Dataflow.
-- [ezdemo-ezpackage](https://github.com/se7enxweb/ezdemo-ezpackage) - Exponential demo design, released with Exponential Etna (4.7), for 5.x see also corresponding DemoBundle.
-- [ezdemositemenubundle](https://github.com/se7enxweb/ezdemositemenubundle) - This bundle build a navigation in the same way like using KnpMenuBundle.
-- [ezeventdemo](https://github.com/se7enxweb/ezeventdemo) - Repository of the ezeventdemo project.
-- [ezexceed-guide](https://github.com/se7enxweb/ezexceed-guide) - The actual documentation site uses GitHub pages and the gh-pages branch is merged in from master.
-- [eZExceedBundle](https://github.com/se7enxweb/eZExceedBundle) - Symfony / Exponential Platform bundle providing the eZ Exceed solution.
-- [ezextensions](https://github.com/se7enxweb/ezextensions) - Exponential extensions (archive).
-- [ezfind-solr-scripts](https://github.com/se7enxweb/ezfind-solr-scripts) - EZ Find init scripts.
-- [ezfindsearchenginebundle](https://github.com/se7enxweb/ezfindsearchenginebundle) - An eZPublish5 / eZPlatform bundle that wraps the legacy eZFind extension to allow using Solr via the eZ5 API.
-- [ezflow-ezpackage](https://github.com/se7enxweb/ezflow-ezpackage) - Dynamic Content Layouts.
-- [ezforms-bundle](https://github.com/se7enxweb/ezforms-bundle) - Flexible way to associate Symfony forms to Exponential contents.
-- [ezformtoken](https://github.com/se7enxweb/ezformtoken) - This repository is not used anymore, the code has been moved in the Exponential repository in the extension folder.
-- [EzGfmBundle](https://github.com/se7enxweb/EzGfmBundle) - Bundle example.
-- [ezgmaplocation-ezpackage](https://github.com/se7enxweb/ezgmaplocation-ezpackage) - Exponential Google Mapping Location solution within an extension.
-- [ezidentitymanagementbundle](https://github.com/se7enxweb/ezidentitymanagementbundle) - An eZPublish5 / eZPlatform bundle designed to cater all your needs for custom user authentication scenarios.
-- [eziftttbundle](https://github.com/se7enxweb/eziftttbundle) - IFTTT Exponential 5 connector.
-- [ezini](https://github.com/se7enxweb/ezini) - Repository of the ezini project.
-- [EzLandingPageLayoutsBundle](https://github.com/se7enxweb/EzLandingPageLayoutsBundle) - Adding layouts to eZ Platform 1.x Enterprise Edition.
-- [ezlegacy-tools-bundle](https://github.com/se7enxweb/ezlegacy-tools-bundle) - Exponential Tools bundle.
-- [ezloremipsumbundle](https://github.com/se7enxweb/ezloremipsumbundle) - A bundle for eZPublish5 / eZPlatform dedicated to mass-creation of sample/test content.
-- [EzMatrixFieldTypeBundle](https://github.com/se7enxweb/EzMatrixFieldTypeBundle) - Bundle that aims to provide ezmatrix field type for Exponential Platform 5.x and higher.
-- [ezmenubundle](https://github.com/se7enxweb/ezmenubundle) - EzPlatformMenuBundle is a bundle to create multi level navigation in eZ frontend Applications. This bundle is using KnpMenuBundle.
-- [ezmigrationbundle](https://github.com/se7enxweb/ezmigrationbundle) - This bundle makes it easy to handle eZ Platform content upgrades/migrations.
-- [eznetbeans](https://github.com/se7enxweb/eznetbeans) - Repository of the eznetbeans project.
-- [ezoe](https://github.com/se7enxweb/ezoe) - Online Editor for Exponential.
-- [ezpedia](https://github.com/se7enxweb/ezpedia) - Se7enx.com is a community documentation website for Exponential Platform.
-- [ezplatform-activities-log](https://github.com/se7enxweb/ezplatform-activities-log) - UI Interface for several system activities and user history for eZ Platform 3+.
-- [ezplatform-admin-ui](https://github.com/se7enxweb/ezplatform-admin-ui) - Repository dedicated to the Exponmential Platform Admin UI Bundle, Admin UI for eZ Platform v2+.
-- [ezplatform-admin-ui-assets](https://github.com/se7enxweb/ezplatform-admin-ui-assets) - To prepare a tag for release you have to run the following command from the root directory of the bundle:.
-- [ezplatform-admin-ui-modules](https://github.com/se7enxweb/ezplatform-admin-ui-modules) - Repository dedicated to re-useable React JS components for eZ Platform Admin UI.
-- [ezplatform-advanced-search](https://github.com/se7enxweb/ezplatform-advanced-search) - Repository of the ezplatform-advanced-search project.
-- [ezplatform-automated-translation](https://github.com/se7enxweb/ezplatform-automated-translation) - Repository of the ezplatform-automated-translation project.
-- [ezplatform-captcha](https://github.com/se7enxweb/ezplatform-captcha) - One of the request me and my teammates at The Cocktail receive in the last times is to have a captcha mechanism in the admin ...
-- [ezplatform-com](https://github.com/se7enxweb/ezplatform-com) - Choose.exponential.earth - The Exponential Developer Hub for the Open Source PHP CMS Exponential Platform.
-- [ezplatform-content-forms](https://github.com/se7enxweb/ezplatform-content-forms) - This package provides form-based integration for the Symfony Forms into Content and User objects in Kernel.
-- [ezplatform-content-variables](https://github.com/se7enxweb/ezplatform-content-variables) - Fork to contribute.
-- [ezplatform-core](https://github.com/se7enxweb/ezplatform-core) - Repository dedicated to the eZ Platform Core Bundles & Components.
-- [ezplatform-cron](https://github.com/se7enxweb/ezplatform-cron) - This package exposes cron/cron package for use in eZ Platform (or just plain Symfony) via a simle command ezplatform:cron:run.
-- [ezplatform-demo](https://github.com/se7enxweb/ezplatform-demo) - Fork of "ezplatform" meta repository, contains code and dependencies for demo distribution of eZ Platform.
-- [ezplatform-design-engine](https://github.com/se7enxweb/ezplatform-design-engine) - Design fallback system for eZ Platform similar to legacy design fallback system.
-- [ezplatform-drafts-tools](https://github.com/se7enxweb/ezplatform-drafts-tools) - Repository of the ezplatform-drafts-tools project.
-- [ezplatform-ee](https://github.com/se7enxweb/ezplatform-ee) - Fork of the "ezplatform" meta repository, contains changes to composer.json that pull in all dependencies from updates.ez.no for ...
-- [ezplatform-graphql](https://github.com/se7enxweb/ezplatform-graphql) - GraphQL server for eZ Platform, the open source Symfony CMS.
-- [ezplatform-graphql-bundle](https://github.com/se7enxweb/ezplatform-graphql-bundle) - GraphQL server for eZ Platform, the open source Symfony CMS.
-- [ezplatform-graphql-page](https://github.com/se7enxweb/ezplatform-graphql-page) - EZ Platform Enterprise GraphQL integration for the Page FieldType.
-- [ezplatform-http-cache](https://github.com/se7enxweb/ezplatform-http-cache) - HTTP cache handling for eZ Platform, using multi tagging (incl Varnish xkey).
-- [ezplatform-hubspot](https://github.com/se7enxweb/ezplatform-hubspot) - Social Hubspot Bundle for eZ Platform3.0+.
-- [ezplatform-i18n-en_US](https://github.com/se7enxweb/ezplatform-i18n-en_US) - This repository contains the english (United States) eZ Platform translations.
-- [ezplatform-kernel](https://github.com/se7enxweb/ezplatform-kernel) - Exponential Platform Kernel (Repository, MVC layer, Symfony integration).
-- [ezplatform-matrix-fieldtype](https://github.com/se7enxweb/ezplatform-matrix-fieldtype) - Repository dedicated to Matrix Field Type for eZ Platform, it replaces previous version found on ...
-- [ezplatform-omnibox](https://github.com/se7enxweb/ezplatform-omnibox) - Omnibox search for Ibexa DXP (eZ Platform) backend.
-- [ezplatform-query-fieldtype](https://github.com/se7enxweb/ezplatform-query-fieldtype) - EZ Platform field type that lists content items based by querying the repository.
-- [ezplatform-query-fieldtype-original](https://github.com/se7enxweb/ezplatform-query-fieldtype-original) - This Field Type will let a content manager map an executable Repository Query to a Field.
-- [ezplatform-rest](https://github.com/se7enxweb/ezplatform-rest) - Repository containing eZ Platform REST API.
-- [ezplatform-richtext](https://github.com/se7enxweb/ezplatform-richtext) - EZ Platform Rich Text Field Type Bundle.
-- [ezplatform-search](https://github.com/se7enxweb/ezplatform-search) - See the official documentation to learn more about features of Ibexa DXP and Ibexa Open Source.
-- [ezplatform-search-extra](https://github.com/se7enxweb/ezplatform-search-extra) - Netgen's extra bits for eZ Platform search.
-- [ezplatform-site-api](https://github.com/se7enxweb/ezplatform-site-api) - 7x Netgen's Site API is site building productivity layer for Exp/eZ/Ibexa Platform.
-- [ezplatform-socialloginbundle](https://github.com/se7enxweb/ezplatform-socialloginbundle) - EZ Platform is the 6th generation of Exponential, it is built on top of the Symfony framework (Full Stack).
-- [ezplatform-solr-search-engine](https://github.com/se7enxweb/ezplatform-solr-search-engine) - Solr powered search handler for eZ Platform (and branch 1.0 for Exponential 5.4).
-- [ezplatform-standard-design](https://github.com/se7enxweb/ezplatform-standard-design) - This Bundle defines standard Design and Theme to be handled by ezplatform-design-engine.
-- [ezplatform-sylius](https://github.com/se7enxweb/ezplatform-sylius) - EZ Platform and Sylius eCommerce integration.
-- [ezplatform-tinymce-html-fieldtype](https://github.com/se7enxweb/ezplatform-tinymce-html-fieldtype) - EZ Platform TinyMCE HTML Editor for content datatype. Great for flexible developers!
-- [ezplatform-ui-2.0-introduction](https://github.com/se7enxweb/ezplatform-ui-2.0-introduction) - Repo for introduction of v2 UI, "v2_extending_admin" for latests up to-date v2.x steps, for other previews see ...
-- [ezplatform-user](https://github.com/se7enxweb/ezplatform-user) - Repository dedicated to eZ Platform User management.
-- [ezplatform-vagrant](https://github.com/se7enxweb/ezplatform-vagrant) - Install eZ Platform on a VM stack built with Vagrant and Ansible.
-- [ezplatform-xmltext-fieldtype](https://github.com/se7enxweb/ezplatform-xmltext-fieldtype) - (Community co-maintained) XmlText field type for eZ Platform.
-- [ezplatform_rest_api_postman](https://github.com/se7enxweb/ezplatform_rest_api_postman) - Repository of the ezplatform_rest_api_postman project.
-- [ezplatform_symfony_react_demo](https://github.com/se7enxweb/ezplatform_symfony_react_demo) - This example is using Symfony with react integratoin using ezplatform as headless CMS. It is more about the CMS capabilities.
-- [ezpnormalizelatlng](https://github.com/se7enxweb/ezpnormalizelatlng) - An Exponential script extension which provides a simple example of how to normalize content attribute data / content.
-- [EzPriceBundle](https://github.com/se7enxweb/EzPriceBundle) - Support for products price in Exponential 5.x.
-- [ezpricesbundle](https://github.com/se7enxweb/ezpricesbundle) - Repository of the ezpricesbundle project.
-- [ezprofilerblock](https://github.com/se7enxweb/ezprofilerblock) - Repository of the ezprofilerblock project.
-- [ezpublish-community](https://github.com/se7enxweb/ezpublish-community) - (OBSOLETE) Exponential (5.x), has been obsoleted by eZ Platform, the 6th/7th generation of eZ Publish.
-- [ezpublish-community-sylius](https://github.com/se7enxweb/ezpublish-community-sylius) - Exponential 5 & Sylius E-Commerce integration.
-- [ezpublish-configurator](https://github.com/se7enxweb/ezpublish-configurator) - A way to configure Exponential, when using a multi stage environment.
-- [ezpublish-documentation](https://github.com/se7enxweb/ezpublish-documentation) - Exponential Documentation (from mugo.ca Partners).
-- [ezpublish-informaticatrentina-project](https://github.com/se7enxweb/ezpublish-informaticatrentina-project) - Installation of the eZ-Publish Informatica Trentina environment Installation guide.
-- [ezpublish-kernel](https://github.com/se7enxweb/ezpublish-kernel) - Kernel (Repository, MVC layer, REST) for eZ Platform.
-- [ezpublish-tools-bundle](https://github.com/se7enxweb/ezpublish-tools-bundle) - Novactive tools for Exponential 5.
-- [ezpublish-version-tester](https://github.com/se7enxweb/ezpublish-version-tester) - Smoke test for known wersions of eZ: install via composer and run test suite if available.
-- [ezpublishblog_imagemap](https://github.com/se7enxweb/ezpublishblog_imagemap) - Free Exponential Extension.
-- [eZPublishProxyConnect](https://github.com/se7enxweb/eZPublishProxyConnect) - Vanilla Proxy Connect plugin for Exponential.
-- [EzQueryTypeBackportBundle](https://github.com/se7enxweb/EzQueryTypeBackportBundle) - Backport of the eZ Platform QueryType feature to Exponential 5.
-- [ezregion](https://github.com/se7enxweb/ezregion) - EZ region is an extension to the Exponential 2.x web cms. eZ region is not a killer app, but it made Exponential one for me!
-- [EzRelatedInverseContentBundle](https://github.com/se7enxweb/EzRelatedInverseContentBundle) - Repository of the EzRelatedInverseContentBundle project.
-- [eZRestDebugger](https://github.com/se7enxweb/eZRestDebugger) - Debugger application for Exponential REST interface.
-- [ezrestdemobundle](https://github.com/se7enxweb/ezrestdemobundle) - Repository of the ezrestdemobundle project.
-- [ezscan](https://github.com/se7enxweb/ezscan) - Repository of the ezscan project.
-- [ezseobundle](https://github.com/se7enxweb/ezseobundle) - 7x Novactive Exponential / eZ Platform SEO Bundle.
-- [ezsh](https://github.com/se7enxweb/ezsh) - PsySH implementation for Exponential 5+.
-- [ezsiteaccessmatchers-bundle](https://github.com/se7enxweb/ezsiteaccessmatchers-bundle) - EZ platform Bundle providing additional siteaccess matchers.
-- [ezsmartcacheclear-bundle](https://github.com/se7enxweb/ezsmartcacheclear-bundle) - This eZ Platform bundle intends to provide an Exponential like smart cache clearing mechanisme.
-- [ezsocialloginbundle](https://github.com/se7enxweb/ezsocialloginbundle) - Social login for eZ Platform.
-- [ezstarrating-ezpackage](https://github.com/se7enxweb/ezstarrating-ezpackage) - Star Rating is an extension that allows the addition of a rating system to Exponential content objects via a dedicated datatype.
-- [EzSyliusBundle](https://github.com/se7enxweb/EzSyliusBundle) - Bridge between DemoBundle and Sylius.
-- [EzSystemsPrivacyCookieBundle](https://github.com/se7enxweb/EzSystemsPrivacyCookieBundle) - This bundle adds privacy cookie banner into Symfony applications.
-- [eztagsattributetype](https://github.com/se7enxweb/eztagsattributetype) - An attribute type tags to the Landing Page blocks for eZ Platform.
-- [eztoolbox](https://github.com/se7enxweb/eztoolbox) - Bundle used in SQLI projects gathering some bundles like SQLI Entities Manager, SQLI ContentType Installer, SQLI Command ...
-- [ezupgrade](https://github.com/se7enxweb/ezupgrade) - Stand-alone application (not an Exponential extension) automating the process of upgrading an Exponential installation.
-- [ezurlfilterchinese](https://github.com/se7enxweb/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
-- [EzURLTranslatorBundle](https://github.com/se7enxweb/EzURLTranslatorBundle) - Url Translation for eZ Platform.
-- [ezwebin-ezpackage](https://github.com/se7enxweb/ezwebin-ezpackage) - Future home of a refreshed design extension for Exponential.
-- [ezworkflowenginebundle](https://github.com/se7enxweb/ezworkflowenginebundle) - A workflow engine for eZPublish5 / eZPlatform.
-- [ezwt-ezpackage](https://github.com/se7enxweb/ezwt-ezpackage) - Exponential website toolbar extension. Great for editing small to medium sized website content by untrained end users.
-- [EzXmlSitemapBundle](https://github.com/se7enxweb/EzXmlSitemapBundle) - Simple Exponential Symfony Stack Sitemap Generator.
-- [fieldtype-matrix](https://github.com/se7enxweb/fieldtype-matrix) - Repository dedicated to Matrix Field Type for Ibexa DXP and Ibexa Open Source.
-- [fieldtype-query](https://github.com/se7enxweb/fieldtype-query) - This Field Type allows the content manager to map an executable Repository Query to a Field.
-- [fieldtype-richtext](https://github.com/se7enxweb/fieldtype-richtext) - This package contains the RichText (ibexa_richtext) Field Type for Exponential Platform DXP.
-- [FkrCssURLRewriteBundle](https://github.com/se7enxweb/FkrCssURLRewriteBundle) - A small assetic filter for Symfony to fix all url paths at css documents to correct urls.
-- [flysystem-cloudinary](https://github.com/se7enxweb/flysystem-cloudinary) - Cloudinary adapter for Flysystem.
-- [ForlagshusetLegacyIniBundle](https://github.com/se7enxweb/ForlagshusetLegacyIniBundle) - Replace Exponential INI settings files with yaml configuration files.
-- [FOSHttpCache](https://github.com/se7enxweb/FOSHttpCache) - Integrate your PHP application with your HTTP caching proxy.
-- [FOSHttpCacheBundle](https://github.com/se7enxweb/FOSHttpCacheBundle) - Use the FOSHttpCache library in your Symfony2 projects.
-- [FOSJsRoutingBundle](https://github.com/se7enxweb/FOSJsRoutingBundle) - A pretty nice way to expose your Symfony routing to client applications.
-- [Galahad-MailChimp-Synchronizer](https://github.com/se7enxweb/Galahad-MailChimp-Synchronizer) - Lets you synchronize an existing mailing list with MailChimp. The synchronization is one directional (from existing to MailChimp) ...
-- [GampBundle](https://github.com/se7enxweb/GampBundle) - Google Analytics Measurement Protocol bundle for Symfony.
-- [gh-workflows](https://github.com/se7enxweb/gh-workflows) - A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to ...
-- [githubMarkdown](https://github.com/se7enxweb/githubMarkdown) - Convert markdown to html file offline.
-- [graphql](https://github.com/se7enxweb/graphql) - This package contains a GraphQL server implementation for Ibexa DXP and Ibexa Open Source.
-- [graphql-php](https://github.com/se7enxweb/graphql-php) - A PHP port of GraphQL reference implementation.
-- [HtmlPdfApi](https://github.com/se7enxweb/HtmlPdfApi) - An easy way for generating PDF documents from HTML code.
-- [HtmlPdfApiBundle](https://github.com/se7enxweb/HtmlPdfApiBundle) - HTMLPDFAPI provides an easy way for generating PDF documents from HTML code.
-- [http-cache](https://github.com/se7enxweb/http-cache) - This package contains the advanced caching features to provide HTTP cache handling for Ibexa DXP.
-- [hybrid-platform-ui](https://github.com/se7enxweb/hybrid-platform-ui) - Repository of the hybrid-platform-ui project.
-- [i18n](https://github.com/se7enxweb/i18n) - This is a meta repository that centralizes Ibexa translations to ease synchronization with Crowdin.
-- [ibexa-2fa-bundle](https://github.com/se7enxweb/ibexa-2fa-bundle) - This repository is forked from Novactive/NovaeZ2FABundle and upgraded to work with Ibexa 4.x.
-- [ibexa-admin-ui-extra](https://github.com/se7enxweb/ibexa-admin-ui-extra) - Netgen's extra bits for Ibexa CMS Admin UI.
-- [ibexa-breadcrumbs-bundle](https://github.com/se7enxweb/ibexa-breadcrumbs-bundle) - Basic breadcrumb system for ibexa dxp / ezplatform websites.
-- [ibexa-dataflow-bundle](https://github.com/se7enxweb/ibexa-dataflow-bundle) - Ibexa DataflowBundle is a bundle integrating Code Rhapsodie Dataflow bundle into Ibexa 4.0+.
-- [ibexa-docker](https://github.com/se7enxweb/ibexa-docker) - This package contains unsupported Docker building blocks used for some of automated functional testing infrastructure at Ibexa.
-- [Ibexa-documentation-developer](https://github.com/se7enxweb/Ibexa-documentation-developer) - Source for the developer documentation for Ibexa DXP (Formerly eZ Platform).
-- [ibexa-documentation-user](https://github.com/se7enxweb/ibexa-documentation-user) - Source for the user documentation for Ibexa DXP.
-- [ibexa-fieldtype-enhanced-link](https://github.com/se7enxweb/ibexa-fieldtype-enhanced-link) - Enhanced link field type for Ibexa CMS.
-- [ibexa-fieldtype-external-video](https://github.com/se7enxweb/ibexa-fieldtype-external-video) - Repository of the ibexa-fieldtype-external-video project.
-- [ibexa-fieldtype-html-text](https://github.com/se7enxweb/ibexa-fieldtype-html-text) - Html text field type for Ibexa CMS offers the possibility to render WYSIWYG field both on the frontend and in Ibexa ...
-- [ibexa-forms-bundle](https://github.com/se7enxweb/ibexa-forms-bundle) - Integration of Symfony's Form component with Ibexa Platform Public API.
-- [ibexa-legacy-bridge](https://github.com/se7enxweb/ibexa-legacy-bridge) - Formerly LegacyBundle, this was moved out and can be used as a optional bridge between Ibexa OSS and Exponential to simplify ...
-- [ibexa-location-relationlist-fieldtype](https://github.com/se7enxweb/ibexa-location-relationlist-fieldtype) - This Ibexa dxp v.4.x bundle allow developer to add relation to location instead of content.
-- [ibexa-migration-bundle](https://github.com/se7enxweb/ibexa-migration-bundle) - This bundle makes it easy to handle Ibexa DXP 4 content upgrades/migrations.
-- [ibexa-scheduled-visibility](https://github.com/se7enxweb/ibexa-scheduled-visibility) - Content visibility scheduling for Ibexa CMS.
-- [ibexa-search-extra](https://github.com/se7enxweb/ibexa-search-extra) - Netgen's extra search bits for Ibexa CMS.
-- [ibexa-search-filter](https://github.com/se7enxweb/ibexa-search-filter) - Run the following from your website root folder to install Netgen Ibexa Search Filter:.
-- [ibexa-site-api](https://github.com/se7enxweb/ibexa-site-api) - Site building productivity layer for the Ibexa CMS.
-- [ibexa-xmltext-fieldtype](https://github.com/se7enxweb/ibexa-xmltext-fieldtype) - XmlText field type for Ibexa OSS.
-- [IbexaLegacyWorkflow](https://github.com/se7enxweb/IbexaLegacyWorkflow) - Port of the Exponential Workflow framework to Ibexa.
-- [icalBundle](https://github.com/se7enxweb/icalBundle) - Symfony Bundle to manage .ics iCal file (creating and eventually reading).
-- [InlinePdfBundle](https://github.com/se7enxweb/InlinePdfBundle) - An Exponential bundle providing routing and a controller for inline display of PDF files with friendly URL aliases.
-- [javascript-cookie-control](https://github.com/se7enxweb/javascript-cookie-control) - JavaScript module for controling cookie consent on your website.
-- [jdfilter](https://github.com/se7enxweb/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
-- [JjalvarezlPDFjsViewerBundle](https://github.com/se7enxweb/JjalvarezlPDFjsViewerBundle) - PDF.js bundle for Symfony 4.
-- [JMSPaymentBridge](https://github.com/se7enxweb/JMSPaymentBridge) - This bridge allows you to use jms payment plugins but in payum like way.
-- [JMSTranslationBundle](https://github.com/se7enxweb/JMSTranslationBundle) - Puts the Symfony2 Translation Component on steroids.
-- [jquery.ngResponsiveTables](https://github.com/se7enxweb/jquery.ngResponsiveTables) - This jQuery plugin converts regular table view into user friendly table for mobile devices.
-- [KeyMediaBundle](https://github.com/se7enxweb/KeyMediaBundle) - Symfony / Exponential Platform bundle for KeyMedia.
-- [KnpMenu](https://github.com/se7enxweb/KnpMenu) - Menu Library for PHP.
-- [KnpMenuBundle](https://github.com/se7enxweb/KnpMenuBundle) - Object Oriented menus for your Symfony project.
-- [kueueingbundle](https://github.com/se7enxweb/kueueingbundle) - A Symfony Bundle offering functionality related to message queuing systems.
-- [kueueingbundle-demos](https://github.com/se7enxweb/kueueingbundle-demos) - Demos for the Kaliop Queueing Bundle.
-- [kueueingbundle-kinesis](https://github.com/se7enxweb/kueueingbundle-kinesis) - Adds support for AWS Kinesis to the Kaliop Queueing Bundle.
-- [kueueingbundle-sqs](https://github.com/se7enxweb/kueueingbundle-sqs) - Kaliop Queueing Bundle - Amazon SQS plugin.
-- [kueueingbundle-stomp](https://github.com/se7enxweb/kueueingbundle-stomp) - Kaliop Queueing Bundle - STOMP plugin.
-- [launchpad](https://github.com/se7enxweb/launchpad) - CLI tool to bootstrap an eZ Platform project Docker stack / #justcode.
-- [layouts-coding-standard](https://github.com/se7enxweb/layouts-coding-standard) - Coding standard for Netgen Layouts.
-- [layouts-core](https://github.com/se7enxweb/layouts-core) - Netgen Layouts enables you to build and manage complex web pages in a simpler way and with less coding.
-- [layouts-docs](https://github.com/se7enxweb/layouts-docs) - Developer docs for Netgen Layouts.
-- [layouts-ezplatform](https://github.com/se7enxweb/layouts-ezplatform) - Netgen Layouts & Exponential / eZ Platform integration.
-- [layouts-ezplatform-relation-list-query](https://github.com/se7enxweb/layouts-ezplatform-relation-list-query) - This bundle provides Netgen Layouts query that makes it possible to add items to block via relation list field type available in ...
-- [layouts-ezplatform-site-api](https://github.com/se7enxweb/layouts-ezplatform-site-api) - Netgen Layouts & eZ Platform Site API integration.
-- [layouts-ezplatform-tags-query](https://github.com/se7enxweb/layouts-ezplatform-tags-query) - This bundle provides Netgen Layouts query that makes it possible to add items to block via Tags field type available in any ...
-- [layouts-ibexa](https://github.com/se7enxweb/layouts-ibexa) - Netgen Layouts & Ibexa DXP integration.
-- [layouts-ibexa-relation-list-query](https://github.com/se7enxweb/layouts-ibexa-relation-list-query) - This bundle provides Netgen Layouts query that makes it possible to add items to block via relation list field type available in ...
-- [layouts-ibexa-site-api](https://github.com/se7enxweb/layouts-ibexa-site-api) - Netgen Layouts & Ibexa Site API integration.
-- [layouts-ibexa-tags-query](https://github.com/se7enxweb/layouts-ibexa-tags-query) - This bundle provides Netgen Layouts query that makes it possible to add items to block via Tags field type available in any ...
-- [layouts-remote-media](https://github.com/se7enxweb/layouts-remote-media) - Netgen Layouts & Remote Media integration.
-- [layouts-routing](https://github.com/se7enxweb/layouts-routing) - Repository of the layouts-routing project.
-- [layouts-standard](https://github.com/se7enxweb/layouts-standard) - Netgen Layouts enables you to build and manage complex web pages in a simpler way and with less coding.
-- [layouts-symfony-site](https://github.com/se7enxweb/layouts-symfony-site) - Skeleton project allowing you to bootstrap a new site based on Netgen Layouts and Symfony.
-- [layouts-ui](https://github.com/se7enxweb/layouts-ui) - Netgen Layouts user interface.
-- [layouts-ui-components](https://github.com/se7enxweb/layouts-ui-components) - A set of Lit based web components for driving frontend editing features.
-- [legacy-cli](https://github.com/se7enxweb/legacy-cli) - This is the legacy version of Platform.sh's command-line interface. The new version is at:.
-- [LegacyBridge](https://github.com/se7enxweb/LegacyBridge) - (7x and Community co-maintained) Formerly LegacyBundle, this was moved out and can be used as a optional bridge between ...
-- [LiipImagineBundle](https://github.com/se7enxweb/LiipImagineBundle) - Symfony Bundle to assist in imagine manipulation using the imagine library.
-- [ListenersDebugCommandBundle](https://github.com/se7enxweb/ListenersDebugCommandBundle) - A Symfony 2 console command to debug listeners.
-- [LiveVotingBundle](https://github.com/se7enxweb/LiveVotingBundle) - Voting application for Web Summer Camp.
-- [local-development-setup](https://github.com/se7enxweb/local-development-setup) - Netgen's Local Development Setup.
-- [LoginByEmailBundle](https://github.com/se7enxweb/LoginByEmailBundle) - An Exponential 5 / eZ Platform bundle enabling users to login to Exponential using either username or email address.
-- [LolautruchePaylineBundle](https://github.com/se7enxweb/LolautruchePaylineBundle) - Symfony integration for Payline payment system.
-- [MasevSettingsBundle](https://github.com/se7enxweb/MasevSettingsBundle) - Masev SettingsBundle introduce a settings system into Exponential 5.x, administration is possible thanks to an interface in ...
-- [MatrixFieldTypeBundle](https://github.com/se7enxweb/MatrixFieldTypeBundle) - Repo for Joe to contribute initial eZ Matrix FieldType bundle.
-- [media-site](https://github.com/se7enxweb/media-site) - 7x Netgen Media Site (Powered by Netgen Layouts & Exponential Platform).
-- [media-site-data](https://github.com/se7enxweb/media-site-data) - Demo data for 7x Netgen Media Site.
-- [media-site-docs](https://github.com/se7enxweb/media-site-docs) - If any of the following steps fail, rerun the commands with sudo.
-- [media-site-legacy](https://github.com/se7enxweb/media-site-legacy) - 7x Netgen Media Site Legacy - A variant of Netgen Media Site with Ibexa v4 OSS and Exponential Legacy (Powered by Netgen Layouts).
-- [media-site-legacy-data](https://github.com/se7enxweb/media-site-legacy-data) - Demo data for Netgen Media Site with Ibexa and Exponential.
-- [messenger](https://github.com/se7enxweb/messenger) - This source code is available separately under the following licenses:.
-- [metadata-bundle](https://github.com/se7enxweb/metadata-bundle) - 7x Exponential Platform Metadata bundle for Exponential / eZ Platform.
-- [mixedfeed](https://github.com/se7enxweb/mixedfeed) - A PHP library to get social networks feeds and merge them.
-- [netgen-coding-standard](https://github.com/se7enxweb/netgen-coding-standard) - Coding standard for Netgen packages.
-- [netgen-ezpublish-kernel](https://github.com/se7enxweb/netgen-ezpublish-kernel) - Exponential API and kernel. This is the heart of Exponential 5. This is a v2014.11 kernel, maintained for bugfixes by Netgen.
-- [netgen-toolbar](https://github.com/se7enxweb/netgen-toolbar) - To add the Netgen Toolbar to your Symfony project, use Composer for easy installation. Run the following command:.
-- [netgen-vagrant-ansible-ezplatform](https://github.com/se7enxweb/netgen-vagrant-ansible-ezplatform) - Vagrant & Ansible setup for eZ Platform.
-- [netgen-vagrant-ansible-ezpublish](https://github.com/se7enxweb/netgen-vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
-- [NetgenAdminUIBundle](https://github.com/se7enxweb/NetgenAdminUIBundle) - Netgen Admin UI (Maintained by 7x) which implements an alternate administration UI for eZ Platform, based on Exponential ...
-- [NetgenAdminUISyliusBundle](https://github.com/se7enxweb/NetgenAdminUISyliusBundle) - This bundle integrates Sylius into Netgen Admin UI.
-- [NetgenBirthdayBundle](https://github.com/se7enxweb/NetgenBirthdayBundle) - This bundle provides an Exponential / eZ Platform field type that stores the date in the format of YYYY-MM-DD in the attribute ...
-- [NetgenContentTypeListBundle](https://github.com/se7enxweb/NetgenContentTypeListBundle) - Netgen Content Type List Bundle is an Exponential and eZ Platform bundle that provides a field type to select and store a list of ...
-- [NetgenDemoSiteApp](https://github.com/se7enxweb/NetgenDemoSiteApp) - Netgen Demo Site App is a prototype application built with React Native (v0.33) that fetches content from Exponential REST API.
-- [NetgenDocs](https://github.com/se7enxweb/NetgenDocs) - If any of the following steps fail, rerun the commands with sudo.
-- [NetgenEnhancedBinaryFileBundle](https://github.com/se7enxweb/NetgenEnhancedBinaryFileBundle) - Netgen Enhanced Binary FIle Bundle is an eZ Platform bundle that provides a field type that reimplements ezbinaryfile field type.
-- [NetgenEnhancedSelectionBundle](https://github.com/se7enxweb/NetgenEnhancedSelectionBundle) - Netgen Enhanced Selection Bundle is an Exponential and eZ Platform bundle that provides a field type that reimplements ...
-- [NetgenEzFormsBundle](https://github.com/se7enxweb/NetgenEzFormsBundle) - Integration of Symfony's Form component with Exponential / eZ Platform Public API.
-- [NetgenEzSocialConnectBundle](https://github.com/se7enxweb/NetgenEzSocialConnectBundle) - Integration of HWIOAuth bundle for social login with eZ Platform / Exponential.
-- [NetgenEzSyliusBundle](https://github.com/se7enxweb/NetgenEzSyliusBundle) - Bundle supporting integration of eZ Platform & Sylius eCommerce.
-- [NetgenHybridApproachBundle](https://github.com/se7enxweb/NetgenHybridApproachBundle) - Exponential Summer Camp 2014 workshop repo.
-- [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle) - Information collection alike feature for Exponential 5/eZ Platform.
-- [NetgenOpenGraphBundle](https://github.com/se7enxweb/NetgenOpenGraphBundle) - Netgen Open Graph Bundle is an Exponential and eZ Platform bundle that allows simple integration with Open Graph protocol.
-- [NetgenOpenWeatherMapBundle](https://github.com/se7enxweb/NetgenOpenWeatherMapBundle) - Netgen OpenWeatherMap Bundle is an Exponential / eZ Platform bundle for working with API.
-- [NetgenRemoteMediaBundle](https://github.com/se7enxweb/NetgenRemoteMediaBundle) - Netgen Remote Media Bundle is an eZ Platform and Exponential extension providing field type which supports remote resource ...
-- [NetgenRichTextDataTypeBundle](https://github.com/se7enxweb/NetgenRichTextDataTypeBundle) - 7x Netgen RichText datatype bundle allows Exponential to work with rich text (ezrichtext) field type available in eZ Platform.
-- [NetgenRSSFeedBundle](https://github.com/se7enxweb/NetgenRSSFeedBundle) - This bundle implements RSS feed feature in eZ Platform stack.
-- [netgensearchandfilterbundle](https://github.com/se7enxweb/netgensearchandfilterbundle) - Netgen Search And Filter Bundle is an Exponential 5 solution for configuring pages with custom searching and filtering.
-- [NetgenSiteAccessRoutesBundle](https://github.com/se7enxweb/NetgenSiteAccessRoutesBundle) - Netgen Siteaccess Routes Bundle is an Exponential / eZ Platform bundle which allows you to specify in which siteaccesses or ...
-- [ngsymfonytools-bundle](https://github.com/se7enxweb/ngsymfonytools-bundle) - Integration of netgen/ngsymfonytools as a Legacy Bundle.
-- [Nova-eZPlatform-Bundles](https://github.com/se7enxweb/Nova-eZPlatform-Bundles) - This is the Mono Repo that manages all the Ibexa (and eZ Platform) bundles provided by AlmaviaCX (former Novactive).
-- [NovaAssetsBundler](https://github.com/se7enxweb/NovaAssetsBundler) - API for generating Webpack encore config.
-- [NovaCollection](https://github.com/se7enxweb/NovaCollection) - Collection implementation that wraps regular PHP arrays.
-- [NovaeZAccelerator](https://github.com/se7enxweb/NovaeZAccelerator) - Novactive eZ Accelerator is an eZ Platform bundle for performance optimizations.
-- [NovaeZAlgoliaSearchEngine](https://github.com/se7enxweb/NovaeZAlgoliaSearchEngine) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZCloudinaryBundle](https://github.com/se7enxweb/NovaeZCloudinaryBundle) - Novactive eZ Cloudinary Bundle is an eZPlatform bundle for Images optimizations and manipulations.
-- [NovaeZEditHelpBundle](https://github.com/se7enxweb/NovaeZEditHelpBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZEnhancedImageAssetBundle](https://github.com/se7enxweb/NovaeZEnhancedImageAssetBundle) - Provide enhanced "image" and "image asset" field for ezplatform.
-- [NovaeZExtraBundle](https://github.com/se7enxweb/NovaeZExtraBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZFastlyImageOptimizerBundle](https://github.com/se7enxweb/NovaeZFastlyImageOptimizerBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZFormBuilderMigrationBundle](https://github.com/se7enxweb/NovaeZFormBuilderMigrationBundle) - Bundle to ease the migration from ezstudio-form-builder forms to ezplatform-form-builder forms.
-- [NovaeZLdapAuthenticatorBundle](https://github.com/se7enxweb/NovaeZLdapAuthenticatorBundle) - Provide an LDAP authenticator for eZPlatform.
-- [NovaeZMailingBundle](https://github.com/se7enxweb/NovaeZMailingBundle) - Nova eZ Mailing - A Mailing/Newsletter bundle for eZ Platform.
-- [NovaeZMaintenanceBundle](https://github.com/se7enxweb/NovaeZMaintenanceBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZMenuManagerBundle](https://github.com/se7enxweb/NovaeZMenuManagerBundle) - This repository is what we call a "subtree split": a read-only copy of one directory of the main repository.
-- [NovaeZProtectedContentBundle](https://github.com/se7enxweb/NovaeZProtectedContentBundle) - An eZ Platform bundle that provides quick protection on Contents.
-- [NovaeZRssFeedBundle](https://github.com/se7enxweb/NovaeZRssFeedBundle) - A bundle used to generate RSS feeds based on ez contents.
-- [NovaeZSiteAccessFactoryBundle](https://github.com/se7enxweb/NovaeZSiteAccessFactoryBundle) - EZ Platform SiteAccess Factory Bundle: A bundle that creates SiteAccess on the fly.
-- [NovaeZSlackBundle](https://github.com/se7enxweb/NovaeZSlackBundle) - EZ Platform bundle that provides a complete Slack integration.
-- [NovaeZSolrSearchExtraBundle](https://github.com/se7enxweb/NovaeZSolrSearchExtraBundle) - An eZ Platform bundle which extend the Solr search handler.
-- [NovaeZStaticTemplatesBundle](https://github.com/se7enxweb/NovaeZStaticTemplatesBundle) - Access Twig template thanks to an auto-injected SiteAccess to simplify Front-End Development.
-- [NovaFormBuilderBundle](https://github.com/se7enxweb/NovaFormBuilderBundle) - A bundle to create dynamic Symfony form.
-- [NtlmBundle](https://github.com/se7enxweb/NtlmBundle) - NTLM authentication provider for Symfony2, with form login failover.
-- [oauth2-server-bundle](https://github.com/se7enxweb/oauth2-server-bundle) - Symfony bundle for the OAuth2 Server.
-- [openapi](https://github.com/se7enxweb/openapi) - Netgen's OpenAPI implementation.
-- [openapi-ibexa](https://github.com/se7enxweb/openapi-ibexa) - OpenAPI implementation for Ibexa CMS.
-- [OpenMagazineBundle](https://github.com/se7enxweb/OpenMagazineBundle) - Exponential 5 OpenMagazine bundle.
-- [oss](https://github.com/se7enxweb/oss) - 7x Exponential Platform OSS (Pure).
-- [oss-skeleton](https://github.com/se7enxweb/oss-skeleton) - A - Ibexa Business Use License Agreement Ibexa BUL, version 2.4 or later versions as license terms may be updated from time to ...
-- [PageBundle](https://github.com/se7enxweb/PageBundle) - Ibexa OSS alternative to old eZ Flow extension for eZ publish.
-- [payum-redsys-bundle](https://github.com/se7enxweb/payum-redsys-bundle) - Symfony bundle to work with payum-redsys library.
-- [personalization-client](https://github.com/se7enxweb/personalization-client) - This source code is available separately under the following licenses:.
-- [php-idml](https://github.com/se7enxweb/php-idml) - A simple class to handle file management of Adobe InDesign IDML files.
-- [PierSongs](https://github.com/se7enxweb/PierSongs) - Geeky drinking songs from PHP Summer Camp.
-- [platform-samples](https://github.com/se7enxweb/platform-samples) - A public place for all platform sample projects.
-- [PlatformUIBundle](https://github.com/se7enxweb/PlatformUIBundle) - Main Bundle to provide YUI based editorial/admin UI for eZ Platform v1 on top of REST API In v2 replaced by ezplatform-admin-ui ...
-- [polyfill-php82](https://github.com/se7enxweb/polyfill-php82) - This package provides access to functions not otherwise provided by Symfony Polyfills.
-- [product-catalog-date-attribute](https://github.com/se7enxweb/product-catalog-date-attribute) - This package contains the product-catalog-date-attribute functionality for Ibexa DXP.
-- [ProductCategoryBundle](https://github.com/se7enxweb/ProductCategoryBundle) - Support for Product Categories in eZ 5.
-- [PsyshBundle](https://github.com/se7enxweb/PsyshBundle) - A command line REPL bundle for Symfony using PsySH.
-- [pvrEzCommentBundle](https://github.com/se7enxweb/pvrEzCommentBundle) - The pvrEzCommentBundle adds support for comments for Exponential 5.
-- [PvrEzSocialBundle](https://github.com/se7enxweb/PvrEzSocialBundle) - Publish your content on Social Networks.
-- [query-translator](https://github.com/se7enxweb/query-translator) - A search query translator with AST representation.
-- [query-translator-demo](https://github.com/se7enxweb/query-translator-demo) - Demo project for the Query Translator library.
-- [rector](https://github.com/se7enxweb/rector) - Ibexa Rector refactoring tool rule sets.
-- [remote-media-ibexa](https://github.com/se7enxweb/remote-media-ibexa) - Netgen Remote Media & Ibexa DXP integration.
-- [repository-forms](https://github.com/se7enxweb/repository-forms) - Bundle provides form-based integration for the Symfony Forms into Repository Value objects in Kernel.
-- [rest](https://github.com/se7enxweb/rest) - This bundle adds REST remote API to Ibexa DXP and Ibexa Open Source.
-- [search](https://github.com/se7enxweb/search) - See the official documentation to learn more about features of Ibexa DXP and Ibexa Open Source.
-- [SemaMinifierBundle](https://github.com/se7enxweb/SemaMinifierBundle) - This Symfony2 bundle allows you to minify html code, combine and minify JavaScript files and CSS files without Java VM.
-- [SensioDistributionBundle](https://github.com/se7enxweb/SensioDistributionBundle) - Base bundle for Symfony Distributions.
-- [sensiolabs-security-checker](https://github.com/se7enxweb/sensiolabs-security-checker) - PHP frontend for security.symfony.com.
-- [site-bundle](https://github.com/se7enxweb/site-bundle) - 7x Netgen Site Bundle is an Exponential Platform bundle that implements common features that are used by 7x Netgen Suite to ...
-- [site-generator-bundle](https://github.com/se7enxweb/site-generator-bundle) - This bundle generates a Netgen Site project.
-- [site-legacy-bundle](https://github.com/se7enxweb/site-legacy-bundle) - 7x Netgen Site Legacy Bundle is an Exponential Platform / eZ Platform bundle that implements common features that are used by ...
-- [Slurpy](https://github.com/se7enxweb/Slurpy) - A PHP wrapper for the pdftk command-line tool for working with PDF.
-- [solr](https://github.com/se7enxweb/solr) - This package contains the Solr search engine implementation for Ibexa DXP.
-- [standard-design](https://github.com/se7enxweb/standard-design) - This package contains the standard Ibexa DXP design and theme to be handled by ezplatform-design-engine.
-- [summercamp-2015](https://github.com/se7enxweb/summercamp-2015) - Vagrant setup with Ansible provisioner configured for running Summer Camp 2015 virtual machine.
-- [summercamp-2016](https://github.com/se7enxweb/summercamp-2016) - Repository with all workshops presented at Web Summer Camp 2016.
-- [summit-2025-collaboration](https://github.com/se7enxweb/summit-2025-collaboration) - Code for the Collaboration presentation during Ibexa Summit 2025.
-- [summit-2025-creating-field-type](https://github.com/se7enxweb/summit-2025-creating-field-type) - Code for the Creating Field Type presentation during Ibexa Summit 2025.
-- [summit-2025-http-caching](https://github.com/se7enxweb/summit-2025-http-caching) - The code in this repo was used for the presentation "The Art of Caching" at Ibexa Summit 2025.
-- [summit-2025-private-ai](https://github.com/se7enxweb/summit-2025-private-ai) - This is a Symfony Flex website skeleton allowing installation of all editions of Ibexa DXP and Ibexa Open Source.
-- [summit-2025-rector](https://github.com/se7enxweb/summit-2025-rector) - Ibexa Summit 2025 Rector talk materials.
-- [summit-2025-search](https://github.com/se7enxweb/summit-2025-search) - Repository of the summit-2025-search project.
-- [sword-bundle](https://github.com/se7enxweb/sword-bundle) - Modern WordPress development with Symfony.
-- [SyliusAkeneoPlugin](https://github.com/se7enxweb/SyliusAkeneoPlugin) - This Sylius plugin allows you to import data from Akeneo PIM.
-- [symfony-bundle-plugins](https://github.com/se7enxweb/symfony-bundle-plugins) - Allow Symfony bundles to have plugins.
-- [symfony-tools](https://github.com/se7enxweb/symfony-tools) - Collection of polyfill (backport) and incubator features for Symfony 3.
-- [system-info](https://github.com/se7enxweb/system-info) - 7x Exponential Platform DXP System Info Bundle.
-- [taggify](https://github.com/se7enxweb/taggify) - Small library to create tags by typing.
-- [TagsBundle](https://github.com/se7enxweb/TagsBundle) - Netgen Tags Bundle is an eZ Platform bundle for taxonomy management and easier classification of content, providing more ...
-- [TedivmStashBundle](https://github.com/se7enxweb/TedivmStashBundle) - Symfony Bundle for the Stash Caching Library.
-- [templated-uri-bundle](https://github.com/se7enxweb/templated-uri-bundle) - Fork of hautelook/templated-uri-bundle. Symfony Bundle for the library.
-- [templated-uri-router](https://github.com/se7enxweb/templated-uri-router) - Fork of hautelook/templated-uri-router. Symfony2 UrlGenerator that provides a RFC-6570 compatible router and URL Generator.
-- [TuteiSitemapBundle](https://github.com/se7enxweb/TuteiSitemapBundle) - Sitemap bundle for Exponential 5. Keywords: Exponential, ezpublish5, symfony2, Symfony.
-- [twig-components](https://github.com/se7enxweb/twig-components) - Ibexa Twig Components is bundle that enables dynamic component registration and rendering in Ibexa applications.
-- [UniqueDatatypesBundle](https://github.com/se7enxweb/UniqueDatatypesBundle) - Exponential 5 bundle providing unique datatypes by wrapping the legacy ezuniquedatatypes extension.
-- [user](https://github.com/se7enxweb/user) - Repository dedicated to Ibexa DXP and Ibexa Open Source User management.
-- [UserProfilingBlockBundle](https://github.com/se7enxweb/UserProfilingBlockBundle) - The EzUserProfilingBlockBundle allow you to personalize the content of the landingpage when using eZ Platform 1.x Enterprise ...
-- [vagrant-ezpublish](https://github.com/se7enxweb/vagrant-ezpublish) - Repository of the vagrant-ezpublish project.
-- [VCSLiveViewer](https://github.com/se7enxweb/VCSLiveViewer) - An example how to have a live representation of your content with Varnish Custom Statistic, d3.js and eZ Studio Demo.
-- [website-skeleton](https://github.com/se7enxweb/website-skeleton) - This is a Symfony Flex website skeleton allowing installation of all editions of Ibexa DXP and Ibexa Open Source.
-- [wikidata](https://github.com/se7enxweb/wikidata) - A PHP client for working with Wikidata API.
-- [wordpress-bundle](https://github.com/se7enxweb/wordpress-bundle) - Use WordPress and Symfony together using a Symfony bundle.
-- [Wordpress2Ibexa](https://github.com/se7enxweb/Wordpress2Ibexa) - This bundle import data from WordPress into ibexa. this is a Beta-version Content imported from WordPress - Catagory - post and ...
-- [WscLiveVoting](https://github.com/se7enxweb/WscLiveVoting) - Voting application for Web Summer Camp.
-- [xrowmetadata-bundle](https://github.com/se7enxweb/xrowmetadata-bundle) - (deprecated) Fixes custom xrow datatypes xrowMetadata for eZ5.
-
-### Libraries and frameworks
-
-Forks of the libraries and frameworks Exponential depends on or works next to: Symfony components, Zeta (expcomponents), Twig, Flysystem, database tools and other PHP and JavaScript projects.
-
-- [adminneo](https://github.com/se7enxweb/adminneo) - 🛠️ Powerful database manager in a single PHP file.
 - [ansible-role-aws-tools](https://github.com/se7enxweb/ansible-role-aws-tools) - Ansible role for installing AWS tools, like awscli, cloudwatch logs agent, codedeploy agent, etc...
-- [Asciiville](https://github.com/se7enxweb/Asciiville) - ASCII Art, Animation, and Utilities.
 - [autopgsqlbackup](https://github.com/se7enxweb/autopgsqlbackup) - Automatic PostgreSQL Backup Script.
-- [awesome](https://github.com/se7enxweb/awesome) - 😎 Awesome lists about all kinds of interesting topics.
-- [awesome-plone](https://github.com/se7enxweb/awesome-plone) - Add-ons and resources for the CMS Plone.
-- [cal.com](https://github.com/se7enxweb/cal.com) - Scheduling infrastructure for absolutely everyone.
 - [Chat-API](https://github.com/se7enxweb/Chat-API) - The PHP WhatsApp library.
 - [cjw-network.github.io](https://github.com/se7enxweb/cjw-network.github.io) - CJW Network Website.
 - [cjw-summercamp-slides](https://github.com/se7enxweb/cjw-summercamp-slides) - EZ Summercamp Slides 2015.
-- [cmd-chat](https://github.com/se7enxweb/cmd-chat) - My ISP tried to block this repo. 🤐 A truly peer-to-peer, end-to-end encrypted CLI chat that leaves NO logs. Perfect for...
-- [ComposerParameterHandler](https://github.com/se7enxweb/ComposerParameterHandler) - Composer script handling your ignored parameter file.
-- [cookieconsent](https://github.com/se7enxweb/cookieconsent) - A JavaScript based solution for blocking/allowing even 3rd party cookies to comply with GDPR.
 - [DatabaseSchema](https://github.com/se7enxweb/DatabaseSchema) - Repository of the DatabaseSchema project.
 - [dbbackup](https://github.com/se7enxweb/dbbackup) - A simple MySQL backup tool to handle MySQL backups from multiple servers and projects via SSH.
-- [docker-symfony-deprecation-detector](https://github.com/se7enxweb/docker-symfony-deprecation-detector) - A Docker image to run Symfony Deprecation Detector.
 - [Document](https://github.com/se7enxweb/Document) - Repository of the Document project.
-- [docx-editor](https://github.com/se7enxweb/docx-editor) - Open-source WYSIWYG .docx editor library with canonical OOXML, tracked changes, and real-time collaboration.
-- [educenter-hugo](https://github.com/se7enxweb/educenter-hugo) - Educenter is an educational website template powered by Hugo. It can be used as an online teaching platform, school and ...
-- [ember-cloudflare](https://github.com/se7enxweb/ember-cloudflare) - Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
-- [error-pages](https://github.com/se7enxweb/error-pages) - 🚧 Pretty server's error pages in the Docker image & Git repository (for traefik, Kubernetes, nginx and so on).
 - [EventLogDatabaseTiein](https://github.com/se7enxweb/EventLogDatabaseTiein) - Repository of the EventLogDatabaseTiein project.
-- [ExcalidrawZ](https://github.com/se7enxweb/ExcalidrawZ) - Excalidraw app for mac. Powered by pure SwiftUI.
 - [Execution](https://github.com/se7enxweb/Execution) - Repository of the Execution project.
 - [expcomponents-archive](https://github.com/se7enxweb/expcomponents-archive) - Create, modify and extract archive files: Tar (ustar, v7, pax and GNU) and Zip.
-- [ez-react-todo](https://github.com/se7enxweb/ez-react-todo) - EZ Platform JS CAPI React.js demo.
+- [ez-beginner-tutorial](https://github.com/se7enxweb/ez-beginner-tutorial) - Here are the needed files: assets (CSS, images, JavaScript), complete HTML the files in a state as they are after each step.
 - [ez5oecustomtag](https://github.com/se7enxweb/ez5oecustomtag) - Show eZ Online Editor custom tags in new Sf Stack.
 - [ez_solr_cores](https://github.com/se7enxweb/ez_solr_cores) - Repository of the ez_solr_cores project.
-- [ezplatform-alloyeditor-element-width](https://github.com/se7enxweb/ezplatform-alloyeditor-element-width) - 7x Exponential Platform bundle: UI to edit element width in Online Editor — se7enxweb fork with se7enxweb/* dependency fixes.
 - [Faker](https://github.com/se7enxweb/Faker) - A PHP library that generates fake data for you.
 - [File](https://github.com/se7enxweb/File) - Repository of the File project.
 - [find_images_with_gps_exif_data](https://github.com/se7enxweb/find_images_with_gps_exif_data) - Search GPS info in images in a directory (recursively) - useful for privacy issue.
-- [flysystem](https://github.com/se7enxweb/flysystem) - 1.x with security backports, as se7enxweb/flysystem (fork of thephpleague/flysystem).
-- [freshping-telegram](https://github.com/se7enxweb/freshping-telegram) - Use freshping.io webhook to send notification through Telegram App when website is down.
-- [github-trends](https://github.com/se7enxweb/github-trends) - 🚀 Level up your GitHub profile readme with customizable cards including LOC statistics!
-- [glow](https://github.com/se7enxweb/glow) - Render markdown on the CLI, with pizzazz! 💅🏻.
 - [googlesheet](https://github.com/se7enxweb/googlesheet) - Repository of the googlesheet project.
 - [GraphDatabaseTiein](https://github.com/se7enxweb/GraphDatabaseTiein) - Repository of the GraphDatabaseTiein project.
-- [Hacker-News](https://github.com/se7enxweb/Hacker-News) - A native macOS client for Hacker News, built with SwiftUI.
-- [HackerNewsRestAPI](https://github.com/se7enxweb/HackerNewsRestAPI) - Documentation and Samples for the Official HN API.
-- [httpd_exporter](https://github.com/se7enxweb/httpd_exporter) - A apache exporter for prometheus via mod_status.
-- [llm.asm](https://github.com/se7enxweb/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in ...
-- [LYNX-SHARE](https://github.com/se7enxweb/LYNX-SHARE) - Lightweight open-source DAW in C++20/JUCE with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import.
-- [makefiletutorial](https://github.com/se7enxweb/makefiletutorial) - Learn make by example.
-- [marmot](https://github.com/se7enxweb/marmot) - A distributed SQLite server with MySQL wire compatible interface.
-- [mediata-ezpage-fieldtype-bundle](https://github.com/se7enxweb/mediata-ezpage-fieldtype-bundle) - Exponential Platform v4 / Ibexa4 eZ Flow / eZ Page FieldType Bundle (Tested as working) via 7x NG Admin UI and Pure Symfony ...
 - [mugo_lovestack_demo](https://github.com/se7enxweb/mugo_lovestack_demo) - Installation Package.
 - [MvcAuthenticationTiein](https://github.com/se7enxweb/MvcAuthenticationTiein) - Repository of the MvcAuthenticationTiein project.
 - [MvcFeedTiein](https://github.com/se7enxweb/MvcFeedTiein) - Repository of the MvcFeedTiein project.
 - [MvcMailTiein](https://github.com/se7enxweb/MvcMailTiein) - Repository of the MvcMailTiein project.
 - [MvcTemplateTiein](https://github.com/se7enxweb/MvcTemplateTiein) - Repository of the MvcTemplateTiein project.
-- [notetux-plus-plus](https://github.com/se7enxweb/notetux-plus-plus) - Porting of the famous npp for Mac Apple Silicon on Linux.
+- [netgen-vagrant-ansible-ezpublish](https://github.com/se7enxweb/netgen-vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
 - [nusoap](https://github.com/se7enxweb/nusoap) - Advanced Soap Web Service API Library for Exponential (Tested with Exponential 6.0).
 - [oci18n](https://github.com/se7enxweb/oci18n) - Script per aggiornare i file di traduzione di estensioni Exponential usando come sorgente un Google Spreadsheet.
 - [ocsensorapi](https://github.com/se7enxweb/ocsensorapi) - Repository of the ocsensorapi project.
-- [Payum](https://github.com/se7enxweb/Payum) - PHP Payment processing library. It offers everything you need to work with payments: Credit card & offsite purchasing ...
 - [payum-redsys](https://github.com/se7enxweb/payum-redsys) - An open source, community-driven project. Pull requests are very welcome.
-- [pdf-bot](https://github.com/se7enxweb/pdf-bot) - 🤖 A Node queue API for generating PDFs using headless Chrome. Comes with a CLI, S3 storage and webhooks for notifying subscribers ...
 - [PersistentObjectDatabaseSchemaTiein](https://github.com/se7enxweb/PersistentObjectDatabaseSchemaTiein) - Repository of the PersistentObjectDatabaseSchemaTiein project.
-- [php-interview-exercises](https://github.com/se7enxweb/php-interview-exercises) - Some exercises to practice whiteboard interview questions in PHP.
-- [PHP-Parser](https://github.com/se7enxweb/PHP-Parser) - A PHP parser written in PHP.
 - [php-ssh](https://github.com/se7enxweb/php-ssh) - An experimental object oriented SSH api in PHP.
-- [phpdox](https://github.com/se7enxweb/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT).
 - [PhpGenerator](https://github.com/se7enxweb/PhpGenerator) - Repository of the PhpGenerator project.
-- [primer](https://github.com/se7enxweb/primer) - 7x Primer v1.5.0.x - The official continuation of the original Symfony v1.x Framework maintained by 7x.
 - [projects-ez-no](https://github.com/se7enxweb/projects-ez-no) - Source code caption for the now deprecated projects.ez.no forge website.
 - [Reflection](https://github.com/se7enxweb/Reflection) - Repository of the Reflection project.
 - [request-shield](https://github.com/se7enxweb/request-shield) - A mini web application firewall for PHP. Harden any PHP website in minutes — even on simple shared hosting.
-- [rpg](https://github.com/se7enxweb/rpg) - Modern PostgreSQL terminal written in Rust. psql-compatible, with built-in DBA diagnostics and AI assistant.
 - [s3-backed-ftp](https://github.com/se7enxweb/s3-backed-ftp) - Factual's open source dockerfiles.
 - [schemadoc](https://github.com/se7enxweb/schemadoc) - Primary goal: documentation of the Exponential database schema For this time, foreign keys will only be applied to the DB so that ...
-- [setup-php](https://github.com/se7enxweb/setup-php) - GitHub action to set up PHP with extensions, php.ini configuration, coverage drivers, and various tools.
-- [ShellTalk](https://github.com/se7enxweb/ShellTalk) - Simple, deterministic text-to-bash CLI in Swift.
-- [slack-archive-bot-dockerized](https://github.com/se7enxweb/slack-archive-bot-dockerized) - Docker container that archive Slack messages and make them searchable, fork from docmariunum1.
-- [Stash](https://github.com/se7enxweb/Stash) - The place to keep your cache.
 - [SVG-Icon-Font-Generator](https://github.com/se7enxweb/SVG-Icon-Font-Generator) - Creates a SVG font from a set of SVG files and vice versa. The glyph mapping is based on the file names – that makes updating and ...
-- [Sylius-Standard](https://github.com/se7enxweb/Sylius-Standard) - Open Source eCommerce Application on top of Symfony.
-- [SyliusRedsysPlugin](https://github.com/se7enxweb/SyliusRedsysPlugin) - Use Redsys Payment Gateway from Sylius.
-- [symfony](https://github.com/se7enxweb/symfony) - The 7x Symfony PHP framework. This fork branches 3.x and 5.x are uniquely maintained and upgraded to PHP 8.5+ For General Use.
-- [symfony-cache](https://github.com/se7enxweb/symfony-cache) - Provides extended PSR-6, PSR-16 (and tags) implementations.
-- [symfony-error-handler](https://github.com/se7enxweb/symfony-error-handler) - 7x Symfony composer package which provides tools to manage errors and ease debugging PHP code;.
-- [symfony-mime](https://github.com/se7enxweb/symfony-mime) - Allows manipulating MIME messages.
-- [Symfony-Upgrade-Fixer](https://github.com/se7enxweb/Symfony-Upgrade-Fixer) - Analyzes your Symfony project and tries to make it compatible with the new version of Symfony framework.
-- [syncular](https://github.com/se7enxweb/syncular) - Offline-first SQL sync with TypeScript and Rust cores.
 - [Template](https://github.com/se7enxweb/Template) - Repository of the Template project.
 - [TemplateTranslationTiein](https://github.com/se7enxweb/TemplateTranslationTiein) - Repository of the TemplateTranslationTiein project.
-- [terminal-code](https://github.com/se7enxweb/terminal-code) - VS Code in the terminal.
 - [Translation](https://github.com/se7enxweb/Translation) - Repository of the Translation project.
 - [TranslationCacheTiein](https://github.com/se7enxweb/TranslationCacheTiein) - Repository of the TranslationCacheTiein project.
 - [Tree](https://github.com/se7enxweb/Tree) - Repository of the Tree project.
 - [TreeDatabaseTiein](https://github.com/se7enxweb/TreeDatabaseTiein) - Repository of the TreeDatabaseTiein project.
 - [TreePersistentObjectTiein](https://github.com/se7enxweb/TreePersistentObjectTiein) - Repository of the TreePersistentObjectTiein project.
-- [Twig](https://github.com/se7enxweb/Twig) - 7x Twig, the flexible, fast, and secure template language for PHP. V2.x Compatible With PHP 8.x.
 - [twig-truncate-extension](https://github.com/se7enxweb/twig-truncate-extension) - Twig Extension to truncate nested HTML, safely!
 - [UnitTest](https://github.com/se7enxweb/UnitTest) - Repository of the UnitTest project.
 - [Url](https://github.com/se7enxweb/Url) - Repository of the Url project.
 - [UserInput](https://github.com/se7enxweb/UserInput) - Repository of the UserInput project.
-- [vectorcraft](https://github.com/se7enxweb/vectorcraft) - An open-source, clean-room reimplementation of Adobe Illustrator, built in pure Rust.
-- [webamp](https://github.com/se7enxweb/webamp) - Winamp 2 reimplemented for the browser.
-- [websummercamp2022](https://github.com/se7enxweb/websummercamp2022) - A temporary repository containing material for participants of the workshop Asynchronous Applications with Symfony at Web Summer ...
-- [WHMCS-Hook-Sitejet-Deactivate](https://github.com/se7enxweb/WHMCS-Hook-Sitejet-Deactivate) - Single hook file to deactivate Sitejet throughout WHMCS client and admin area.
-- [winamp](https://github.com/se7enxweb/winamp) - Iconic media player Winamp!
-- [wkhtmltopdf](https://github.com/se7enxweb/wkhtmltopdf) - Convert HTML to PDF using Webkit (QtWebKit).
 - [WorkflowDatabaseTiein](https://github.com/se7enxweb/WorkflowDatabaseTiein) - Repository of the WorkflowDatabaseTiein project.
 - [WorkflowEventLogTiein](https://github.com/se7enxweb/WorkflowEventLogTiein) - Repository of the WorkflowEventLogTiein project.
 - [WorkflowSignalSlotTiein](https://github.com/se7enxweb/WorkflowSignalSlotTiein) - Repository of the WorkflowSignalSlotTiein project.
 - [xrowecommerce](https://github.com/se7enxweb/xrowecommerce) - Repository of the xrowecommerce project.
 - [xrowmultibinary](https://github.com/se7enxweb/xrowmultibinary) - Xrow multi binary data type.
-- [zcomplete](https://github.com/se7enxweb/zcomplete) - Mistype a command and zcomplete runs the one you meant, worked out from the commands you usually run. zsh, bash and fish.
 - [zeta-components-coding-standard](https://github.com/se7enxweb/zeta-components-coding-standard) - The ez/Zeta Components Coding Standard has always been a bit of a snowflake, this standard tries to automate as much of this as ...
 - [zetacomponents.github.com](https://github.com/se7enxweb/zetacomponents.github.com) - Website.
 
 ## Whole list
 
-The [whole list](WHOLE_LIST.md) shows every public repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.
+The [whole list](WHOLE_LIST.md) shows every public Exponential repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.
 
 ## Contributing
 

@@ -1,10 +1,10 @@
 # ezpublishlegacy
 
-Archive of Exponential legacy extensions and libraries kept by 7x. 799 public repositories on [github.com/ezpublishlegacy](https://github.com/ezpublishlegacy).
+Archive of Exponential legacy extensions and libraries kept by 7x. 653 of its public repositories belong to this list; see [github.com/ezpublishlegacy](https://github.com/ezpublishlegacy) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installers and tooling (6)](#installers-and-tooling) · [Documentation and community (2)](#documentation-and-community) · [Content, datatypes and workflows (139)](#content-datatypes-and-workflows) · [Admin UI and editing (17)](#admin-ui-and-editing) · [Commerce (11)](#commerce) · [Newsletter and mail (6)](#newsletter-and-mail) · [Security and users (16)](#security-and-users) · [Search and SEO (19)](#search-and-seo) · [Themes and designs (3)](#themes-and-designs) · [Developer, API and performance (55)](#developer-api-and-performance) · [Platform, Ibexa and Netgen bundles (368)](#platform-ibexa-and-netgen-bundles) · [Libraries and frameworks (156)](#libraries-and-frameworks)
+Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installers and tooling (3)](#installers-and-tooling) · [Documentation and community (2)](#documentation-and-community) · [Site packages and site projects (2)](#site-packages-and-site-projects) · [Content, datatypes and workflows (269)](#content-datatypes-and-workflows) · [Admin UI and editing (34)](#admin-ui-and-editing) · [Commerce (22)](#commerce) · [Newsletter and mail (12)](#newsletter-and-mail) · [Security and users (35)](#security-and-users) · [Search and SEO (31)](#search-and-seo) · [Themes and designs (5)](#themes-and-designs) · [Developer, API and performance (99)](#developer-api-and-performance) · [Libraries (138)](#libraries)
 
 ## Kernel and distributions
 
@@ -14,15 +14,17 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 
 - [extension-installer-plugin](https://github.com/ezpublishlegacy/extension-installer-plugin) - Ezpublish-installer-plugin.
 - [ezpublish-legacy-installer](https://github.com/ezpublishlegacy/ezpublish-legacy-installer) - A custom composer installer for Exponential extensions.
-- [ezpublish5universalinstaller](https://github.com/ezpublishlegacy/ezpublish5universalinstaller) - No description.
 - [ezxmlinstaller](https://github.com/ezpublishlegacy/ezxmlinstaller) - No description.
-- [satis](https://github.com/ezpublishlegacy/satis) - Simple static Composer repository generator.
-- [YuzuPipelineInstallerData](https://github.com/ezpublishlegacy/YuzuPipelineInstallerData) - EZ Platform Installer Data for Yuzu Pipeline Bundle .
 
 ## Documentation and community
 
 - [doc.mirror.ezpublishlegacy.com](https://github.com/ezpublishlegacy/doc.mirror.ezpublishlegacy.com) - Exponential Documentation Mirror - Mirror of doc.ez.no hosted at:.
 - [mirror.ezpublishlegacy.com](https://github.com/ezpublishlegacy/mirror.ezpublishlegacy.com) - Exponential File Mirror - Mirror of files hosted at:.
+
+## Site packages and site projects
+
+- [ezdemo](https://github.com/ezpublishlegacy/ezdemo) - New Exponential demo design, released with Exponential Etna (4.7).
+- [ezwebin](https://github.com/ezpublishlegacy/ezwebin) - No description.
 
 ## Content, datatypes and workflows
 
@@ -51,12 +53,16 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [bctoplevelnode](https://github.com/ezpublishlegacy/bctoplevelnode) - Create a new Exponential Content Tree Top Level Node or Move an existing Node to the Top Level Root Node.
 - [bcxmltemplateoverrideconditions](https://github.com/ezpublishlegacy/bcxmltemplateoverrideconditions) - Exponential kernel override class extension which provides a stable and flexible solution which adds manny more template override.ini match ...
 - [betterkeywords](https://github.com/ezpublishlegacy/betterkeywords) - Exponential extension for keyword management for sare.
+- [birthday](https://github.com/ezpublishlegacy/birthday) - No description.
 - [blendinvitationcode](https://github.com/ezpublishlegacy/blendinvitationcode) - Invitation Codes Extension for Exponential.
 - [calendar2](https://github.com/ezpublishlegacy/calendar2) - Calendar extension with Ajax front-end for Exponential.
 - [capistrano-ezpublish](https://github.com/ezpublishlegacy/capistrano-ezpublish) - Capistrano with Exponential 5.
 - [changeattribvalue](https://github.com/ezpublishlegacy/changeattribvalue) - Dynamic modify attribute value bypassing standard Exponential workflow.
 - [CssInlineImageOptimizer](https://github.com/ezpublishlegacy/CssInlineImageOptimizer) - Extension to Exponential that provides a CSS optimizer for ezjscore that inlines small images as Data URLs in the packed CSS source.
+- [eab-birthday](https://github.com/ezpublishlegacy/eab-birthday) - Exponential 4 Birthday datatype.
+- [eabhtml5](https://github.com/ezpublishlegacy/eabhtml5) - Templates to make Exponential pass W3C validation for HTML5.
 - [enhancedselection](https://github.com/ezpublishlegacy/enhancedselection) - No description.
+- [enhancedselection2](https://github.com/ezpublishlegacy/enhancedselection2) - The Enhanced Selection type was initially based on the standard Exponential Selection ('ezselection') datatype.
 - [ez-groupdocs-annotation](https://github.com/ezpublishlegacy/ez-groupdocs-annotation) - GroupDocs Annotation plugin for Exponential.
 - [ez-groupdocs-annotation-source](https://github.com/ezpublishlegacy/ez-groupdocs-annotation-source) - GroupDocs Annotation plugin for Exponential (Source code).
 - [ez-groupdocs-assembly](https://github.com/ezpublishlegacy/ez-groupdocs-assembly) - GroupDocs Assembly plugin for Exponential.
@@ -65,32 +71,129 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [ez-groupdocs-signature-source](https://github.com/ezpublishlegacy/ez-groupdocs-signature-source) - No description.
 - [ez-groupdocs-viewer](https://github.com/ezpublishlegacy/ez-groupdocs-viewer) - GroupDocs Viewer plugin for Exponential.
 - [ez-groupdocs-viewer-source](https://github.com/ezpublishlegacy/ez-groupdocs-viewer-source) - GroupDocs Viewer plugin for Exponential (Source code).
+- [ez-js-sequence-diagram](https://github.com/ezpublishlegacy/ez-js-sequence-diagram) - Exponential extension that generates an SVG sequence diagram from a simple custom tag's content.
 - [ez5playground](https://github.com/ezpublishlegacy/ez5playground) - Dumpster for bundles for Exponential 5 developed as exercice / exploratory work / demo / whimsical.
 - [ez5tutorial](https://github.com/ezpublishlegacy/ez5tutorial) - Exponential 5 Tutorial.
-- [ez_dynamic_block](https://github.com/ezpublishlegacy/ez_dynamic_block) - Working with Exponential and Softweb. Nothing to see.
 - [ez_patch](https://github.com/ezpublishlegacy/ez_patch) - A collection of kernel patches for Exponential 4.
 - [ez_sbase](https://github.com/ezpublishlegacy/ez_sbase) - Exponential extension enhancing ezwebin.
 - [ez_sedit](https://github.com/ezpublishlegacy/ez_sedit) - Exponential extension for intuitive frontend editing.
 - [ez_soextra](https://github.com/ezpublishlegacy/ez_soextra) - Exponential extension enhancing ezoe.
 - [ez_svarnish](https://github.com/ezpublishlegacy/ez_svarnish) - 3 Exponential extensions to enable Varnish caching combined.
 - [ezaap](https://github.com/ezpublishlegacy/ezaap) - Exponential as a proxy.
+- [ezadvancedautoload](https://github.com/ezpublishlegacy/ezadvancedautoload) - Correctly manage autoload for Exponential.
+- [ezapprovetanta](https://github.com/ezpublishlegacy/ezapprovetanta) - No description.
 - [ezassetic](https://github.com/ezpublishlegacy/ezassetic) - How to use assetic within Exponential.
+- [ezautosave](https://github.com/ezpublishlegacy/ezautosave) - Content editing autosave extension for Exponential.
+- [ezbrightcove](https://github.com/ezpublishlegacy/ezbrightcove) - An Exponential extension with the Brightcove video cloud system :.
+- [ezchangeclass](https://github.com/ezpublishlegacy/ezchangeclass) - EZPulish extension for changing class of object(s).
+- [ezchangeclass_ezp4](https://github.com/ezpublishlegacy/ezchangeclass_ezp4) - Exponential 4.x compatible fork of ezchangeclass on projects.ez.no. Original work by Bartek Modzelewski.
+- [eZCodeValidator](https://github.com/ezpublishlegacy/eZCodeValidator) - No description.
+- [ezcomments](https://github.com/ezpublishlegacy/ezcomments) - No description.
+- [ezcomments-ls-extension](https://github.com/ezpublishlegacy/ezcomments-ls-extension) - (READ-ONLY) Subtree split of legacy ezcomments extension from For use via composer.
+- [ezcommunityphpcr](https://github.com/ezpublishlegacy/ezcommunityphpcr) - PHPCR integration for Exponential 5.
+- [ezcontentstaging](https://github.com/ezpublishlegacy/ezcontentstaging) - No description.
+- [ezdemo-ls-extension](https://github.com/ezpublishlegacy/ezdemo-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezdemo, for use via composer.
+- [ezdictionary](https://github.com/ezpublishlegacy/ezdictionary) - No description.
+- [ezdisqus](https://github.com/ezpublishlegacy/ezdisqus) - Disqus integration for Exponential.
+- [ezengage](https://github.com/ezpublishlegacy/ezengage) - Exponential simple recommendation engine and social management extension.
+- [ezenglish](https://github.com/ezpublishlegacy/ezenglish) - An Exponential translation extension which aims to simplify the English terms and phrases currently used in eZ Publish.
+- [ezevent](https://github.com/ezpublishlegacy/ezevent) - No description.
+- [ezexceed-examples](https://github.com/ezpublishlegacy/ezexceed-examples) - Examples on extending eZ Exceed.
+- [ezexceed-site](https://github.com/ezpublishlegacy/ezexceed-site) - Ezexceed.com.
+- [ezexceed-tracking](https://github.com/ezpublishlegacy/ezexceed-tracking) - Track ezexceed usage in mixpanel.
+- [ezextensionbuilder](https://github.com/ezpublishlegacy/ezextensionbuilder) - No description.
+- [ezextrafeatures](https://github.com/ezpublishlegacy/ezextrafeatures) - This extension provides aditionnal features to the Exponential core.
+- [ezflow](https://github.com/ezpublishlegacy/ezflow) - No description.
+- [ezflow-ls-extension](https://github.com/ezpublishlegacy/ezflow-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezflow, for use via composer.
+- [ezformtoken](https://github.com/ezpublishlegacy/ezformtoken) - No description.
+- [ezgeshi](https://github.com/ezpublishlegacy/ezgeshi) - No description.
+- [ezgmaplocation](https://github.com/ezpublishlegacy/ezgmaplocation) - No description.
+- [ezgmaplocation-ls-extension](https://github.com/ezpublishlegacy/ezgmaplocation-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezgmaplocation, for use via composer.
+- [ezgoogletranslate](https://github.com/ezpublishlegacy/ezgoogletranslate) - No description.
+- [ezie](https://github.com/ezpublishlegacy/ezie) - No description.
+- [ezjscore](https://github.com/ezpublishlegacy/ezjscore) - No description.
+- [ezless](https://github.com/ezpublishlegacy/ezless) - Visit www.ezless.org for more information.
+- [ezlightbox](https://github.com/ezpublishlegacy/ezlightbox) - No description.
+- [ezlupdate.php](https://github.com/ezpublishlegacy/ezlupdate.php) - A copy of the unofficial eZ Systems PHP version of ezlupdate.
 - [ezmaintenance](https://github.com/ezpublishlegacy/ezmaintenance) - Tidy up your Exponential installation.
+- [ezmassaction](https://github.com/ezpublishlegacy/ezmassaction) - Ezmassaction allows to set values into attributes of many objects (of the same class) at the same time, by just a few clicks.
+- [ezmbpaex](https://github.com/ezpublishlegacy/ezmbpaex) - No description.
+- [ezmobile](https://github.com/ezpublishlegacy/ezmobile) - No description.
+- [eznetbeans](https://github.com/ezpublishlegacy/eznetbeans) - No description.
+- [ezobject](https://github.com/ezpublishlegacy/ezobject) - No description.
+- [ezobjectrelationlist2](https://github.com/ezpublishlegacy/ezobjectrelationlist2) - No description.
+- [ezodf](https://github.com/ezpublishlegacy/ezodf) - No description.
+- [ezote](https://github.com/ezpublishlegacy/ezote) - EZ on the Edge.
+- [ezp4_extension_boilerplate](https://github.com/ezpublishlegacy/ezp4_extension_boilerplate) - An initial template for Exponential 4.x extension.
+- [ezpcontenttreereport](https://github.com/ezpublishlegacy/ezpcontenttreereport) - EZp Content Tree Report extension which provides a flexible solution which provides a quick and simple report of content tree content ...
+- [ezpersistentobjectgenerator](https://github.com/ezpublishlegacy/ezpersistentobjectgenerator) - No description.
+- [ezphttprequest](https://github.com/ezpublishlegacy/ezphttprequest) - No description.
+- [eZPublish-Colors](https://github.com/ezpublishlegacy/eZPublish-Colors) - Exponential's template syntax highlighting for gedit (gtksourceview).
+- [ezpublish-configurator](https://github.com/ezpublishlegacy/ezpublish-configurator) - A way to configure Exponential, when using a multi stage environment.
+- [ezpublish-groupdocs-annotation-dotnet](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-dotnet) - No description.
+- [ezpublish-groupdocs-annotation-dotnet-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-dotnet-source) - No description.
+- [ezpublish-groupdocs-annotation-java](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-java) - No description.
+- [ezpublish-groupdocs-annotation-java-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-java-source) - No description.
 - [ezpublish-groupdocs-viewer-dotnet](https://github.com/ezpublishlegacy/ezpublish-groupdocs-viewer-dotnet) - Ezpublish-groupdocs-viewer-dotnet.
 - [ezpublish-groupdocs-viewer-dotnet-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-viewer-dotnet-source) - Ezpublish-groupdocs-viewer-dotnet-source.
 - [ezpublish-groupdocs-viewer-java](https://github.com/ezpublishlegacy/ezpublish-groupdocs-viewer-java) - Ezpublish-groupdocs-viewer-java.
 - [ezpublish-groupdocs-viewer-java-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-viewer-java-source) - Ezpublish-groupdocs-viewer-java-source.
+- [ezpublish-HelpfulCommands](https://github.com/ezpublishlegacy/ezpublish-HelpfulCommands) - 5.x command to move a content tree from one location to another.
+- [ezpublish-i18n](https://github.com/ezpublishlegacy/ezpublish-i18n) - Somewhat unofficial (non-machine translated) Czech translation of Exponential.
 - [ezpublish-legacy-tests](https://github.com/ezpublishlegacy/ezpublish-legacy-tests) - Execute PHPUnit tests for Exponential, optionally with one or more activated extensions.
+- [ezpublish-newrelic](https://github.com/ezpublishlegacy/ezpublish-newrelic) - Ezpublish-newrelic.
 - [ezPublish-Paymill](https://github.com/ezpublishlegacy/ezPublish-Paymill) - Paymill Integration Extension for Exponential.
-- [EzSummerBeer](https://github.com/ezpublishlegacy/EzSummerBeer) - No description.
+- [ezpublishbuilder](https://github.com/ezpublishlegacy/ezpublishbuilder) - No description.
+- [ezpublishstepbystep](https://github.com/ezpublishlegacy/ezpublishstepbystep) - Website of the Exponential step by step book.
+- [ezpubreleasepage](https://github.com/ezpublishlegacy/ezpubreleasepage) - Prototype release page for Exponential.
+- [ezquery](https://github.com/ezpublishlegacy/ezquery) - No description.
+- [ezrating](https://github.com/ezpublishlegacy/ezrating) - No description.
+- [eZRSS2](https://github.com/ezpublishlegacy/eZRSS2) - Extend original eZRSS from Exponential.
+- [ezsc-legacy](https://github.com/ezpublishlegacy/ezsc-legacy) - Legacy Exponential extension for Summer Camp 2013.
+- [ezselection2](https://github.com/ezpublishlegacy/ezselection2) - Advanced selection datatype for Exponential.
+- [ezsh](https://github.com/ezpublishlegacy/ezsh) - PsySH implementation for Exponential 5+.
+- [ezsharenetwork](https://github.com/ezpublishlegacy/ezsharenetwork) - This extension provides a socialnetwork bar for templating in eZPublish.
+- [ezsi](https://github.com/ezpublishlegacy/ezsi) - No description.
+- [ezsnmpd](https://github.com/ezpublishlegacy/ezsnmpd) - No description.
+- [ezsocialnetwork](https://github.com/ezpublishlegacy/ezsocialnetwork) - A little extension to get all data behind social network for Exponential 4.x (Alpha).
+- [ezsqlquery](https://github.com/ezpublishlegacy/ezsqlquery) - Exponential SQL query data type.
+- [ezssp](https://github.com/ezpublishlegacy/ezssp) - No description.
+- [ezstarrating](https://github.com/ezpublishlegacy/ezstarrating) - No description.
+- [ezstarrating-ls-extension](https://github.com/ezpublishlegacy/ezstarrating-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezstarrating, for use via composer.
+- [ezstyleeditor](https://github.com/ezpublishlegacy/ezstyleeditor) - No description.
+- [ezsubtreerelationfilter](https://github.com/ezpublishlegacy/ezsubtreerelationfilter) - No description.
+- [ezsurvey-1](https://github.com/ezpublishlegacy/ezsurvey-1) - No description.
+- [ezsurvey_ezp5](https://github.com/ezpublishlegacy/ezsurvey_ezp5) - No description.
+- [ezswift](https://github.com/ezpublishlegacy/ezswift) - No description.
+- [ezsystemreport](https://github.com/ezpublishlegacy/ezsystemreport) - Optional system report extension for investigating Exponential / Environment system info.
+- [ezsystems.github.com](https://github.com/ezpublishlegacy/ezsystems.github.com) - No description.
+- [eztagmaps](https://github.com/ezpublishlegacy/eztagmaps) - Create a map based on eZTags assigned to objects in Exponential.
+- [eztags](https://github.com/ezpublishlegacy/eztags) - No description.
+- [ezteamroom](https://github.com/ezpublishlegacy/ezteamroom) - No description.
 - [eztechdoc](https://github.com/ezpublishlegacy/eztechdoc) - No description.
 - [eztemplateusage](https://github.com/ezpublishlegacy/eztemplateusage) - No description.
+- [eztube](https://github.com/ezpublishlegacy/eztube) - Eztube.
+- [ezuniquedatatypes](https://github.com/ezpublishlegacy/ezuniquedatatypes) - EZ Unique Datatypes extension for Exponential 4.0.
+- [ezupgrade](https://github.com/ezpublishlegacy/ezupgrade) - No description.
+- [ezurlfilterchinese](https://github.com/ezpublishlegacy/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
+- [ezuserfilter](https://github.com/ezpublishlegacy/ezuserfilter) - No description.
+- [ezviewcounter](https://github.com/ezpublishlegacy/ezviewcounter) - No description.
+- [ezwebin-ls-extension](https://github.com/ezpublishlegacy/ezwebin-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezwebin, for use via composer.
+- [ezworkflowcollection](https://github.com/ezpublishlegacy/ezworkflowcollection) - No description.
+- [ezwt-ls-extension](https://github.com/ezpublishlegacy/ezwt-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezwt, for use via composer.
+- [ezxajax](https://github.com/ezpublishlegacy/ezxajax) - No description.
+- [ezxajax_autocomplete](https://github.com/ezpublishlegacy/ezxajax_autocomplete) - No description.
+- [ezxajax_classattributes](https://github.com/ezpublishlegacy/ezxajax_classattributes) - No description.
+- [ezxajax_hello_world](https://github.com/ezpublishlegacy/ezxajax_hello_world) - No description.
+- [ezxajax_roleedit](https://github.com/ezpublishlegacy/ezxajax_roleedit) - No description.
 - [frameworkbase](https://github.com/ezpublishlegacy/frameworkbase) - No description.
 - [frameworkdevelopment](https://github.com/ezpublishlegacy/frameworkdevelopment) - No description.
 - [frameworkflow](https://github.com/ezpublishlegacy/frameworkflow) - No description.
 - [frameworkutilities](https://github.com/ezpublishlegacy/frameworkutilities) - No description.
 - [functionview](https://github.com/ezpublishlegacy/functionview) - EZ extension for outputting the results of a called class function.
 - [furneshamjern](https://github.com/ezpublishlegacy/furneshamjern) - Furnes Hamjern eZ extension.
+- [ggsysinfo](https://github.com/ezpublishlegacy/ggsysinfo) - No description.
+- [ggwebservices](https://github.com/ezpublishlegacy/ggwebservices) - No description.
 - [ggxmlview](https://github.com/ezpublishlegacy/ggxmlview) - Exponential extension.
 - [googlemapv3](https://github.com/ezpublishlegacy/googlemapv3) - Stuff for Exponential development.
 - [HELGJWPlayer](https://github.com/ezpublishlegacy/HELGJWPlayer) - HELGJWPlayer is an Exponential extension that helps you adding YouTube videos on jwplayer as ezxmltags.
@@ -99,6 +202,10 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [hwgroupsa](https://github.com/ezpublishlegacy/hwgroupsa) - Exponential Group Site Access.
 - [hwi18n](https://github.com/ezpublishlegacy/hwi18n) - Holzweg Inline Translate Exponential Extension.
 - [hwsettingsmanager](https://github.com/ezpublishlegacy/hwsettingsmanager) - Exponential Settings Manager.
+- [jcremoteid](https://github.com/ezpublishlegacy/jcremoteid) - RemoteID datatype allowing object and note remote id.
+- [jdfilter](https://github.com/ezpublishlegacy/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
+- [jvEmbedTag](https://github.com/ezpublishlegacy/jvEmbedTag) - Collection of custom tags for Exponential, to embed external content like from YouTube, DailyMotion or Vimeo.
+- [keymedia-extension](https://github.com/ezpublishlegacy/keymedia-extension) - KeyMedia eZ connectivity.
 - [less_css](https://github.com/ezpublishlegacy/less_css) - An Exponential LESS extension.
 - [mediacore-ezpublish](https://github.com/ezpublishlegacy/mediacore-ezpublish) - The MediaCore Exponential plugin.
 - [menubar](https://github.com/ezpublishlegacy/menubar) - No description.
@@ -106,12 +213,20 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [meteor-ezpublish](https://github.com/ezpublishlegacy/meteor-ezpublish) - Publish a collection once and let subscibers determine the details.
 - [mosarg_ezextensions](https://github.com/ezpublishlegacy/mosarg_ezextensions) - Exponential extensions.
 - [mugo_esi](https://github.com/ezpublishlegacy/mugo_esi) - Mugo ESI is a framework to enable you to embed ESI widgets into your Exponential 4.x / legacy website.
+- [mugo_view_extras](https://github.com/ezpublishlegacy/mugo_view_extras) - No description.
 - [mugo_wkhtmltopdf](https://github.com/ezpublishlegacy/mugo_wkhtmltopdf) - Mugo wkhtmltopdf extension for Exponential.
 - [mugocontentclassmanager](https://github.com/ezpublishlegacy/mugocontentclassmanager) - Extension for viewing Exponential content objects grouped by content class.
 - [mugovalidatedstring](https://github.com/ezpublishlegacy/mugovalidatedstring) - Exponential datatype that provides a simple way to extend validation rules.
 - [mwimpress](https://github.com/ezpublishlegacy/mwimpress) - Making Waves Exponential impress extension.
 - [mygengo-ezpublish](https://github.com/ezpublishlegacy/mygengo-ezpublish) - No description.
 - [natranslation](https://github.com/ezpublishlegacy/natranslation) - EzPublish 4 extenson to manage translation in backoffice - Update translation.ts files.
+- [ngclasslist](https://github.com/ezpublishlegacy/ngclasslist) - Netgen Class List Datatype is an Exponential extension that provides a datatype to select and store a list of content classes.
+- [ngcomments](https://github.com/ezpublishlegacy/ngcomments) - Netgen Comments is an Exponential extension that builds upon existing eZ Comments extension, adding AJAX commenting capabilities.
+- [nglanguageswitcher](https://github.com/ezpublishlegacy/nglanguageswitcher) - Netgen Language Switcher is an extension that provides another way of generating links for language switcher in Exponential.
+- [ngoib](https://github.com/ezpublishlegacy/ngoib) - Netgen OIB is a simple Exponential extension that provides a datatype that validates and stores a personal identification number of ...
+- [ngopengraph](https://github.com/ezpublishlegacy/ngopengraph) - Netgen Open Graph is an extension for Exponential CMS that allows simple integration with Open Graph protocol, either official or ...
+- [ngpush](https://github.com/ezpublishlegacy/ngpush) - Netgen Push provides a simple and effective way to push any kind of content from Exponential to various social networks.
+- [ngresponsiveimages](https://github.com/ezpublishlegacy/ngresponsiveimages) - Exponential 4 extension that eases creation and usage of responsive images by leveraging Exponential image aliases.
 - [novenimagecropper](https://github.com/ezpublishlegacy/novenimagecropper) - Adds cropping ability on ezimage attributes for Exponential.
 - [nxc_esi](https://github.com/ezpublishlegacy/nxc_esi) - NXC Edge Side Include extension for Exponential.
 - [nxc_extendedfilter](https://github.com/ezpublishlegacy/nxc_extendedfilter) - NXC Extended Attribute Filter Exponential extension.
@@ -122,12 +237,23 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [nxc_string](https://github.com/ezpublishlegacy/nxc_string) - NXC String Exponential datatype.
 - [nxc_tools](https://github.com/ezpublishlegacy/nxc_tools) - NXC Tools Exponential extension.
 - [nxc_twitter](https://github.com/ezpublishlegacy/nxc_twitter) - This project provides 4 extensions, wich will integrate your Exponential website with Twtter.
+- [objectrelationbrowse](https://github.com/ezpublishlegacy/objectrelationbrowse) - Exponential 4.x datatype allowing to create object relations using a variety of list types (AJAX, listbox, list of checkboxes, dropdown ...
 - [optionmatrix](https://github.com/ezpublishlegacy/optionmatrix) - Option matrix datatype for eZPublish. Adds the goodness of both into one.
+- [OWCalendar](https://github.com/ezpublishlegacy/OWCalendar) - Provides an ajax calendar for Exponential.
+- [OWCas](https://github.com/ezpublishlegacy/OWCas) - Exponential extension.
+- [OwEnhancedRelationList](https://github.com/ezpublishlegacy/OwEnhancedRelationList) - Extends native eZObjectRelationList with option "limit".
+- [owezxiti](https://github.com/ezpublishlegacy/owezxiti) - This extension provides a XiTi handler for eZ Publish.
+- [OWForm](https://github.com/ezpublishlegacy/OWForm) - Forms enhancement and utils for Exponential.
+- [OWMobile](https://github.com/ezpublishlegacy/OWMobile) - Exponential extension.
+- [OWMultiSite](https://github.com/ezpublishlegacy/OWMultiSite) - Provides multisite features for Exponential )= 4.4.
 - [owner](https://github.com/ezpublishlegacy/owner) - Exponential Owner extension.
+- [OWOrFilter](https://github.com/ezpublishlegacy/OWOrFilter) - Provides an object relation(s) filter for fetch functions in Exponential.
+- [OWSimpleDom](https://github.com/ezpublishlegacy/OWSimpleDom) - Provides a simple dom access library for Exponential (simplehtmldom) and bonus features !
+- [OWTranslate](https://github.com/ezpublishlegacy/OWTranslate) - Provides translate tools for EZPublish.
 - [packages.ezpublishlegacy.com](https://github.com/ezpublishlegacy/packages.ezpublishlegacy.com) - Exponential Package Server - Mirror of packages.ez.no.
-- [partialcontent-old](https://github.com/ezpublishlegacy/partialcontent-old) - Partial Content, Joe's blog.
 - [patch_php-5.5_ezPublish-4.2](https://github.com/ezpublishlegacy/patch_php-5.5_ezPublish-4.2) - Patch for support PHP v5.5 in Exponential v4.2.
 - [payperdownload](https://github.com/ezpublishlegacy/payperdownload) - Framework to set up a pay-per-download workflow in Exponential.
+- [pdfpreview](https://github.com/ezpublishlegacy/pdfpreview) - Generate preview images of pdf files.
 - [planet-ezpublish.fr](https://github.com/ezpublishlegacy/planet-ezpublish.fr) - Code du site.
 - [pme](https://github.com/ezpublishlegacy/pme) - Pimp my eZ.
 - [projects.mirror.ezpublishlegacy.com](https://github.com/ezpublishlegacy/projects.mirror.ezpublishlegacy.com) - Exponential Projects Mirror - Mirror of projects.ez.no hosted at:.
@@ -146,16 +272,22 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [strip_except](https://github.com/ezpublishlegacy/strip_except) - Exponential extensions to be able to use strip_except.
 - [sublime-eztemplate-package](https://github.com/ezpublishlegacy/sublime-eztemplate-package) - Exponential templates & ini files syntax highlighting for Sublime Text 2.
 - [tcGallery](https://github.com/ezpublishlegacy/tcGallery) - No description.
+- [translationmanagement](https://github.com/ezpublishlegacy/translationmanagement) - No description.
+- [tuteisocial](https://github.com/ezpublishlegacy/tuteisocial) - A social networking project for Exponential.
+- [vagrant-ansible-ezpublish](https://github.com/ezpublishlegacy/vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
 - [vagrant-ezpublish](https://github.com/ezpublishlegacy/vagrant-ezpublish) - No description.
 - [vagrant-puppet-ezpublish](https://github.com/ezpublishlegacy/vagrant-puppet-ezpublish) - Vagrant config that uses puppet to configure Exponential sites.
 - [vim-ez](https://github.com/ezpublishlegacy/vim-ez) - Exponential syntax highlighting for .tpl and .ini files.
+- [weather](https://github.com/ezpublishlegacy/weather) - Exponential extension to fetch weather information from weather.yahoo.com.
 - [wwsalesforce](https://github.com/ezpublishlegacy/wwsalesforce) - Exponential 4.* Extension for Salesforce "Web to Lead".
 - [xrowakamai](https://github.com/ezpublishlegacy/xrowakamai) - Integration with Akamai for Exponential.
 - [xrowaws](https://github.com/ezpublishlegacy/xrowaws) - Exponential extension for a AWS based setup.
+- [xrowdwd](https://github.com/ezpublishlegacy/xrowdwd) - Weather solution using the "Deutsche Wetterdienst" platform.
 - [xrowforum](https://github.com/ezpublishlegacy/xrowforum) - Forum extension for Exponential.
 - [xrowgis](https://github.com/ezpublishlegacy/xrowgis) - Geo Information System Datatype for Exponential.
 - [xrowgpt](https://github.com/ezpublishlegacy/xrowgpt) - Extension to use google publisher tags ads.
 - [xrowmobilemenu](https://github.com/ezpublishlegacy/xrowmobilemenu) - Mobile AJAX menu for Exponential.
+- [xrowmostviewed](https://github.com/ezpublishlegacy/xrowmostviewed) - Getting most read objects.
 - [xrownewrelic](https://github.com/ezpublishlegacy/xrownewrelic) - Integration with New Relic for Exponential.
 - [xrownoderelation](https://github.com/ezpublishlegacy/xrownoderelation) - Datatype for storing a node object.
 - [xrowpodcast](https://github.com/ezpublishlegacy/xrowpodcast) - Brings podcasts to Exponential.
@@ -177,10 +309,27 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [blendinlinecomments](https://github.com/ezpublishlegacy/blendinlinecomments) - Inline Comment Extension for Exponential Online Editor.
 - [cgiapc](https://github.com/ezpublishlegacy/cgiapc) - Exponential 4 extension which provides an administration interface to view APC(u) monitoring.
 - [cgilogs](https://github.com/ezpublishlegacy/cgilogs) - Exponential 4 extension which provides an administration interface to download logs.
+- [eabwhois](https://github.com/ezpublishlegacy/eabwhois) - Exponential extension providing an interface to whois servers.
+- [ezadmindebug](https://github.com/ezpublishlegacy/ezadmindebug) - This extension provides a preview for log files in Exponential BO (4.x).
+- [ezbbcode](https://github.com/ezpublishlegacy/ezbbcode) - Plugin for Exponential online editor. allows the use of bbcode in Exponential via custom tag.
 - [ezdashboard](https://github.com/ezpublishlegacy/ezdashboard) - Automatically exported from code.google.com/p/ezdashboard.
+- [ezdfs-fsbackend-aws-s3](https://github.com/ezpublishlegacy/ezdfs-fsbackend-aws-s3) - Amazon S3 Exponential DFS backend handler.
+- [ezdfs-fsbackend-dispatcher](https://github.com/ezpublishlegacy/ezdfs-fsbackend-dispatcher) - Exponential DFS cluster dispatcher FS backend.
+- [ezmultiupload](https://github.com/ezpublishlegacy/ezmultiupload) - No description.
+- [ezoe_smilies](https://github.com/ezpublishlegacy/ezoe_smilies) - Stub for an Exponential Online Editor smilies plugin.
+- [ezpcollectivereportsadmin](https://github.com/ezpublishlegacy/ezpcollectivereportsadmin) - EZp Collective Reports Admin is a true Exponential extension that provides a simple semi-dynamic module view which displays information and ...
+- [ezpublish-admin-interface-new-tab-conditional](https://github.com/ezpublishlegacy/ezpublish-admin-interface-new-tab-conditional) - Exponential extenstion, that will provide some additional (conditional) functionality to additional tabs feature in admin interface.
+- [ezpublish-api](https://github.com/ezpublishlegacy/ezpublish-api) - (read only) Subtree split of the Exponential 5 (ezsystems/ezpublish-kernel) API interfaces and domain objects.
+- [ezpublish-list-classes-elements](https://github.com/ezpublishlegacy/ezpublish-list-classes-elements) - Exponential extenstion, that allows administrator, to view a list of object of a given class.
+- [ezpublish-spi](https://github.com/ezpublishlegacy/ezpublish-spi) - (read only) Subtree split of the Exponential 5 (ezsystems/ezpublish-kernel) SPI (persistence) interfaces.
+- [eZRestDebugger](https://github.com/ezpublishlegacy/eZRestDebugger) - Debugger application for Exponential REST interface.
+- [ezs3upload](https://github.com/ezpublishlegacy/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's ...
+- [mugo_oe_tools](https://github.com/ezpublishlegacy/mugo_oe_tools) - Online Editor / TinyMCE plugins and customizations.
 - [nl_cronjobs](https://github.com/ezpublishlegacy/nl_cronjobs) - Add a tab to Exponential admin interface to launch cronjobs manually.
+- [OWEditorial](https://github.com/ezpublishlegacy/OWEditorial) - Editorial workflow for Exponential.
 - [requirealternatetext](https://github.com/ezpublishlegacy/requirealternatetext) - Exponential extension making alt text a required field for uploading images in ezoe.
 - [smilefckeditor](https://github.com/ezpublishlegacy/smilefckeditor) - FCKEditor Implementation for Exponential 3.x (only) Created By Smile.fr.
+- [xrowadmin](https://github.com/ezpublishlegacy/xrowadmin) - Extend capabilites of administrators and developpers with common tools.
 - [xrowformgenerator](https://github.com/ezpublishlegacy/xrowformgenerator) - Form generator for eZ Publish. Will allow editors to create custom forms.
 - [xrowodata](https://github.com/ezpublishlegacy/xrowodata) - OData REST Interface for Exponential.
 - [xrowsvg](https://github.com/ezpublishlegacy/xrowsvg) - SVG Editor for Exponential.
@@ -194,17 +343,34 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [discount_coupons](https://github.com/ezpublishlegacy/discount_coupons) - Advanced discount coupon functionality for Exponential shops.
 - [dps_payment_express](https://github.com/ezpublishlegacy/dps_payment_express) - DPS Payment Express Exponential payment gateway.
 - [ez_scachecookie](https://github.com/ezpublishlegacy/ez_scachecookie) - Exponential extension to set a cookie when a user has basket, wishlist or preferences set, to stop proxy caches like varnish caching pages.
+- [ezauthorize](https://github.com/ezpublishlegacy/ezauthorize) - EZ Authorize is a complete Exponential webshop payment gateway extension which provides robust, transparent, secure credit card payment ...
+- [ezcurlgateway](https://github.com/ezpublishlegacy/ezcurlgateway) - EZ Curl Gateway is a stub implementation of an Exponential webshop payment gateway extension which provides a robust, transparent, secure ...
+- [ezmollom](https://github.com/ezpublishlegacy/ezmollom) - This extension is based Mollom's REST API, which was suppose to replace the XML-RPC API in 2011.
+- [ezpaypal](https://github.com/ezpublishlegacy/ezpaypal) - Exponential PayPal Interface.
+- [ezpaypal-1](https://github.com/ezpublishlegacy/ezpaypal-1) - Payment gateway for PayPal.
+- [ezporderreport](https://github.com/ezpublishlegacy/ezporderreport) - EZp Order Report extension which provides a simple ajax based alternative to the default shop/orderlist module view report.
 - [ezstripexcept](https://github.com/ezpublishlegacy/ezstripexcept) - Automatically exported from code.google.com/p/ezstripexcept.
+- [eZunConf2013-API](https://github.com/ezpublishlegacy/eZunConf2013-API) - Code examples that were used during the API workshop at the eZ unconference 2013 in Montpellier.
 - [git_manager](https://github.com/ezpublishlegacy/git_manager) - Git Manager is an Exponential 4.x / 5.x (Legacy) extension that provides tools to update code checkouts remotely via the Exponential Admin.
+- [jvamazonadvertising](https://github.com/ezpublishlegacy/jvamazonadvertising) - JV Amazon Advertising allows you to query Amazon huge product catalog by using Amazon Product Advertising API.
 - [lisecb](https://github.com/ezpublishlegacy/lisecb) - ECB Currency Converter extension for Exponential.
+- [nghybridworkshop](https://github.com/ezpublishlegacy/nghybridworkshop) - Exponential Summer Camp 2014 workshop repo.
+- [noveniniupdate](https://github.com/ezpublishlegacy/noveniniupdate) - Exponential extension allowing "environment switching". Very useful when INI settings are different between, for example, your dev server ...
 - [nxc_dibs](https://github.com/ezpublishlegacy/nxc_dibs) - Exponential DIBS payment gateway.
+- [owshop](https://github.com/ezpublishlegacy/owshop) - Shop for Exponential.
 - [shopplus](https://github.com/ezpublishlegacy/shopplus) - EZ extension to allow customization of shop module.
 
 ## Newsletter and mail
 
+- [autonotifications](https://github.com/ezpublishlegacy/autonotifications) - Exponential extension to add automatic notifications when a user registers.
 - [bccontentdiffnotifications](https://github.com/ezpublishlegacy/bccontentdiffnotifications) - Bccontentdiffnotifications is an extension based solution for providing detailed content diff email notifications.
 - [bceventnotifications](https://github.com/ezpublishlegacy/bceventnotifications) - Bceventnotifications is an extension which provides for user created calendar events with start and stop email notifications.
 - [cjw_newsletter](https://github.com/ezpublishlegacy/cjw_newsletter) - Exponential extension - CJW Newsletter.
+- [eabmcsubscribe](https://github.com/ezpublishlegacy/eabmcsubscribe) - Exponential extension allowing users to sign up to Mailchimp.
+- [eznewsletter](https://github.com/ezpublishlegacy/eznewsletter) - Ongoing development efforts of the eznewsletter tool.
+- [ezpublish-phplist](https://github.com/ezpublishlegacy/ezpublish-phplist) - Synchronise PHPlist subscriptions with Exponential user accounts.
+- [novennotification](https://github.com/ezpublishlegacy/novennotification) - Exponential 4 / 5LE extension to display or delete notifications for users. Forked from.
+- [OWNewsletter](https://github.com/ezpublishlegacy/OWNewsletter) - Newsletter extension for Exponential 4.x based on CJW Newsletter.
 - [qhnotifications](https://github.com/ezpublishlegacy/qhnotifications) - Notification system for Exponential.
 - [rgMailHide](https://github.com/ezpublishlegacy/rgMailHide) - RgMailHide for Exponential : Simple Exponential wrapper extension for reCAPTCHA Mailhide.
 - [xrowmailchange](https://github.com/ezpublishlegacy/xrowmailchange) - Extension which provides a proper e-mail change workflow for users.
@@ -217,15 +383,34 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [bcmemberofrole](https://github.com/ezpublishlegacy/bcmemberofrole) - BC Member of Role - Exponential Template Operator Extension.
 - [bcrolehaspolicykerneloverride](https://github.com/ezpublishlegacy/bcrolehaspolicykerneloverride) - BC Role hasPolicy Kernel Override is a true Exponential extension that provides an improved modified copy of the default 'eZRole' kernel ...
 - [bcuserpasswordcheck](https://github.com/ezpublishlegacy/bcuserpasswordcheck) - BC User Password Check is a true Exponential extension that provides a login handler, module view replacement for user/login to provide for ...
+- [bcuserregisteruserplacement](https://github.com/ezpublishlegacy/bcuserregisteruserplacement) - BC User Register User Placement provides a workflow event and settings to move a user upon creation to a specific user group or other ...
+- [bugmebar](https://github.com/ezpublishlegacy/bugmebar) - Exponential extension providing a cookie based pop-up notice.
 - [cgidoc](https://github.com/ezpublishlegacy/cgidoc) - Exponential 4 extension to automatically generate classes and roles documentation.
+- [dbteaminvisiblerecaptcha](https://github.com/ezpublishlegacy/dbteaminvisiblerecaptcha) - No description.
 - [device_detector](https://github.com/ezpublishlegacy/device_detector) - Exponential 4.x extension, which detects user devices using external APIs.
+- [eabresetusersmail](https://github.com/ezpublishlegacy/eabresetusersmail) - CLI script to reset email address of all Exponential users.
 - [ezforgotpassword](https://github.com/ezpublishlegacy/ezforgotpassword) - No description.
+- [eZGithub](https://github.com/ezpublishlegacy/eZGithub) - (DEPRECATED) (Exponential 4.x) This extension allow you to list gists and repositories from GitHub to your Exponential website.
+- [ezgpg](https://github.com/ezpublishlegacy/ezgpg) - EZ GPG is an extension which provides simple, transparent, secure (openpgp compatible) encryption and decryption functionality to ...
+- [ezopenid](https://github.com/ezpublishlegacy/ezopenid) - OpenId integration extension for Exponential.
+- [ezpublish-BulkAddUsers](https://github.com/ezpublishlegacy/ezpublish-BulkAddUsers) - Programmatically add users to Exponential.
+- [ezpublish-integrate](https://github.com/ezpublishlegacy/ezpublish-integrate) - Provides datatypes that allows the user to select one (External Option) or multiple (External Multiple Option) values from an existing ...
+- [ezpublish-prgravatar](https://github.com/ezpublishlegacy/ezpublish-prgravatar) - PR Gravatar is a gravatar extension for Exponential, providing the habitity to add a image to a comment added by a user.
+- [ezpublish-recaptcha](https://github.com/ezpublishlegacy/ezpublish-recaptcha) - ReCAPTCHA provides a reCAPTCHA Exponential datatype that can be used in editing content and information collection.
+- [ezpublish-Sessions](https://github.com/ezpublishlegacy/ezpublish-Sessions) - No description.
+- [ezswarm](https://github.com/ezpublishlegacy/ezswarm) - Integration with Swarm server to retrieve user accounts.
+- [eztotp](https://github.com/ezpublishlegacy/eztotp) - EzTotp: Two-factor authentication for Exponential.
 - [membership](https://github.com/ezpublishlegacy/membership) - The membership extension allows users to easily join user groups. Optionally, the membership can be approved or denied by the owner of the ...
+- [ngconnect](https://github.com/ezpublishlegacy/ngconnect) - Netgen Connect is a simple Exponential extension able to provide user sign in by using social network authentication and authorization.
+- [ngsuggest](https://github.com/ezpublishlegacy/ngsuggest) - This extension implements drop down suggestions on search fields using eZ Find/Solr facets.
 - [ngswitchuser](https://github.com/ezpublishlegacy/ngswitchuser) - This module allows Exponential Admin user (id:14) to switch logged in user in administration interface.
 - [nxc_captcha](https://github.com/ezpublishlegacy/nxc_captcha) - Exponential Captcha datatype.
+- [OWLanguageRedirect](https://github.com/ezpublishlegacy/OWLanguageRedirect) - OwLanguageRedirect is a template operator which allows to redirect to the user favorite language.
+- [OWMigration](https://github.com/ezpublishlegacy/OWMigration) - OW Migration provide an API to migrate content classes, roles, workflows en object states on eZ publish.
 - [qhyubikey](https://github.com/ezpublishlegacy/qhyubikey) - Exponential extension to support YubiKey for two-factor authentication.
 - [recaptcha](https://github.com/ezpublishlegacy/recaptcha) - Exponential 4.x extension which implements Google reCAPTCHA.
 - [wrapoperator](https://github.com/ezpublishlegacy/wrapoperator) - Wrapoperator is a simple wrapper operator to directly call any system and user-defined functions ineZ Publish templates.
+- [xrowcaptcha](https://github.com/ezpublishlegacy/xrowcaptcha) - Accessible logical captcha technolgy that can protect all your forms automaticly without the need of modifing code.
 - [xrowpiwik](https://github.com/ezpublishlegacy/xrowpiwik) - Integration Exponential and piwik. An alternative to eZOdoscope. Compliant with european privacy laws.
 
 ## Search and SEO
@@ -238,22 +423,36 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [bcupdatesearchindex](https://github.com/ezpublishlegacy/bcupdatesearchindex) - Bcupdatesearchindex is a script extension which provides a replacement for the search engine indexing script, updatesearchindex.php for ...
 - [bfeztag_metadata](https://github.com/ezpublishlegacy/bfeztag_metadata) - Adds the ability to enter metadata for eztags.
 - [children_indexer](https://github.com/ezpublishlegacy/children_indexer) - Ezpublish extension: Allowing you to index subitems as an attribute of the parent node. It also work with eZfind.
+- [eaberrorpages](https://github.com/ezpublishlegacy/eaberrorpages) - Simple Exponential extension providing a template with a search box for "Page Not Found" errors.
 - [eZ-Publish-Training-examples](https://github.com/ezpublishlegacy/eZ-Publish-Training-examples) - Examples used in Exponential trainings. The main purpose is to illustrates Exponential concepts, the content of this repository will ...
 - [eZ-Publish-Twitter-Update-Worlflow--by-Quoc-Huy-Nguyen-Dinh-](https://github.com/ezpublishlegacy/eZ-Publish-Twitter-Update-Worlflow--by-Quoc-Huy-Nguyen-Dinh-) - Simple Exponential workflow event updating a Twitter feed when content is published.
+- [ezecosystemopml](https://github.com/ezpublishlegacy/ezecosystemopml) - The eZecosystem OPML project is simply collection of syndicated news feeds related to eZ Systems, Exponential and the eZ Community.
+- [ezfeedparse](https://github.com/ezpublishlegacy/ezfeedparse) - GitHub fork of.
+- [ezfind](https://github.com/ezpublishlegacy/ezfind) - No description.
+- [ezpublish-event](https://github.com/ezpublishlegacy/ezpublish-event) - Event Management Extension for eZ Publish. Extensive Event Datamodel / UI / Search.
+- [ezpublish-ezFindReindexContent](https://github.com/ezpublishlegacy/ezpublish-ezFindReindexContent) - Extends the ezfind extension to add a link to reindex content link to all objects in the admin interface.
+- [eztagfeed](https://github.com/ezpublishlegacy/eztagfeed) - Create RSS feeds in Exponential using tags.
 - [hwseo](https://github.com/ezpublishlegacy/hwseo) - Exponential extension containing SEO helpers.
 - [mugodiskspace](https://github.com/ezpublishlegacy/mugodiskspace) - The purpose of this extension is to place statistics about disk space directly on your Exponential dashboard (or in any template you want).
 - [mugoobjectrelations](https://github.com/ezpublishlegacy/mugoobjectrelations) - The Mugo Object Relations extension is meant to allow using cross reference metadata on your Exponential object relations.
 - [mugorss](https://github.com/ezpublishlegacy/mugorss) - The extension is a framework for displaying and exporting RSS feeds in Exponential.
+- [ngindexer](https://github.com/ezpublishlegacy/ngindexer) - Netgen indexer is an extension that allows storing of data from a certain set of content objects directly to Solr document of another ...
 - [nl-google-plus-for-ez-publish](https://github.com/ezpublishlegacy/nl-google-plus-for-ez-publish) - Template operator to generate a Google+ feed.
 - [opensearch](https://github.com/ezpublishlegacy/opensearch) - Open Search plugins related to Exponential Community.
+- [OwFilterSearch](https://github.com/ezpublishlegacy/OwFilterSearch) - Exponential extension.
+- [OWRobotsTxt](https://github.com/ezpublishlegacy/OWRobotsTxt) - Exponential extension.
+- [OWSeo](https://github.com/ezpublishlegacy/OWSeo) - Provides Search Engine Optimisation datatype for Exponential.
 - [xrowanychart](https://github.com/ezpublishlegacy/xrowanychart) - An AnyChart Implementation for eZ Publish. A powertool to create any kind of graphs, diagramms, charts and visual statistics.
 - [xrowmetadata](https://github.com/ezpublishlegacy/xrowmetadata) - Add metadata and sitemap capabilites to eZ Publish.
 - [xrowsearch](https://github.com/ezpublishlegacy/xrowsearch) - Extend Solr and search capabilites for eZ Publish.
+- [xrowuniversalsearch](https://github.com/ezpublishlegacy/xrowuniversalsearch) - No description.
 
 ## Themes and designs
 
 - [bccarousel](https://github.com/ezpublishlegacy/bccarousel) - Bccarousel is a basic JavaScript based jQuery carousel solution provided in a convenient and simple design extension (Works with eZ Webin).
+- [eZBootstrap](https://github.com/ezpublishlegacy/eZBootstrap) - (DEPRECATED) (Exponential 4.x and Bootstrap 2 only) Simply use bootstrap in your Exponential website.
 - [hwboot](https://github.com/ezpublishlegacy/hwboot) - Exponential Design / Template based on bootstrap.
+- [OWBootstrap](https://github.com/ezpublishlegacy/OWBootstrap) - Exponential extension.
 - [vangenplotz_design_ezpublish-intranett](https://github.com/ezpublishlegacy/vangenplotz_design_ezpublish-intranett) - No description.
 
 ## Developer, API and performance
@@ -262,6 +461,7 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [bcarraysort](https://github.com/ezpublishlegacy/bcarraysort) - The BC Array Sort operator extension provides template operators which provide access to PHP Array Sort functions.
 - [bccie](https://github.com/ezpublishlegacy/bccie) - BC CIE is an extension which provides solution(s) for quick and simple export of collected information content into csv or sylk (excel) ...
 - [bcfetchxml](https://github.com/ezpublishlegacy/bcfetchxml) - Bcfetchxml is an extension which provides an effective, simple solution to use Exponential template operator wrapper for PHP based remote ...
+- [bcgeneratestaticcache](https://github.com/ezpublishlegacy/bcgeneratestaticcache) - Bcgeneratestaticcache is a command line script that provides a command line script to use to generate static cache using command line ...
 - [bcsubtreecopyretainsections](https://github.com/ezpublishlegacy/bcsubtreecopyretainsections) - 'bcsubtreecopyretainsections.php' is a tested and proven PHP cli script which is an improved / modified copy of 'ezsubtreecopy.php' which ...
 - [bcuncompressezpackages](https://github.com/ezpublishlegacy/bcuncompressezpackages) - Provided extension shell script will uncompress all vendor package files in one command.
 - [bcupdatecache](https://github.com/ezpublishlegacy/bcupdatecache) - Exponential 4.x+ Compatible; 4.4.x+ Required; 2011.09 Tested; bcupdatecache is an extension which provides an automated way to regenerate ...
@@ -274,22 +474,63 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [data_import](https://github.com/ezpublishlegacy/data_import) - Flexible tool to import any type of content to Exponential.
 - [eep](https://github.com/ezpublishlegacy/eep) - A developer's command line tool for working with Exponential.
 - [ez-shell-tools](https://github.com/ezpublishlegacy/ez-shell-tools) - This is a collection of shell/php tools for Exponential command line use.
+- [ezab](https://github.com/ezpublishlegacy/ezab) - A suite of tools for benchmarking (load testing) web servers and databases.
 - [ezakismet](https://github.com/ezpublishlegacy/ezakismet) - Automatically exported from code.google.com/p/ezakismet.
+- [ezbashcompletion](https://github.com/ezpublishlegacy/ezbashcompletion) - Bash completion for Exponential scripts.
+- [ezclasssync](https://github.com/ezpublishlegacy/ezclasssync) - Sync extenstion for classes definitions beteen many dev/preprod/prod workspaces.
+- [ezcsvupdate](https://github.com/ezpublishlegacy/ezcsvupdate) - This script is used for the CMS Exponential (4.4), Exponential already got a script ezcsvexport/ezcsvimport, but it's not used to add ...
+- [ezdbintegrity](https://github.com/ezpublishlegacy/ezdbintegrity) - Allows checking integrity of data in a database (the Exponential one, but any other as well).
+- [ezdbug](https://github.com/ezpublishlegacy/ezdbug) - EZ DBug is a true Exponential extension that provides simple, styled variable dump debug output features.
+- [ezdebug](https://github.com/ezpublishlegacy/ezdebug) - Putting the fun back into Exponential (4.x/LS) debugging: new template operators for the developer.
+- [eZDebugHelper](https://github.com/ezpublishlegacy/eZDebugHelper) - Chrome extension for Exponential developers.
+- [ezdevtools](https://github.com/ezpublishlegacy/ezdevtools) - Developer tools extension for Exponential.
+- [ezenhanceddebug](https://github.com/ezpublishlegacy/ezenhanceddebug) - Profiler for Exponential templates.
+- [ezinit_full](https://github.com/ezpublishlegacy/ezinit_full) - Script bash pour l'installation d'une instance Exponential.
+- [ezoracle](https://github.com/ezpublishlegacy/ezoracle) - No description.
+- [ezp3toezp4migration](https://github.com/ezpublishlegacy/ezp3toezp4migration) - No description.
+- [ezpenhancedlinkcheck](https://github.com/ezpublishlegacy/ezpenhancedlinkcheck) - EZp Enhanced Link Check is a true Exponential extension that provides a customized commandline script to test for valid links in content.
+- [ezperformancelogger](https://github.com/ezpublishlegacy/ezperformancelogger) - No description.
+- [ezpextendedasort](https://github.com/ezpublishlegacy/ezpextendedasort) - EZp Extended Asort extension implements a basic Exponential template operator which provides the following capabilities: Template operator ...
+- [ezpfailover](https://github.com/ezpublishlegacy/ezpfailover) - EZp Failover is a true Exponential extension that provides a JavaScript based failover warning.
+- [ezpfolderswithnocontentreport](https://github.com/ezpublishlegacy/ezpfolderswithnocontentreport) - EZp Folders With No Content Report is a true Exponential extension that provides commandline script to find folder objects with no ...
+- [ezpliteralobjectsreport](https://github.com/ezpublishlegacy/ezpliteralobjectsreport) - EZp Literal Object CSV Report is a true Exponential cli script that provides commandline script to find orphaned image objects and generate ...
+- [ezpmemberreport](https://github.com/ezpublishlegacy/ezpmemberreport) - EZp Member Report is a true Exponential cli script that provides commandline script to find members and generate a csv report.
+- [ezpnormalizelatlng](https://github.com/ezpublishlegacy/ezpnormalizelatlng) - An Exponential script extension which provides a simple example of how to normalize content attribute data / content.
+- [ezporphanedimageobjectsreport](https://github.com/ezpublishlegacy/ezporphanedimageobjectsreport) - EZp Orphaned Image Objects Report is a true Exponential cli script that provides commandline script to find orphaned image objects and ...
+- [ezpostgresqlcluster](https://github.com/ezpublishlegacy/ezpostgresqlcluster) - Exponential PostgreSQL cluster implementation.
+- [ezpostqueuehandlerdemo](https://github.com/ezpublishlegacy/ezpostqueuehandlerdemo) - No description.
+- [ezprestapiprovider](https://github.com/ezpublishlegacy/ezprestapiprovider) - No description.
+- [ezpRestScripts](https://github.com/ezpublishlegacy/ezpRestScripts) - Just a collection of scripts to help test the REST API v2 for Exponential 5.
+- [ezpsectioncontentreport](https://github.com/ezpublishlegacy/ezpsectioncontentreport) - EZp Section Content Report is a true Exponential module view extension that provides a simple module view to export a basic csv report of ...
+- [ezpublish-rest-common](https://github.com/ezpublishlegacy/ezpublish-rest-common) - Exponential REST common libraries.
 - [ezredis](https://github.com/ezpublishlegacy/ezredis) - Abstraction Layer for Redis Database for Exponential 4.x (Alpha).
+- [ezscriptmonitor](https://github.com/ezpublishlegacy/ezscriptmonitor) - No description.
+- [ezsiteaccessoperator](https://github.com/ezpublishlegacy/ezsiteaccessoperator) - An Exponential extension which provides a template operator which retrieves the current siteaccess.
+- [ezsqlite](https://github.com/ezpublishlegacy/ezsqlite) - No description.
+- [eztika](https://github.com/ezpublishlegacy/eztika) - A wrapper script for the standalone Tika toolkit that allows conversion to plain text and indexing of a large variety of binary file types ...
+- [ezxmlexport](https://github.com/ezpublishlegacy/ezxmlexport) - No description.
 - [fetch-eZPublish](https://github.com/ezpublishlegacy/fetch-eZPublish) - Contains script to fetch Exponential 5 master from Git ready to be installed.
 - [frontendperformanceboost](https://github.com/ezpublishlegacy/frontendperformanceboost) - A set of settings and tools to improve the front performance of Exponential.
 - [ho_export](https://github.com/ezpublishlegacy/ho_export) - Extension for Exponential to export a subtree of a site for offline use.
 - [hwezimport](https://github.com/ezpublishlegacy/hwezimport) - Generic Exponential import framework.
 - [ImExPorter](https://github.com/ezpublishlegacy/ImExPorter) - ImExPorter - Handle your Exponential database easier! (for MySQL and innodb).
 - [imports](https://github.com/ezpublishlegacy/imports) - Script for automated conversion of a semi-static coldfusion based website to XML suitable for Exponential import.
+- [jvLogout](https://github.com/ezpublishlegacy/jvLogout) - Extension for Exponential allowing to add logout hooks through dedicated handlers.
 - [leidentech_debug](https://github.com/ezpublishlegacy/leidentech_debug) - Easily set up common Exponential debug environments through an extension.
 - [lisezscripts](https://github.com/ezpublishlegacy/lisezscripts) - Collection of scripts for Exponential.
 - [mugo_i18n](https://github.com/ezpublishlegacy/mugo_i18n) - Helps developers to create multi-language sites in Exponential.
 - [mugo_queue](https://github.com/ezpublishlegacy/mugo_queue) - A framework to handle queued tasks in Exponential.
 - [mugo_varnish](https://github.com/ezpublishlegacy/mugo_varnish) - This extension integrates Exponential operations with Varnish; for example, it will purge the relevant Varnish caches when content is ...
+- [ngsymfonytools](https://github.com/ezpublishlegacy/ngsymfonytools) - Netgen Symfony Tools is an Exponential 4 extension that provides a way to include Twig templates, as well as running Symfony sub-requests ...
 - [nxc_import](https://github.com/ezpublishlegacy/nxc_import) - Exponential import framework.
 - [nxc_memcache](https://github.com/ezpublishlegacy/nxc_memcache) - NXC Memcache Exponential extension.
 - [nxc_varnish](https://github.com/ezpublishlegacy/nxc_varnish) - Exponential extension it clears object Varnish cache when it is published.
+- [OWDatabaseCheckup](https://github.com/ezpublishlegacy/OWDatabaseCheckup) - Checkup and maintenance command-line scripts to fix common inconsistencies in Exponential database.
+- [OWExportContent](https://github.com/ezpublishlegacy/OWExportContent) - Exponential extension.
+- [OWMonitoring](https://github.com/ezpublishlegacy/OWMonitoring) - Exponential monitoring (extension in development).
+- [OWScriptLogger](https://github.com/ezpublishlegacy/OWScriptLogger) - Script logger from Exponential.
+- [OWSimpleOperator](https://github.com/ezpublishlegacy/OWSimpleOperator) - An Exponential extension to make simpler the creation of template operator.
+- [OWSortOperator](https://github.com/ezpublishlegacy/OWSortOperator) - An Exponential extension to provide the PHP sort functions as template operators.
 - [paradoxpdf](https://github.com/ezpublishlegacy/paradoxpdf) - ParadoxPDF is an Exponential (Legacy) extension that provides a simple way to export views in PDF format.
 - [psdcontentclassimport](https://github.com/ezpublishlegacy/psdcontentclassimport) - Content class import extension for Exponential 4.x. Used for migration of content classes.
 - [qhezbatchcron](https://github.com/ezpublishlegacy/qhezbatchcron) - A CLI PHP script to manage Exponential cron jobs for multiple websites.
@@ -299,6 +540,7 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [responsys](https://github.com/ezpublishlegacy/responsys) - Exponential wrapper for Responsys REST API.
 - [smartshort](https://github.com/ezpublishlegacy/smartshort) - Automatically exported from code.google.com/p/smartshort.
 - [SQLICostumRESTApi](https://github.com/ezpublishlegacy/SQLICostumRESTApi) - SQLICostumRESTApi is an Exponential extension that helps you filtring list of children nodes by class identifier.
+- [sqliimport](https://github.com/ezpublishlegacy/sqliimport) - Import extension for Exponential.
 - [swark](https://github.com/ezpublishlegacy/swark) - The Swark extension implements many template operators and a couple of workflow events which are needed very often, yet missing in eZ ...
 - [unofficialolark](https://github.com/ezpublishlegacy/unofficialolark) - Unofficialolark is a basic design override extension which provides a simple JavaScript based livehelp, instant message, chat solution for ...
 - [vagrant-ezp5-puppet-mysql](https://github.com/ezpublishlegacy/vagrant-ezp5-puppet-mysql) - A development machine for Exponential 5.x, provisioned with Puppet.
@@ -311,381 +553,11 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [vagrant-ezp5-puppet-postgres-debian7](https://github.com/ezpublishlegacy/vagrant-ezp5-puppet-postgres-debian7) - A development machine for Exponential 5.x, Debian7, PHP 5.4.4 and PostgreSQL 9.1, provisioned with Puppet.
 - [wordpressimport](https://github.com/ezpublishlegacy/wordpressimport) - The wordpressimport extension offers tools to migrate your WordPress site to eZ publish.
 - [xoverridefilter](https://github.com/ezpublishlegacy/xoverridefilter) - Implement your Exponential business logic in PHP class.
+- [xrowextract](https://github.com/ezpublishlegacy/xrowextract) - CSV Exporter for Exponential.
 - [xrowmssql](https://github.com/ezpublishlegacy/xrowmssql) - A full-featured open source Microsoft SQL Server database plugin for eZ Publish.
 - [YuzuPinterest](https://github.com/ezpublishlegacy/YuzuPinterest) - This extension provides the integration of Pinterest stream on Exponential software. One widget is available.
 
-## Platform, Ibexa and Netgen bundles
-
-- [apidoc.ez.no](https://github.com/ezpublishlegacy/apidoc.ez.no) - Code & design for pubsvn/apidocs.ez.no.
-- [autonotifications](https://github.com/ezpublishlegacy/autonotifications) - Exponential extension to add automatic notifications when a user registers.
-- [AwEzpFetchBundle](https://github.com/ezpublishlegacy/AwEzpFetchBundle) - This bundle brings a content query language for Exponential 5.
-- [AwZetaCacheBundle](https://github.com/ezpublishlegacy/AwZetaCacheBundle) - AwZetaCacheBundle is a complete integration of the Zeta Cache component in Symfony2 standard edition.
-- [BCPageLayoutOverrideTestBundle](https://github.com/ezpublishlegacy/BCPageLayoutOverrideTestBundle) - BCPageLayoutOverrideTestBundle represent an working ready to use example of all that is required to override the eZDemoBundle ...
-- [BehatBundle](https://github.com/ezpublishlegacy/BehatBundle) - Bundle for common reusable sentance implementations & other common needs for Behat testing in eZ bundles/projects.
-- [birthday](https://github.com/ezpublishlegacy/birthday) - No description.
-- [bootstrap-bundle](https://github.com/ezpublishlegacy/bootstrap-bundle) - No description.
-- [BootstrapBundle](https://github.com/ezpublishlegacy/BootstrapBundle) - Twitter bootstrap integration into a bundle.
-- [bugmebar](https://github.com/ezpublishlegacy/bugmebar) - Exponential extension providing a cookie based pop-up notice.
-- [ca_glossary](https://github.com/ezpublishlegacy/ca_glossary) - No description.
-- [CjwPublishToolsBundle](https://github.com/ezpublishlegacy/CjwPublishToolsBundle) - CjwPublishToolsBundle for Exponential 5 and Symfony.
-- [CommentsBundle](https://github.com/ezpublishlegacy/CommentsBundle) - No description.
-- [connectezsugar](https://github.com/ezpublishlegacy/connectezsugar) - No description.
-- [CookbookBundle](https://github.com/ezpublishlegacy/CookbookBundle) - Exponential 5.x Cookbook examples.
-- [crowd-ldap-plugin](https://github.com/ezpublishlegacy/crowd-ldap-plugin) - A Crowd LDAP plugin with support for custom attributes.
-- [DemoBundle](https://github.com/ezpublishlegacy/DemoBundle) - DemoBundle represent a front end web site on Exponential 5, work in progress.
-- [eab-birthday](https://github.com/ezpublishlegacy/eab-birthday) - Exponential 4 Birthday datatype.
-- [eaberrorpages](https://github.com/ezpublishlegacy/eaberrorpages) - Simple Exponential extension providing a template with a search box for "Page Not Found" errors.
-- [eabhtml5](https://github.com/ezpublishlegacy/eabhtml5) - Templates to make Exponential pass W3C validation for HTML5.
-- [eabmcsubscribe](https://github.com/ezpublishlegacy/eabmcsubscribe) - Exponential extension allowing users to sign up to Mailchimp.
-- [eabresetusersmail](https://github.com/ezpublishlegacy/eabresetusersmail) - CLI script to reset email address of all Exponential users.
-- [eabwhois](https://github.com/ezpublishlegacy/eabwhois) - Exponential extension providing an interface to whois servers.
-- [EditorialInterfaceBundle](https://github.com/ezpublishlegacy/EditorialInterfaceBundle) - Prototype of a Editorial interface for Exponential 5.x.
-- [EmbedTagBundle](https://github.com/ezpublishlegacy/EmbedTagBundle) - Exponential 5 bundle providing custom tags for embedding content (YouTube, Vimeo, DailyMotion...).
-- [enhancedezbinaryfile](https://github.com/ezpublishlegacy/enhancedezbinaryfile) - No description.
-- [enhancedselection2](https://github.com/ezpublishlegacy/enhancedselection2) - The Enhanced Selection type was initially based on the standard Exponential Selection ('ezselection') datatype.
-- [exceed-static](https://github.com/ezpublishlegacy/exceed-static) - Static front end for Exceed.
-- [ez-completion-bundle](https://github.com/ezpublishlegacy/ez-completion-bundle) - No description.
-- [eZ-Filter-Debug](https://github.com/ezpublishlegacy/eZ-Filter-Debug) - This Bookmarklet JS allow you to filter your debug output.
-- [ez-js-rest-client](https://github.com/ezpublishlegacy/ez-js-rest-client) - No description.
-- [ez-js-sequence-diagram](https://github.com/ezpublishlegacy/ez-js-sequence-diagram) - Exponential extension that generates an SVG sequence diagram from a simple custom tag's content.
-- [ez-performance-measure-bundle](https://github.com/ezpublishlegacy/ez-performance-measure-bundle) - Console Scripts to measure Performance of eZ public API.
-- [eZ-Publish-TextMate-Bundle](https://github.com/ezpublishlegacy/eZ-Publish-TextMate-Bundle) - TextMate bundle for Exponential ini and template files.
-- [ez-support-tools](https://github.com/ezpublishlegacy/ez-support-tools) - EZ Support Tools Bundle, provides functionality for system information and in the future tools for identifying issues.
-- [ez5_cheatsheet](https://github.com/ezpublishlegacy/ez5_cheatsheet) - EZ 5 CheatSheet.
-- [ezab](https://github.com/ezpublishlegacy/ezab) - A suite of tools for benchmarking (load testing) web servers and databases.
-- [ezadmindebug](https://github.com/ezpublishlegacy/ezadmindebug) - This extension provides a preview for log files in Exponential BO (4.x).
-- [ezadvancedautoload](https://github.com/ezpublishlegacy/ezadvancedautoload) - Correctly manage autoload for Exponential.
-- [ezapprovetanta](https://github.com/ezpublishlegacy/ezapprovetanta) - No description.
-- [ezauthorize](https://github.com/ezpublishlegacy/ezauthorize) - EZ Authorize is a complete Exponential webshop payment gateway extension which provides robust, transparent, secure credit card payment ...
-- [ezautosave](https://github.com/ezpublishlegacy/ezautosave) - Content editing autosave extension for Exponential.
-- [ezbashcompletion](https://github.com/ezpublishlegacy/ezbashcompletion) - Bash completion for Exponential scripts.
-- [ezbbcode](https://github.com/ezpublishlegacy/ezbbcode) - Plugin for Exponential online editor. allows the use of bbcode in Exponential via custom tag.
-- [EzBlogBundle](https://github.com/ezpublishlegacy/EzBlogBundle) - Repository showing you step by step how to create a simple blog in pure Exponential 5.
-- [eZBootstrap](https://github.com/ezpublishlegacy/eZBootstrap) - (DEPRECATED) (Exponential 4.x and Bootstrap 2 only) Simply use bootstrap in your Exponential website.
-- [ezbrightcove](https://github.com/ezpublishlegacy/ezbrightcove) - An Exponential extension with the Brightcove video cloud system :.
-- [ezchangeclass](https://github.com/ezpublishlegacy/ezchangeclass) - EZPulish extension for changing class of object(s).
-- [ezchangeclass_ezp4](https://github.com/ezpublishlegacy/ezchangeclass_ezp4) - Exponential 4.x compatible fork of ezchangeclass on projects.ez.no. Original work by Bartek Modzelewski.
-- [ezclasssync](https://github.com/ezpublishlegacy/ezclasssync) - Sync extenstion for classes definitions beteen many dev/preprod/prod workspaces.
-- [ezcluster](https://github.com/ezpublishlegacy/ezcluster) - No description.
-- [eZCodeValidator](https://github.com/ezpublishlegacy/eZCodeValidator) - No description.
-- [ezcomments](https://github.com/ezpublishlegacy/ezcomments) - No description.
-- [ezcomments-ls-extension](https://github.com/ezpublishlegacy/ezcomments-ls-extension) - (READ-ONLY) Subtree split of legacy ezcomments extension from For use via composer.
-- [ezcommunityphpcr](https://github.com/ezpublishlegacy/ezcommunityphpcr) - PHPCR integration for Exponential 5.
-- [ezcontentstaging](https://github.com/ezpublishlegacy/ezcontentstaging) - No description.
-- [ezcs](https://github.com/ezpublishlegacy/ezcs) - No description.
-- [ezcsvupdate](https://github.com/ezpublishlegacy/ezcsvupdate) - This script is used for the CMS Exponential (4.4), Exponential already got a script ezcsvexport/ezcsvimport, but it's not used to add ...
-- [ezcurlgateway](https://github.com/ezpublishlegacy/ezcurlgateway) - EZ Curl Gateway is a stub implementation of an Exponential webshop payment gateway extension which provides a robust, transparent, secure ...
-- [ezdbintegrity](https://github.com/ezpublishlegacy/ezdbintegrity) - Allows checking integrity of data in a database (the Exponential one, but any other as well).
-- [ezdbug](https://github.com/ezpublishlegacy/ezdbug) - EZ DBug is a true Exponential extension that provides simple, styled variable dump debug output features.
-- [ezdebug](https://github.com/ezpublishlegacy/ezdebug) - Putting the fun back into Exponential (4.x/LS) debugging: new template operators for the developer.
-- [eZDebugHelper](https://github.com/ezpublishlegacy/eZDebugHelper) - Chrome extension for Exponential developers.
-- [ezdemo](https://github.com/ezpublishlegacy/ezdemo) - New Exponential demo design, released with Exponential Etna (4.7).
-- [ezdemo-ls-extension](https://github.com/ezpublishlegacy/ezdemo-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezdemo, for use via composer.
-- [EzDemoSite](https://github.com/ezpublishlegacy/EzDemoSite) - An alternative structure for the Exponential demo bundle.
-- [ezdevtools](https://github.com/ezpublishlegacy/ezdevtools) - Developer tools extension for Exponential.
-- [ezdfs-fsbackend-aws-s3](https://github.com/ezpublishlegacy/ezdfs-fsbackend-aws-s3) - Amazon S3 Exponential DFS backend handler.
-- [ezdfs-fsbackend-dispatcher](https://github.com/ezpublishlegacy/ezdfs-fsbackend-dispatcher) - Exponential DFS cluster dispatcher FS backend.
-- [ezdictionary](https://github.com/ezpublishlegacy/ezdictionary) - No description.
-- [ezdisqus](https://github.com/ezpublishlegacy/ezdisqus) - Disqus integration for Exponential.
-- [ezecosystem](https://github.com/ezpublishlegacy/ezecosystem) - EZecosystem.org is an Exponential Community Planet dedicated to sharing the activity of our members.
-- [ezecosystemopml](https://github.com/ezpublishlegacy/ezecosystemopml) - The eZecosystem OPML project is simply collection of syndicated news feeds related to eZ Systems, Exponential and the eZ Community.
-- [ezengage](https://github.com/ezpublishlegacy/ezengage) - Exponential simple recommendation engine and social management extension.
-- [ezenglish](https://github.com/ezpublishlegacy/ezenglish) - An Exponential translation extension which aims to simplify the English terms and phrases currently used in eZ Publish.
-- [ezenhanceddebug](https://github.com/ezpublishlegacy/ezenhanceddebug) - Profiler for Exponential templates.
-- [ezevent](https://github.com/ezpublishlegacy/ezevent) - No description.
-- [ezexceed-examples](https://github.com/ezpublishlegacy/ezexceed-examples) - Examples on extending eZ Exceed.
-- [ezexceed-site](https://github.com/ezpublishlegacy/ezexceed-site) - Ezexceed.com.
-- [ezexceed-tracking](https://github.com/ezpublishlegacy/ezexceed-tracking) - Track ezexceed usage in mixpanel.
-- [eZExceedBundle](https://github.com/ezpublishlegacy/eZExceedBundle) - Symfony/eZ5 bundle for eZ Exceed.
-- [ezextensionbuilder](https://github.com/ezpublishlegacy/ezextensionbuilder) - No description.
-- [ezextrafeatures](https://github.com/ezpublishlegacy/ezextrafeatures) - This extension provides aditionnal features to the Exponential core.
-- [ezfeedbundle](https://github.com/ezpublishlegacy/ezfeedbundle) - Feeds (RSS, Atom) support for Exponential 5.
-- [ezfeedparse](https://github.com/ezpublishlegacy/ezfeedparse) - GitHub fork of.
-- [ezfind](https://github.com/ezpublishlegacy/ezfind) - No description.
-- [ezflow](https://github.com/ezpublishlegacy/ezflow) - No description.
-- [ezflow-ls-extension](https://github.com/ezpublishlegacy/ezflow-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezflow, for use via composer.
-- [ezforms-bundle](https://github.com/ezpublishlegacy/ezforms-bundle) - Flexible way to associate Symfony forms to Exponential contents.
-- [ezformtoken](https://github.com/ezpublishlegacy/ezformtoken) - No description.
-- [ezgeshi](https://github.com/ezpublishlegacy/ezgeshi) - No description.
-- [eZGithub](https://github.com/ezpublishlegacy/eZGithub) - (DEPRECATED) (Exponential 4.x) This extension allow you to list gists and repositories from GitHub to your Exponential website.
-- [ezgmaplocation](https://github.com/ezpublishlegacy/ezgmaplocation) - No description.
-- [ezgmaplocation-ls-extension](https://github.com/ezpublishlegacy/ezgmaplocation-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezgmaplocation, for use via composer.
-- [ezgoogletranslate](https://github.com/ezpublishlegacy/ezgoogletranslate) - No description.
-- [ezgpg](https://github.com/ezpublishlegacy/ezgpg) - EZ GPG is an extension which provides simple, transparent, secure (openpgp compatible) encryption and decryption functionality to ...
-- [ezie](https://github.com/ezpublishlegacy/ezie) - No description.
-- [eziftttbundle](https://github.com/ezpublishlegacy/eziftttbundle) - IFTTT Exponential 5 connector.
-- [eziftttdemobundle](https://github.com/ezpublishlegacy/eziftttdemobundle) - EZIFTTTBundle project demo.
-- [ezinit_full](https://github.com/ezpublishlegacy/ezinit_full) - Script bash pour l'installation d'une instance Exponential.
-- [ezjscore](https://github.com/ezpublishlegacy/ezjscore) - No description.
-- [ezlegacy-tools-bundle](https://github.com/ezpublishlegacy/ezlegacy-tools-bundle) - Exponential Tools bundle.
-- [ezless](https://github.com/ezpublishlegacy/ezless) - Visit www.ezless.org for more information.
-- [ezlightbox](https://github.com/ezpublishlegacy/ezlightbox) - No description.
-- [ezlupdate.php](https://github.com/ezpublishlegacy/ezlupdate.php) - A copy of the unofficial eZ Systems PHP version of ezlupdate.
-- [ezmassaction](https://github.com/ezpublishlegacy/ezmassaction) - Ezmassaction allows to set values into attributes of many objects (of the same class) at the same time, by just a few clicks.
-- [EzMatrixFieldTypeBundle](https://github.com/ezpublishlegacy/EzMatrixFieldTypeBundle) - Bundle that aims to provide ezmatrix field type for Exponential Platform 5.x and higher.
-- [ezmbpaex](https://github.com/ezpublishlegacy/ezmbpaex) - No description.
-- [ezmobile](https://github.com/ezpublishlegacy/ezmobile) - No description.
-- [ezmollom](https://github.com/ezpublishlegacy/ezmollom) - This extension is based Mollom's REST API, which was suppose to replace the XML-RPC API in 2011.
-- [ezmultiupload](https://github.com/ezpublishlegacy/ezmultiupload) - No description.
-- [eznetbeans](https://github.com/ezpublishlegacy/eznetbeans) - No description.
-- [eznewsletter](https://github.com/ezpublishlegacy/eznewsletter) - Ongoing development efforts of the eznewsletter tool.
-- [ezobject](https://github.com/ezpublishlegacy/ezobject) - No description.
-- [ezobjectrelationlist2](https://github.com/ezpublishlegacy/ezobjectrelationlist2) - No description.
-- [ezodf](https://github.com/ezpublishlegacy/ezodf) - No description.
-- [ezoe](https://github.com/ezpublishlegacy/ezoe) - No description.
-- [ezoe_smilies](https://github.com/ezpublishlegacy/ezoe_smilies) - Stub for an Exponential Online Editor smilies plugin.
-- [ezopenid](https://github.com/ezpublishlegacy/ezopenid) - OpenId integration extension for Exponential.
-- [ezoracle](https://github.com/ezpublishlegacy/ezoracle) - No description.
-- [ezote](https://github.com/ezpublishlegacy/ezote) - EZ on the Edge.
-- [ezp-rest-api-raml](https://github.com/ezpublishlegacy/ezp-rest-api-raml) - No description.
-- [ezp3toezp4migration](https://github.com/ezpublishlegacy/ezp3toezp4migration) - No description.
-- [ezp4_extension_boilerplate](https://github.com/ezpublishlegacy/ezp4_extension_boilerplate) - An initial template for Exponential 4.x extension.
-- [ezpaypal](https://github.com/ezpublishlegacy/ezpaypal) - Exponential PayPal Interface.
-- [ezpaypal-1](https://github.com/ezpublishlegacy/ezpaypal-1) - Payment gateway for PayPal.
-- [ezpcollectivereportsadmin](https://github.com/ezpublishlegacy/ezpcollectivereportsadmin) - EZp Collective Reports Admin is a true Exponential extension that provides a simple semi-dynamic module view which displays information and ...
-- [ezpcontenttreereport](https://github.com/ezpublishlegacy/ezpcontenttreereport) - EZp Content Tree Report extension which provides a flexible solution which provides a quick and simple report of content tree content ...
-- [ezpenhancedlinkcheck](https://github.com/ezpublishlegacy/ezpenhancedlinkcheck) - EZp Enhanced Link Check is a true Exponential extension that provides a customized commandline script to test for valid links in content.
-- [ezperformancelogger](https://github.com/ezpublishlegacy/ezperformancelogger) - No description.
-- [ezperformanceloggerbundle](https://github.com/ezpublishlegacy/ezperformanceloggerbundle) - A bundle dedicated to measuring performances of Exponential 5 websites.
-- [EzPersistenceBundle](https://github.com/ezpublishlegacy/EzPersistenceBundle) - Easy access to PersistentObjects in Exponential 5.
-- [ezpersistentobjectgenerator](https://github.com/ezpublishlegacy/ezpersistentobjectgenerator) - No description.
-- [ezpextendedasort](https://github.com/ezpublishlegacy/ezpextendedasort) - EZp Extended Asort extension implements a basic Exponential template operator which provides the following capabilities: Template operator ...
-- [ezpfailover](https://github.com/ezpublishlegacy/ezpfailover) - EZp Failover is a true Exponential extension that provides a JavaScript based failover warning.
-- [ezpfolderswithnocontentreport](https://github.com/ezpublishlegacy/ezpfolderswithnocontentreport) - EZp Folders With No Content Report is a true Exponential extension that provides commandline script to find folder objects with no ...
-- [ezphttprequest](https://github.com/ezpublishlegacy/ezphttprequest) - No description.
-- [ezplatform](https://github.com/ezpublishlegacy/ezplatform) - No description.
-- [ezplatform-demo](https://github.com/ezpublishlegacy/ezplatform-demo) - Fork of "ezplatform" meta repository, contains code and dependencies for demo distribution of eZ Platform, not recommended for a clean ...
-- [ezpliteralobjectsreport](https://github.com/ezpublishlegacy/ezpliteralobjectsreport) - EZp Literal Object CSV Report is a true Exponential cli script that provides commandline script to find orphaned image objects and generate ...
-- [ezpmemberreport](https://github.com/ezpublishlegacy/ezpmemberreport) - EZp Member Report is a true Exponential cli script that provides commandline script to find members and generate a csv report.
-- [ezpnormalizelatlng](https://github.com/ezpublishlegacy/ezpnormalizelatlng) - An Exponential script extension which provides a simple example of how to normalize content attribute data / content.
-- [ezporderreport](https://github.com/ezpublishlegacy/ezporderreport) - EZp Order Report extension which provides a simple ajax based alternative to the default shop/orderlist module view report.
-- [ezporphanedimageobjectsreport](https://github.com/ezpublishlegacy/ezporphanedimageobjectsreport) - EZp Orphaned Image Objects Report is a true Exponential cli script that provides commandline script to find orphaned image objects and ...
-- [ezpostgresqlcluster](https://github.com/ezpublishlegacy/ezpostgresqlcluster) - Exponential PostgreSQL cluster implementation.
-- [ezpostqueuehandlerdemo](https://github.com/ezpublishlegacy/ezpostqueuehandlerdemo) - No description.
-- [ezprestapiprovider](https://github.com/ezpublishlegacy/ezprestapiprovider) - No description.
-- [ezpRestScripts](https://github.com/ezpublishlegacy/ezpRestScripts) - Just a collection of scripts to help test the REST API v2 for Exponential 5.
-- [EzPriceBundle](https://github.com/ezpublishlegacy/EzPriceBundle) - Support for products price in Exponential 5.x.
-- [ezpsectioncontentreport](https://github.com/ezpublishlegacy/ezpsectioncontentreport) - EZp Section Content Report is a true Exponential module view extension that provides a simple module view to export a basic csv report of ...
-- [ezpublish-admin-interface-new-tab-conditional](https://github.com/ezpublishlegacy/ezpublish-admin-interface-new-tab-conditional) - Exponential extenstion, that will provide some additional (conditional) functionality to additional tabs feature in admin interface.
-- [ezpublish-AnalyticsBundle](https://github.com/ezpublishlegacy/ezpublish-AnalyticsBundle) - No description.
-- [ezpublish-api](https://github.com/ezpublishlegacy/ezpublish-api) - (read only) Subtree split of the Exponential 5 (ezsystems/ezpublish-kernel) API interfaces and domain objects.
-- [ezpublish-BulkAddUsers](https://github.com/ezpublishlegacy/ezpublish-BulkAddUsers) - Programmatically add users to Exponential.
-- [eZPublish-Colors](https://github.com/ezpublishlegacy/eZPublish-Colors) - Exponential's template syntax highlighting for gedit (gtksourceview).
-- [ezpublish-community](https://github.com/ezpublishlegacy/ezpublish-community) - This is Exponential 5 Community edition, it is a meta repository that pulls in all dependencies for full 5.x community build.
-- [ezpublish-community-sylius](https://github.com/ezpublishlegacy/ezpublish-community-sylius) - Exponential 5 & Sylius E-Commerce integration.
-- [ezpublish-configurator](https://github.com/ezpublishlegacy/ezpublish-configurator) - A way to configure Exponential, when using a multi stage environment.
-- [ezpublish-docker](https://github.com/ezpublishlegacy/ezpublish-docker) - (WIP) Exponential with CoreOS host and Ubuntu 14.04 based containers (a kibao/symfony2-docker fork).
-- [ezpublish-event](https://github.com/ezpublishlegacy/ezpublish-event) - Event Management Extension for eZ Publish. Extensive Event Datamodel / UI / Search.
-- [ezpublish-ezFindReindexContent](https://github.com/ezpublishlegacy/ezpublish-ezFindReindexContent) - Extends the ezfind extension to add a link to reindex content link to all objects in the admin interface.
-- [ezpublish-frontendeditingbundle](https://github.com/ezpublishlegacy/ezpublish-frontendeditingbundle) - Frontend editing bundle for Exponential Platform.
-- [ezpublish-groupdocs-annotation-dotnet](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-dotnet) - No description.
-- [ezpublish-groupdocs-annotation-dotnet-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-dotnet-source) - No description.
-- [ezpublish-groupdocs-annotation-java](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-java) - No description.
-- [ezpublish-groupdocs-annotation-java-source](https://github.com/ezpublishlegacy/ezpublish-groupdocs-annotation-java-source) - No description.
-- [ezpublish-HelpfulCommands](https://github.com/ezpublishlegacy/ezpublish-HelpfulCommands) - 5.x command to move a content tree from one location to another.
-- [ezpublish-i18n](https://github.com/ezpublishlegacy/ezpublish-i18n) - Somewhat unofficial (non-machine translated) Czech translation of Exponential.
-- [ezpublish-integrate](https://github.com/ezpublishlegacy/ezpublish-integrate) - Provides datatypes that allows the user to select one (External Option) or multiple (External Multiple Option) values from an existing ...
-- [ezpublish-kernel](https://github.com/ezpublishlegacy/ezpublish-kernel) - Exponential 5 kernel.
-- [ezpublish-list-classes-elements](https://github.com/ezpublishlegacy/ezpublish-list-classes-elements) - Exponential extenstion, that allows administrator, to view a list of object of a given class.
-- [ezpublish-migrations-bundle](https://github.com/ezpublishlegacy/ezpublish-migrations-bundle) - Migrations for Exponential 5.
-- [ezpublish-newrelic](https://github.com/ezpublishlegacy/ezpublish-newrelic) - Ezpublish-newrelic.
-- [ezpublish-phplist](https://github.com/ezpublishlegacy/ezpublish-phplist) - Synchronise PHPlist subscriptions with Exponential user accounts.
-- [ezpublish-pipeline](https://github.com/ezpublishlegacy/ezpublish-pipeline) - Exponential Platform distribution that integrates yuzu/pipeline-bundle.
-- [ezpublish-prgravatar](https://github.com/ezpublishlegacy/ezpublish-prgravatar) - PR Gravatar is a gravatar extension for Exponential, providing the habitity to add a image to a comment added by a user.
-- [ezpublish-recaptcha](https://github.com/ezpublishlegacy/ezpublish-recaptcha) - ReCAPTCHA provides a reCAPTCHA Exponential datatype that can be used in editing content and information collection.
-- [ezpublish-rest-client](https://github.com/ezpublishlegacy/ezpublish-rest-client) - Exponential REST API client.
-- [ezpublish-rest-common](https://github.com/ezpublishlegacy/ezpublish-rest-common) - Exponential REST common libraries.
-- [ezpublish-Sessions](https://github.com/ezpublishlegacy/ezpublish-Sessions) - No description.
-- [ezpublish-spi](https://github.com/ezpublishlegacy/ezpublish-spi) - (read only) Subtree split of the Exponential 5 (ezsystems/ezpublish-kernel) SPI (persistence) interfaces.
-- [ezpublish5-keymedia](https://github.com/ezpublishlegacy/ezpublish5-keymedia) - Port of keymedia plugin for Exponential 4 to Exponential 5.
-- [ezpublishbuilder](https://github.com/ezpublishlegacy/ezpublishbuilder) - No description.
-- [EzPublishCoreExtraBundle](https://github.com/ezpublishlegacy/EzPublishCoreExtraBundle) - Extra sugar for building Exponential 5 websites.
-- [EzPublishLegacyUtilityBundle](https://github.com/ezpublishlegacy/EzPublishLegacyUtilityBundle) - Provide extra legacy functionalities to improve the eZ 5+ development.
-- [EzPublishSolrDocsBundle](https://github.com/ezpublishlegacy/EzPublishSolrDocsBundle) - No description.
-- [ezpublishstepbystep](https://github.com/ezpublishlegacy/ezpublishstepbystep) - Website of the Exponential step by step book.
-- [EzPublishToolsBundle](https://github.com/ezpublishlegacy/EzPublishToolsBundle) - EzPublishToolsBundle.
-- [EzPublishTwitterImportBundle](https://github.com/ezpublishlegacy/EzPublishTwitterImportBundle) - Provides an importer for Twitter Messages.
-- [ezpubreleasepage](https://github.com/ezpublishlegacy/ezpubreleasepage) - Prototype release page for Exponential.
-- [ezquery](https://github.com/ezpublishlegacy/ezquery) - No description.
-- [EzQueryTypeBackportBundle](https://github.com/ezpublishlegacy/EzQueryTypeBackportBundle) - Backport of the eZ Platform QueryType feature to Exponential 5.
-- [ezrating](https://github.com/ezpublishlegacy/ezrating) - No description.
-- [eZRestDebugger](https://github.com/ezpublishlegacy/eZRestDebugger) - Debugger application for Exponential REST interface.
-- [eZRSS2](https://github.com/ezpublishlegacy/eZRSS2) - Extend original eZRSS from Exponential.
-- [ezs3upload](https://github.com/ezpublishlegacy/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's ...
-- [ezsc-legacy](https://github.com/ezpublishlegacy/ezsc-legacy) - Legacy Exponential extension for Summer Camp 2013.
-- [ezsc2015-beginner-tutorial](https://github.com/ezpublishlegacy/ezsc2015-beginner-tutorial) - No description.
-- [ezscriptmonitor](https://github.com/ezpublishlegacy/ezscriptmonitor) - No description.
-- [ezselection2](https://github.com/ezpublishlegacy/ezselection2) - Advanced selection datatype for Exponential.
-- [ezsh](https://github.com/ezpublishlegacy/ezsh) - PsySH implementation for Exponential 5+.
-- [ezsharenetwork](https://github.com/ezpublishlegacy/ezsharenetwork) - This extension provides a socialnetwork bar for templating in eZPublish.
-- [ezsi](https://github.com/ezpublishlegacy/ezsi) - No description.
-- [ezsiteaccessoperator](https://github.com/ezpublishlegacy/ezsiteaccessoperator) - An Exponential extension which provides a template operator which retrieves the current siteaccess.
-- [ezsnmpd](https://github.com/ezpublishlegacy/ezsnmpd) - No description.
-- [ezsocialnetwork](https://github.com/ezpublishlegacy/ezsocialnetwork) - A little extension to get all data behind social network for Exponential 4.x (Alpha).
-- [ezsqlite](https://github.com/ezpublishlegacy/ezsqlite) - No description.
-- [EzSqlProfilerBundle](https://github.com/ezpublishlegacy/EzSqlProfilerBundle) - Zetacomponents SQL data collector for EZPublish 5.
-- [ezsqlquery](https://github.com/ezpublishlegacy/ezsqlquery) - Exponential SQL query data type.
-- [ezssp](https://github.com/ezpublishlegacy/ezssp) - No description.
-- [ezstarrating](https://github.com/ezpublishlegacy/ezstarrating) - No description.
-- [ezstarrating-ls-extension](https://github.com/ezpublishlegacy/ezstarrating-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezstarrating, for use via composer.
-- [ezstudio](https://github.com/ezpublishlegacy/ezstudio) - Fork of the "ezplatform" meta repository, contains changes to composer.json that pull in all dependencies from updates.ez.no for eZ Studio ...
-- [ezstudio-demo](https://github.com/ezpublishlegacy/ezstudio-demo) - Fork of the "ezstudio" meta repository, contains changes to composer.json, AppKernel.php and config necessary to enable eZ Studio Demo.
-- [ezstyleeditor](https://github.com/ezpublishlegacy/ezstyleeditor) - No description.
-- [ezsubtreerelationfilter](https://github.com/ezpublishlegacy/ezsubtreerelationfilter) - No description.
-- [ezsurvey-1](https://github.com/ezpublishlegacy/ezsurvey-1) - No description.
-- [ezsurvey_ezp5](https://github.com/ezpublishlegacy/ezsurvey_ezp5) - No description.
-- [ezswarm](https://github.com/ezpublishlegacy/ezswarm) - Integration with Swarm server to retrieve user accounts.
-- [ezswift](https://github.com/ezpublishlegacy/ezswift) - No description.
-- [EzSyliusBundle](https://github.com/ezpublishlegacy/EzSyliusBundle) - Bridge between DemoBundle and Sylius.
-- [ezsystemreport](https://github.com/ezpublishlegacy/ezsystemreport) - Optional system report extension for investigating Exponential / Environment system info.
-- [ezsystems.github.com](https://github.com/ezpublishlegacy/ezsystems.github.com) - No description.
-- [EzSystemsPrivacyCookieBundle](https://github.com/ezpublishlegacy/EzSystemsPrivacyCookieBundle) - No description.
-- [EzSystemsRecommendationBundle](https://github.com/ezpublishlegacy/EzSystemsRecommendationBundle) - Integration of YooChoose, a content recommendation solution, into eZ Platform.
-- [eztagfeed](https://github.com/ezpublishlegacy/eztagfeed) - Create RSS feeds in Exponential using tags.
-- [eztagmaps](https://github.com/ezpublishlegacy/eztagmaps) - Create a map based on eZTags assigned to objects in Exponential.
-- [eztags](https://github.com/ezpublishlegacy/eztags) - No description.
-- [EzTapatalkBundle](https://github.com/ezpublishlegacy/EzTapatalkBundle) - Exponential (5) Tapatalk (tapatalk.com) support.
-- [ezteamroom](https://github.com/ezpublishlegacy/ezteamroom) - No description.
-- [eztika](https://github.com/ezpublishlegacy/eztika) - A wrapper script for the standalone Tika toolkit that allows conversion to plain text and indexing of a large variety of binary file types ...
-- [eztotp](https://github.com/ezpublishlegacy/eztotp) - EzTotp: Two-factor authentication for Exponential.
-- [eztube](https://github.com/ezpublishlegacy/eztube) - Eztube.
-- [eZunConf2013-API](https://github.com/ezpublishlegacy/eZunConf2013-API) - Code examples that were used during the API workshop at the eZ unconference 2013 in Montpellier.
-- [ezuniquedatatypes](https://github.com/ezpublishlegacy/ezuniquedatatypes) - EZ Unique Datatypes extension for Exponential 4.0.
-- [ezupgrade](https://github.com/ezpublishlegacy/ezupgrade) - No description.
-- [ezurlfilterchinese](https://github.com/ezpublishlegacy/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
-- [ezuserfilter](https://github.com/ezpublishlegacy/ezuserfilter) - No description.
-- [ezviewcounter](https://github.com/ezpublishlegacy/ezviewcounter) - No description.
-- [ezwebin](https://github.com/ezpublishlegacy/ezwebin) - No description.
-- [ezwebin-ls-extension](https://github.com/ezpublishlegacy/ezwebin-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezwebin, for use via composer.
-- [EzWordpressAPIBundle](https://github.com/ezpublishlegacy/EzWordpressAPIBundle) - Exponential bridge to the WordPress XML-RPC API.
-- [ezworkflowcollection](https://github.com/ezpublishlegacy/ezworkflowcollection) - No description.
-- [ezwt](https://github.com/ezpublishlegacy/ezwt) - No description.
-- [ezwt-ls-extension](https://github.com/ezpublishlegacy/ezwt-ls-extension) - (READ-ONLY) Subtree split from ezsystems/ezwt, for use via composer.
-- [ezxajax](https://github.com/ezpublishlegacy/ezxajax) - No description.
-- [ezxajax_autocomplete](https://github.com/ezpublishlegacy/ezxajax_autocomplete) - No description.
-- [ezxajax_classattributes](https://github.com/ezpublishlegacy/ezxajax_classattributes) - No description.
-- [ezxajax_hello_world](https://github.com/ezpublishlegacy/ezxajax_hello_world) - No description.
-- [ezxajax_roleedit](https://github.com/ezpublishlegacy/ezxajax_roleedit) - No description.
-- [ezxmlexport](https://github.com/ezpublishlegacy/ezxmlexport) - No description.
-- [ForumPhp2013DemoBundle](https://github.com/ezpublishlegacy/ForumPhp2013DemoBundle) - Bundle to demo Exponential 5 at the Forum PHP 2013.
-- [GNUTerryPratchettBundle](https://github.com/ezpublishlegacy/GNUTerryPratchettBundle) - A Symfony bundle that adds the X-Clacks-Overhead: GNU Terry Pratchett header to HTTP responses.
-- [GooglePlusCommentsBundle](https://github.com/ezpublishlegacy/GooglePlusCommentsBundle) - Support for Google+ comments for the Exponential CommentsBundle .
-- [HtmlPdfApi](https://github.com/ezpublishlegacy/HtmlPdfApi) - No description.
-- [HtmlPdfApiBundle](https://github.com/ezpublishlegacy/HtmlPdfApiBundle) - No description.
-- [HybridApproachBundle](https://github.com/ezpublishlegacy/HybridApproachBundle) - Exponential Summer Camp 2014 workshop repo.
-- [iftttbundle](https://github.com/ezpublishlegacy/iftttbundle) - Symfony 2 bundle that handles IFTTT actions (create content).
-- [jcremoteid](https://github.com/ezpublishlegacy/jcremoteid) - RemoteID datatype allowing object and note remote id.
-- [jdfilter](https://github.com/ezpublishlegacy/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
-- [jvamazonadvertising](https://github.com/ezpublishlegacy/jvamazonadvertising) - JV Amazon Advertising allows you to query Amazon huge product catalog by using Amazon Product Advertising API.
-- [jvEmbedTag](https://github.com/ezpublishlegacy/jvEmbedTag) - Collection of custom tags for Exponential, to embed external content like from YouTube, DailyMotion or Vimeo.
-- [jvLogout](https://github.com/ezpublishlegacy/jvLogout) - Extension for Exponential allowing to add logout hooks through dedicated handlers.
-- [keymedia-extension](https://github.com/ezpublishlegacy/keymedia-extension) - KeyMedia eZ connectivity.
-- [KeyMediaBundle](https://github.com/ezpublishlegacy/KeyMediaBundle) - Symfony/eZ5 bundle for KeyMedia.
-- [keyteq-deploy](https://github.com/ezpublishlegacy/keyteq-deploy) - Stage and live server deploy of sites.
-- [LegacyBridge](https://github.com/ezpublishlegacy/LegacyBridge) - EZ Platform bridge to Exponential.
-- [LiveVotingBundle](https://github.com/ezpublishlegacy/LiveVotingBundle) - Voting aplication for Exponential & PHP Summer Camp 2014.
-- [LoginByEmailBundle](https://github.com/ezpublishlegacy/LoginByEmailBundle) - An Exponential 5/6 bundle enabling users to login to Exponential using either username or email address.
-- [MasevSettingsBundle](https://github.com/ezpublishlegacy/MasevSettingsBundle) - Masev SettingsBundle introduce a settings system into Exponential 5.x, administration is possible thanks to an interface in legacy admin.
-- [metalfrance](https://github.com/ezpublishlegacy/metalfrance) - Metal France website source code (Exponential 5).
-- [netgen-ezpublish-legacy](https://github.com/ezpublishlegacy/netgen-ezpublish-legacy) - Exponential 4.x (legacy) kernel, maintained by Netgen for compatibility with eZ Platform.
-- [NetgenBirthdayBundle](https://github.com/ezpublishlegacy/NetgenBirthdayBundle) - No description.
-- [NetgenContentTypeListBundle](https://github.com/ezpublishlegacy/NetgenContentTypeListBundle) - Netgen ContentType List Bundle is an Exponential 5 bundle that provides a field type to select and store a list of content type identifiers.
-- [NetgenEnhancedSelectionBundle](https://github.com/ezpublishlegacy/NetgenEnhancedSelectionBundle) - Netgen Enhanced Selection Bundle is an Exponential 5 bundle that provides a field type that reimplements ezselection field type.
-- [NetgenEzFormsBundle](https://github.com/ezpublishlegacy/NetgenEzFormsBundle) - Integration of Symfony's Form component with Exponential 5 Public API.
-- [NetgenEzSyliusBundle](https://github.com/ezpublishlegacy/NetgenEzSyliusBundle) - Bundle supporting integration of Exponential 5 & Sylius E-Commerce.
-- [NetgenIntegerBundle](https://github.com/ezpublishlegacy/NetgenIntegerBundle) - Repository for eZ Summer Camp 2012 field type workshop.
-- [NetgenOpenGraphBundle](https://github.com/ezpublishlegacy/NetgenOpenGraphBundle) - Netgen Open Graph Bundle is an Exponential 5 bundle that allows simple integration with Open Graph protocol.
-- [NetgenRichTextDataTypeBundle](https://github.com/ezpublishlegacy/NetgenRichTextDataTypeBundle) - Netgen RichText datatype bundle allows Exponential to work with rich text (ezrichtext) field type available in eZ Platform.
-- [netgensearchandfilterbundle](https://github.com/ezpublishlegacy/netgensearchandfilterbundle) - Netgen Search And Filter Bundle is an Exponential 5 solution for configuring pages with custom searching and filtering.
-- [ngclasslist](https://github.com/ezpublishlegacy/ngclasslist) - Netgen Class List Datatype is an Exponential extension that provides a datatype to select and store a list of content classes.
-- [ngcomments](https://github.com/ezpublishlegacy/ngcomments) - Netgen Comments is an Exponential extension that builds upon existing eZ Comments extension, adding AJAX commenting capabilities.
-- [ngconnect](https://github.com/ezpublishlegacy/ngconnect) - Netgen Connect is a simple Exponential extension able to provide user sign in by using social network authentication and authorization.
-- [nghybridworkshop](https://github.com/ezpublishlegacy/nghybridworkshop) - Exponential Summer Camp 2014 workshop repo.
-- [ngindexer](https://github.com/ezpublishlegacy/ngindexer) - Netgen indexer is an extension that allows storing of data from a certain set of content objects directly to Solr document of another ...
-- [nginteger](https://github.com/ezpublishlegacy/nginteger) - Repository for eZ Summer Camp 2012 field type workshop.
-- [nglanguageswitcher](https://github.com/ezpublishlegacy/nglanguageswitcher) - Netgen Language Switcher is an extension that provides another way of generating links for language switcher in Exponential.
-- [ngoib](https://github.com/ezpublishlegacy/ngoib) - Netgen OIB is a simple Exponential extension that provides a datatype that validates and stores a personal identification number of ...
-- [ngopengraph](https://github.com/ezpublishlegacy/ngopengraph) - Netgen Open Graph is an extension for Exponential CMS that allows simple integration with Open Graph protocol, either official or ...
-- [ngpush](https://github.com/ezpublishlegacy/ngpush) - Netgen Push provides a simple and effective way to push any kind of content from Exponential to various social networks.
-- [ngresponsiveimages](https://github.com/ezpublishlegacy/ngresponsiveimages) - Exponential 4 extension that eases creation and usage of responsive images by leveraging Exponential image aliases.
-- [ngsuggest](https://github.com/ezpublishlegacy/ngsuggest) - This extension implements drop down suggestions on search fields using eZ Find/Solr facets.
-- [ngsymfonytools](https://github.com/ezpublishlegacy/ngsymfonytools) - Netgen Symfony Tools is an Exponential 4 extension that provides a way to include Twig templates, as well as running Symfony sub-requests ...
-- [ngsymfonytools-bundle](https://github.com/ezpublishlegacy/ngsymfonytools-bundle) - Integration of netgen/ngsymfonytools as a Legacy Bundle.
-- [NovaeZSEOBundle](https://github.com/ezpublishlegacy/NovaeZSEOBundle) - Novactive Exponential 5.x SEO Bundle.
-- [noveniniupdate](https://github.com/ezpublishlegacy/noveniniupdate) - Exponential extension allowing "environment switching". Very useful when INI settings are different between, for example, your dev server ...
-- [novennotification](https://github.com/ezpublishlegacy/novennotification) - Exponential 4 / 5LE extension to display or delete notifications for users. Forked from.
-- [objectrelationbrowse](https://github.com/ezpublishlegacy/objectrelationbrowse) - Exponential 4.x datatype allowing to create object relations using a variety of list types (AJAX, listbox, list of checkboxes, dropdown ...
-- [owattributebackoffice](https://github.com/ezpublishlegacy/owattributebackoffice) - No description.
-- [OWBookmark](https://github.com/ezpublishlegacy/OWBookmark) - Enhanced usage of eZ bookmarks.
-- [OWBootstrap](https://github.com/ezpublishlegacy/OWBootstrap) - Exponential extension.
-- [OWCalendar](https://github.com/ezpublishlegacy/OWCalendar) - Provides an ajax calendar for Exponential.
-- [OWCas](https://github.com/ezpublishlegacy/OWCas) - Exponential extension.
-- [OWDatabaseCheckup](https://github.com/ezpublishlegacy/OWDatabaseCheckup) - Checkup and maintenance command-line scripts to fix common inconsistencies in Exponential database.
-- [OWEditorial](https://github.com/ezpublishlegacy/OWEditorial) - Editorial workflow for Exponential.
-- [OwEnhancedRelationList](https://github.com/ezpublishlegacy/OwEnhancedRelationList) - Extends native eZObjectRelationList with option "limit".
-- [OwEnhancedRelationListBundle](https://github.com/ezpublishlegacy/OwEnhancedRelationListBundle) - Bundle Exponential 5 for OwEnhancedRelationList extension.
-- [OWEnhancedSelection](https://github.com/ezpublishlegacy/OWEnhancedSelection) - No description.
-- [OwEnhancedSelectionBundle](https://github.com/ezpublishlegacy/OwEnhancedSelectionBundle) - No description.
-- [OWExportContent](https://github.com/ezpublishlegacy/OWExportContent) - Exponential extension.
-- [OwEzFetchAndListBundle](https://github.com/ezpublishlegacy/OwEzFetchAndListBundle) - Fetch and List Bundle for EzPublish 5.
-- [owezfind](https://github.com/ezpublishlegacy/owezfind) - No description.
-- [owezxiti](https://github.com/ezpublishlegacy/owezxiti) - This extension provides a XiTi handler for eZ Publish.
-- [OwFilterSearch](https://github.com/ezpublishlegacy/OwFilterSearch) - Exponential extension.
-- [OWForm](https://github.com/ezpublishlegacy/OWForm) - Forms enhancement and utils for Exponential.
-- [OWHoneyPot](https://github.com/ezpublishlegacy/OWHoneyPot) - No description.
-- [OwHoneypotBundle](https://github.com/ezpublishlegacy/OwHoneypotBundle) - Bundle Exponential 5 for OwHoneypot extension.
-- [OWLanguageRedirect](https://github.com/ezpublishlegacy/OWLanguageRedirect) - OwLanguageRedirect is a template operator which allows to redirect to the user favorite language.
-- [OWMigration](https://github.com/ezpublishlegacy/OWMigration) - OW Migration provide an API to migrate content classes, roles, workflows en object states on eZ publish.
-- [OWMobile](https://github.com/ezpublishlegacy/OWMobile) - Exponential extension.
-- [OWMonitoring](https://github.com/ezpublishlegacy/OWMonitoring) - Exponential monitoring (extension in development).
-- [OWMultiSite](https://github.com/ezpublishlegacy/OWMultiSite) - Provides multisite features for Exponential )= 4.4.
-- [OWNewsletter](https://github.com/ezpublishlegacy/OWNewsletter) - Newsletter extension for Exponential 4.x based on CJW Newsletter.
-- [OWOrFilter](https://github.com/ezpublishlegacy/OWOrFilter) - Provides an object relation(s) filter for fetch functions in Exponential.
-- [OWRobotsTxt](https://github.com/ezpublishlegacy/OWRobotsTxt) - Exponential extension.
-- [OWScriptLogger](https://github.com/ezpublishlegacy/OWScriptLogger) - Script logger from Exponential.
-- [OWSelectionCategory](https://github.com/ezpublishlegacy/OWSelectionCategory) - No description.
-- [OWSeo](https://github.com/ezpublishlegacy/OWSeo) - Provides Search Engine Optimisation datatype for Exponential.
-- [owshop](https://github.com/ezpublishlegacy/owshop) - Shop for Exponential.
-- [OWSimpleDom](https://github.com/ezpublishlegacy/OWSimpleDom) - Provides a simple dom access library for Exponential (simplehtmldom) and bonus features !
-- [OWSimpleOperator](https://github.com/ezpublishlegacy/OWSimpleOperator) - An Exponential extension to make simpler the creation of template operator.
-- [OWSortOperator](https://github.com/ezpublishlegacy/OWSortOperator) - An Exponential extension to provide the PHP sort functions as template operators.
-- [OWTranslate](https://github.com/ezpublishlegacy/OWTranslate) - Provides translate tools for EZPublish.
-- [phpcs-novastandards](https://github.com/ezpublishlegacy/phpcs-novastandards) - Novactive PHP_CodeSniffer coding standards for Exponential, Symfony2, ...
-- [PipelineBundle](https://github.com/ezpublishlegacy/PipelineBundle) - One Page Theme for Exponential 5 and eZ Platform.
-- [PlatformUIAssetsBundle](https://github.com/ezpublishlegacy/PlatformUIAssetsBundle) - Repo for containing assets for PlatformUIBundle, branches will only contain meta files and config, tags will contain the assets.
-- [PlatformUIBundle](https://github.com/ezpublishlegacy/PlatformUIBundle) - No description.
-- [PlatformUITypeListBundle](https://github.com/ezpublishlegacy/PlatformUITypeListBundle) - No description.
-- [ProductCategoryBundle](https://github.com/ezpublishlegacy/ProductCategoryBundle) - Support for Product Categories in eZ 5.
-- [pvrEzCommentBundle](https://github.com/ezpublishlegacy/pvrEzCommentBundle) - The pvrEzCommentBundle adds support for comments for Exponential 5.
-- [QueryBuilder](https://github.com/ezpublishlegacy/QueryBuilder) - No description.
-- [QueryBuilderBundle](https://github.com/ezpublishlegacy/QueryBuilderBundle) - Fluent Exponential query builder.
-- [repository-forms](https://github.com/ezpublishlegacy/repository-forms) - No description.
-- [RepositoryProfilerBundle](https://github.com/ezpublishlegacy/RepositoryProfilerBundle) - Bundle to profile eZ Platform API/SPI and setup scenarios to be able to continuously test to keep track of performance regressions of ...
-- [rest-bundle](https://github.com/ezpublishlegacy/rest-bundle) - No description.
-- [Search](https://github.com/ezpublishlegacy/Search) - No description.
-- [sqliimport](https://github.com/ezpublishlegacy/sqliimport) - Import extension for Exponential.
-- [SummerCamp2013PublicApiBundle](https://github.com/ezpublishlegacy/SummerCamp2013PublicApiBundle) - EZ summer camp bundle for the Public API workshop.
-- [SummerCamp2013RestApiBundle](https://github.com/ezpublishlegacy/SummerCamp2013RestApiBundle) - No description.
-- [sylius-bundle](https://github.com/ezpublishlegacy/sylius-bundle) - No description.
-- [SynchronizeLdapUserBundle](https://github.com/ezpublishlegacy/SynchronizeLdapUserBundle) - Synchronize LDAP User AND Ez User for EzPublish 5.3 and 5.4.
-- [TagsBundle](https://github.com/ezpublishlegacy/TagsBundle) - Exponential 5 rewrite of the original eZ Tags extension.
-- [TapatalkBundle](https://github.com/ezpublishlegacy/TapatalkBundle) - Symfony 2 Tapatalk (tapatalk.com) bundle.
-- [TedivmStashBundle](https://github.com/ezpublishlegacy/TedivmStashBundle) - Symfony Bundle for the Stash Caching Library.
-- [TestCommandsBundle](https://github.com/ezpublishlegacy/TestCommandsBundle) - Bundle containing some commands to test various API in eZ Platform and Symfony.
-- [training-bundle](https://github.com/ezpublishlegacy/training-bundle) - Smile Symfony2 training bundle.
-- [TuteiBaseBundle](https://github.com/ezpublishlegacy/TuteiBaseBundle) - Exponential 5 installer with basic bundle features. Keywords: Exponential, ezpublish5, kickstart, Symfony 2.
-- [TuteiFormsBundle](https://github.com/ezpublishlegacy/TuteiFormsBundle) - Exponential demo bundle showing how to use symfony2 forms to upload an image. Keywords: Exponential, ezpublish5, symfony2, Symfony.
-- [TuteiSitemapBundle](https://github.com/ezpublishlegacy/TuteiSitemapBundle) - Sitemap bundle for Exponential 5. Keywords: Exponential, ezpublish5, symfony2, Symfony.
-- [tuteisocial](https://github.com/ezpublishlegacy/tuteisocial) - A social networking project for Exponential.
-- [TweetFieldTypeBundle](https://github.com/ezpublishlegacy/TweetFieldTypeBundle) - Tweet FieldType for the Exponential 5 FieldType tutorial at.
-- [UtilityBundle](https://github.com/ezpublishlegacy/UtilityBundle) - Exponential Utility bundle, it contains Twig functions and Symfony Helpers.
-- [vagrant-ansible-ezpublish](https://github.com/ezpublishlegacy/vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
-- [weather](https://github.com/ezpublishlegacy/weather) - Exponential extension to fetch weather information from weather.yahoo.com.
-- [WordpressAPIBundle](https://github.com/ezpublishlegacy/WordpressAPIBundle) - Symfony 2 bundles that implements convenient ways to implement the WordPress XML-RPC API.
-- [xmlrpcbundle](https://github.com/ezpublishlegacy/xmlrpcbundle) - Symfony 2 bundle that implements an xml rpc server in a simple way.
-- [xrowextract](https://github.com/ezpublishlegacy/xrowextract) - CSV Exporter for Exponential.
-
-## Libraries and frameworks
+## Libraries
 
 - [addcollabrule](https://github.com/ezpublishlegacy/addcollabrule) - No description.
 - [AdminAid](https://github.com/ezpublishlegacy/AdminAid) - No description.
@@ -698,52 +570,41 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [Batchtool](https://github.com/ezpublishlegacy/Batchtool) - No description.
 - [bccreatecopy](https://github.com/ezpublishlegacy/bccreatecopy) - Bccreatecopy is a post-publish event type to copy existing nodes and to place these copies under the main node of the newly created object.
 - [bccreatesubtreenotificationruleevent](https://github.com/ezpublishlegacy/bccreatesubtreenotificationruleevent) - No description.
-- [bcgeneratestaticcache](https://github.com/ezpublishlegacy/bcgeneratestaticcache) - Bcgeneratestaticcache is a command line script that provides a command line script to use to generate static cache using command line ...
 - [bcicfv](https://github.com/ezpublishlegacy/bcicfv) - BC Information Collection Form Validation (bcicfv) is a simple collection of JavaScript, stylesheet, an image and an example template to ...
 - [bcredirect](https://github.com/ezpublishlegacy/bcredirect) - The bcredirect module allows you to redirect to the main node of a content object by specifying only its content object ID.
 - [bcsubtreeremovebyrange](https://github.com/ezpublishlegacy/bcsubtreeremovebyrange) - These scripts can remove a range of nodes. This is an improvement for some who do not wish to specify the nodeIDs of all nodes which one ...
-- [bcuserregisteruserplacement](https://github.com/ezpublishlegacy/bcuserregisteruserplacement) - BC User Register User Placement provides a workflow event and settings to move a user upon creation to a specific user group or other ...
 - [bfezrules](https://github.com/ezpublishlegacy/bfezrules) - No description.
 - [BlendCalendar](https://github.com/ezpublishlegacy/BlendCalendar) - No description.
-- [blendezquerybuilderbundle](https://github.com/ezpublishlegacy/blendezquerybuilderbundle) - Syntactic sugar for building queries against the Exponential 5 API.
+- [ca_glossary](https://github.com/ezpublishlegacy/ca_glossary) - No description.
 - [Cache](https://github.com/ezpublishlegacy/Cache) - No description.
 - [cddb](https://github.com/ezpublishlegacy/cddb) - No description.
 - [changelog](https://github.com/ezpublishlegacy/changelog) - No description.
-- [cjw-cookbook](https://github.com/ezpublishlegacy/cjw-cookbook) - EZ Summercamp 2013 CookBook Bundle.
 - [Configuration](https://github.com/ezpublishlegacy/Configuration) - No description.
+- [connectezsugar](https://github.com/ezpublishlegacy/connectezsugar) - No description.
 - [ConsoleTools](https://github.com/ezpublishlegacy/ConsoleTools) - No description.
 - [Database](https://github.com/ezpublishlegacy/Database) - No description.
 - [DatabaseSchema](https://github.com/ezpublishlegacy/DatabaseSchema) - No description.
-- [dbteaminvisiblerecaptcha](https://github.com/ezpublishlegacy/dbteaminvisiblerecaptcha) - No description.
 - [Debug](https://github.com/ezpublishlegacy/Debug) - No description.
-- [DebugBundle](https://github.com/ezpublishlegacy/DebugBundle) - No description.
 - [Document](https://github.com/ezpublishlegacy/Document) - No description.
+- [enhancedezbinaryfile](https://github.com/ezpublishlegacy/enhancedezbinaryfile) - No description.
 - [EventLog](https://github.com/ezpublishlegacy/EventLog) - No description.
 - [EventLogDatabaseTiein](https://github.com/ezpublishlegacy/EventLogDatabaseTiein) - No description.
 - [Execution](https://github.com/ezpublishlegacy/Execution) - No description.
 - [eZ-completion](https://github.com/ezpublishlegacy/eZ-completion) - EZ-specific code-completion.
+- [eZ-Filter-Debug](https://github.com/ezpublishlegacy/eZ-Filter-Debug) - This Bookmarklet JS allow you to filter your debug output.
 - [ez-groupdocs-comparison](https://github.com/ezpublishlegacy/ez-groupdocs-comparison) - No description.
 - [ez-groupdocs-comparison-source](https://github.com/ezpublishlegacy/ez-groupdocs-comparison-source) - No description.
-- [ez-sitemap-bundle](https://github.com/ezpublishlegacy/ez-sitemap-bundle) - Sitemap Generation Bundle for Exponential 5.0+.
+- [ez-js-rest-client](https://github.com/ezpublishlegacy/ez-js-rest-client) - No description.
 - [ez5oecustomtag](https://github.com/ezpublishlegacy/ez5oecustomtag) - Show eZ Online Editor custom tags in new Sf Stack.
-- [ezaddthisbundle](https://github.com/ezpublishlegacy/ezaddthisbundle) - No description.
-- [EzDebugBundle](https://github.com/ezpublishlegacy/EzDebugBundle) - Example of extending the Symfony toolbar.
-- [ezstarratingbundle](https://github.com/ezpublishlegacy/ezstarratingbundle) - No description.
 - [Feed](https://github.com/ezpublishlegacy/Feed) - No description.
-- [FetchBundle](https://github.com/ezpublishlegacy/FetchBundle) - Exponential fetch content.
-- [FieldTypeBundle](https://github.com/ezpublishlegacy/FieldTypeBundle) - Exponential FieldType (eZPrice....).
 - [File](https://github.com/ezpublishlegacy/File) - No description.
 - [formmaker](https://github.com/ezpublishlegacy/formmaker) - No description.
 - [frameworkoperators](https://github.com/ezpublishlegacy/frameworkoperators) - No description.
-- [ggsysinfo](https://github.com/ezpublishlegacy/ggsysinfo) - No description.
-- [ggwebservices](https://github.com/ezpublishlegacy/ggwebservices) - No description.
 - [Graph](https://github.com/ezpublishlegacy/Graph) - No description.
 - [GraphDatabaseTiein](https://github.com/ezpublishlegacy/GraphDatabaseTiein) - No description.
 - [gwutils](https://github.com/ezpublishlegacy/gwutils) - Provides a workflow event to set the hidden field for content with the date fields for publish and unpublish.
-- [Hangman](https://github.com/ezpublishlegacy/Hangman) - Symfony training.
 - [ImageAnalysis](https://github.com/ezpublishlegacy/ImageAnalysis) - No description.
 - [ImageConversion](https://github.com/ezpublishlegacy/ImageConversion) - No description.
-- [lisautocreateobject](https://github.com/ezpublishlegacy/lisautocreateobject) - No description.
 - [lischildrencount](https://github.com/ezpublishlegacy/lischildrencount) - Cronjob and workflow event to count childobjects.
 - [liseventsearch](https://github.com/ezpublishlegacy/liseventsearch) - Extended attribute Filter for datefields.
 - [lisiframeresize](https://github.com/ezpublishlegacy/lisiframeresize) - Tiny script to resize an Iframe with other domain.
@@ -758,17 +619,16 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [Mail](https://github.com/ezpublishlegacy/Mail) - No description.
 - [mugo_dam](https://github.com/ezpublishlegacy/mugo_dam) - No description.
 - [mugo_memcache](https://github.com/ezpublishlegacy/mugo_memcache) - Proof of Concept: stores cache-blocks and content cache in memcache.
-- [mugo_oe_tools](https://github.com/ezpublishlegacy/mugo_oe_tools) - Online Editor / TinyMCE plugins and customizations.
-- [mugo_view_extras](https://github.com/ezpublishlegacy/mugo_view_extras) - No description.
 - [mugosurvey_addons](https://github.com/ezpublishlegacy/mugosurvey_addons) - Additional question types for eZ Survey.
 - [multimedia](https://github.com/ezpublishlegacy/multimedia) - BOTR integration.
 - [multisafepay](https://github.com/ezpublishlegacy/multisafepay) - No description.
-- [MultiSiteBundle](https://github.com/ezpublishlegacy/MultiSiteBundle) - Multi-site, multi-repository Setup for Exponential 5.
 - [MvcAuthenticationTiein](https://github.com/ezpublishlegacy/MvcAuthenticationTiein) - No description.
 - [MvcFeedTiein](https://github.com/ezpublishlegacy/MvcFeedTiein) - No description.
 - [MvcMailTiein](https://github.com/ezpublishlegacy/MvcMailTiein) - No description.
 - [MvcTemplateTiein](https://github.com/ezpublishlegacy/MvcTemplateTiein) - No description.
 - [MvcTools](https://github.com/ezpublishlegacy/MvcTools) - No description.
+- [netgen-ezpublish-legacy](https://github.com/ezpublishlegacy/netgen-ezpublish-legacy) - Exponential 4.x (legacy) kernel, maintained by Netgen for compatibility with eZ Platform.
+- [nginteger](https://github.com/ezpublishlegacy/nginteger) - Repository for eZ Summer Camp 2012 field type workshop.
 - [nusoap](https://github.com/ezpublishlegacy/nusoap) - No description.
 - [nxc_ajax_search_example](https://github.com/ezpublishlegacy/nxc_ajax_search_example) - No description.
 - [nxc_content_class_diff](https://github.com/ezpublishlegacy/nxc_content_class_diff) - No description.
@@ -780,22 +640,24 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [nxc_view_from_ga](https://github.com/ezpublishlegacy/nxc_view_from_ga) - Update views count from google analytics.
 - [nxcmetatags](https://github.com/ezpublishlegacy/nxcmetatags) - Adding metatags to specified classes.
 - [objectvalidation](https://github.com/ezpublishlegacy/objectvalidation) - No description.
-- [partialcontent](https://github.com/ezpublishlegacy/partialcontent) - Partial Content, Joe's blog.
+- [owattributebackoffice](https://github.com/ezpublishlegacy/owattributebackoffice) - No description.
+- [OWBookmark](https://github.com/ezpublishlegacy/OWBookmark) - Enhanced usage of eZ bookmarks.
+- [OWEnhancedSelection](https://github.com/ezpublishlegacy/OWEnhancedSelection) - No description.
+- [owezfind](https://github.com/ezpublishlegacy/owezfind) - No description.
+- [OWHoneyPot](https://github.com/ezpublishlegacy/OWHoneyPot) - No description.
+- [OWSelectionCategory](https://github.com/ezpublishlegacy/OWSelectionCategory) - No description.
 - [payum-redsys](https://github.com/ezpublishlegacy/payum-redsys) - No description.
-- [pdfpreview](https://github.com/ezpublishlegacy/pdfpreview) - Generate preview images of pdf files.
 - [PersistentObject](https://github.com/ezpublishlegacy/PersistentObject) - No description.
 - [PersistentObjectDatabaseSchemaTiein](https://github.com/ezpublishlegacy/PersistentObjectDatabaseSchemaTiein) - No description.
 - [PhpGenerator](https://github.com/ezpublishlegacy/PhpGenerator) - No description.
-- [phpunit](https://github.com/ezpublishlegacy/phpunit) - The PHP Unit Testing framework.
 - [powercontent](https://github.com/ezpublishlegacy/powercontent) - No description.
 - [projects.ez.no](https://github.com/ezpublishlegacy/projects.ez.no) - Projects.ez.no SVN Repository Mirror (Mirrored on 2015-04-29).
 - [Reflection](https://github.com/ezpublishlegacy/Reflection) - No description.
+- [Search](https://github.com/ezpublishlegacy/Search) - No description.
 - [shop_rest_api](https://github.com/ezpublishlegacy/shop_rest_api) - No description.
 - [shop_store_siteaccess](https://github.com/ezpublishlegacy/shop_store_siteaccess) - Workflow which stores the siteacces when any order is made.
 - [SignalSlot](https://github.com/ezpublishlegacy/SignalSlot) - No description.
-- [SimpleForumBundle](https://github.com/ezpublishlegacy/SimpleForumBundle) - The migration of the Exponential simpleforum extension for Symfony2. Later, I will adapt it to eZPublish5.
 - [smilecollectattributes](https://github.com/ezpublishlegacy/smilecollectattributes) - Vous permettez d'activer la case à cocher Collecteur d'information pour les attributs de type matrix Relation d'objets et ficher.
-- [SocialTagsBundle](https://github.com/ezpublishlegacy/SocialTagsBundle) - Social tags bundle for Exponential (facebook opengraph, twitter, pinterest, etc).
 - [spnego](https://github.com/ezpublishlegacy/spnego) - No description.
 - [superuser](https://github.com/ezpublishlegacy/superuser) - The super user login handler allows you to log in to each user account with one super password.
 - [SystemInformation](https://github.com/ezpublishlegacy/SystemInformation) - No description.
@@ -804,7 +666,6 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [TemplateTranslationTiein](https://github.com/ezpublishlegacy/TemplateTranslationTiein) - No description.
 - [Translation](https://github.com/ezpublishlegacy/Translation) - No description.
 - [TranslationCacheTiein](https://github.com/ezpublishlegacy/TranslationCacheTiein) - No description.
-- [translationmanagement](https://github.com/ezpublishlegacy/translationmanagement) - No description.
 - [Tree](https://github.com/ezpublishlegacy/Tree) - No description.
 - [TreeDatabaseTiein](https://github.com/ezpublishlegacy/TreeDatabaseTiein) - No description.
 - [TreePersistentObjectTiein](https://github.com/ezpublishlegacy/TreePersistentObjectTiein) - No description.
@@ -813,30 +674,23 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [unixname](https://github.com/ezpublishlegacy/unixname) - No description.
 - [Url](https://github.com/ezpublishlegacy/Url) - No description.
 - [UserInput](https://github.com/ezpublishlegacy/UserInput) - No description.
-- [vagrant-ubuntu-1204lts](https://github.com/ezpublishlegacy/vagrant-ubuntu-1204lts) - My Vagrant Ubuntu 12.04 LTS template.
 - [Webdav](https://github.com/ezpublishlegacy/Webdav) - No description.
 - [Workflow](https://github.com/ezpublishlegacy/Workflow) - No description.
 - [WorkflowDatabaseTiein](https://github.com/ezpublishlegacy/WorkflowDatabaseTiein) - No description.
 - [WorkflowEventLogTiein](https://github.com/ezpublishlegacy/WorkflowEventLogTiein) - No description.
 - [WorkflowSignalSlotTiein](https://github.com/ezpublishlegacy/WorkflowSignalSlotTiein) - No description.
 - [xrow-specs](https://github.com/ezpublishlegacy/xrow-specs) - No description.
-- [xrowadmin](https://github.com/ezpublishlegacy/xrowadmin) - Extend capabilites of administrators and developpers with common tools.
 - [xrowadvision](https://github.com/ezpublishlegacy/xrowadvision) - No description.
 - [xrowbookscan](https://github.com/ezpublishlegacy/xrowbookscan) - No description.
-- [xrowcaptcha](https://github.com/ezpublishlegacy/xrowcaptcha) - Accessible logical captcha technolgy that can protect all your forms automaticly without the need of modifing code.
 - [xrowcdn](https://github.com/ezpublishlegacy/xrowcdn) - No description.
-- [xrowdwd](https://github.com/ezpublishlegacy/xrowdwd) - Weather solution using the "Deutsche Wetterdienst" platform.
 - [xrowecommerce](https://github.com/ezpublishlegacy/xrowecommerce) - No description.
 - [xroweventmanager](https://github.com/ezpublishlegacy/xroweventmanager) - Old event tool... do not use... just storing soruces.
 - [xrowfeed](https://github.com/ezpublishlegacy/xrowfeed) - Xrowfeed.
-- [xrowFieldTypesBundle](https://github.com/ezpublishlegacy/xrowFieldTypesBundle) - Fixes the field types for various custom datatypes such as xrowmetadata, xrowformgenerator etc..
 - [xrowgroupworkflow](https://github.com/ezpublishlegacy/xrowgroupworkflow) - No description.
-- [xrowmostviewed](https://github.com/ezpublishlegacy/xrowmostviewed) - Getting most read objects.
 - [xrowmultiad](https://github.com/ezpublishlegacy/xrowmultiad) - Combines OMS and OpenX.
 - [xrowopenx](https://github.com/ezpublishlegacy/xrowopenx) - Xrowopenx.
 - [xrowsecuredfiles](https://github.com/ezpublishlegacy/xrowsecuredfiles) - No description.
 - [xrowsocial](https://github.com/ezpublishlegacy/xrowsocial) - Connects to Twitter and Facebook an submits text and links to an the object to push more social traffic to the website.
-- [xrowuniversalsearch](https://github.com/ezpublishlegacy/xrowuniversalsearch) - No description.
 - [xrowvagrant-demodata](https://github.com/ezpublishlegacy/xrowvagrant-demodata) - No description.
 - [xsendfilehandler](https://github.com/ezpublishlegacy/xsendfilehandler) - No description.
 - [YuzuDisqus](https://github.com/ezpublishlegacy/YuzuDisqus) - No description.

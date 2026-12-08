@@ -39,13 +39,12 @@
  "extension_words": "e[zZ] ?publish|exponential|\\bextension\\b|legacy|datatype|template operator|ezjscore|\\bez[a-z]",
  "fallback": "ext-content",
  "fallback_other": "libraries",
- "intro": "> A curated list of the Exponential CMS repositories, extensions and tools of 7x: the kernel, Exponential Layouts, Velocity, SDKs, extensions by area, installers and the upstream projects 7x keeps alive.",
- "intro2": "Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every repository of every 7x account on one outline.",
+ "intro": "> A curated list of Exponential CMS repositories, extensions and tools: the kernel, Exponential Layouts, Velocity, the SDKs, extensions by area, site packages, designs, installers and tooling. Exponential only: every entry runs on the Exponential kernel.",
+ "intro2": "Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every Exponential repository of every 7x account on one outline.",
  "legend_intro": "The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated`, else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.",
- "whole_list_intro": "The [whole list](WHOLE_LIST.md) shows every public repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.",
+ "whole_list_intro": "The [whole list](WHOLE_LIST.md) shows every public Exponential repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.",
  "parent_summaries": {
-  "Extensions": "Extensions add features to an Exponential installation: datatypes, workflows, template operators, modules and designs. They install with Composer, from the App Store in the admin, or as a package. The sections below group them by area.",
-  "Forks of upstream projects": "7x keeps forks of the projects Exponential builds on or grew next to, so that installations keep working when the original stops: Symfony bundles of the platform line, libraries and frameworks. They follow their upstream and carry 7x fixes where needed."
+  "Extensions": "Extensions add features to an Exponential installation: datatypes, workflows, template operators, modules and designs. They install with Composer, from the App Store in the admin, or as a package. The sections below group them by area."
  },
  "readme_order": [
   "kernel",
@@ -64,7 +63,6 @@
   "ext-ai",
   "ext-themes",
   "ext-dev",
-  "platform-bundles",
   "libraries"
  ],
  "categories": [
@@ -131,7 +129,7 @@
     "^ezpublish(-legacy)?$",
     "^ezpublish-legacy-(kernel|lib)"
    ],
-   "summary": "The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, the Platform lines (Legacy, Nexus, DXP) and their starters. Install the kernel with Composer or with the one-command installer."
+   "summary": "The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, its starter and the Basic line. Install the kernel with Composer or with the one-command installer."
   },
   {
    "id": "installers",
@@ -155,56 +153,6 @@
     "composer-.*plugin"
    ],
    "summary": "Tools to install, upgrade and run Exponential: the one-command installer, Composer installers and plugins, the App Store and package registry, xne for verified upgrades, static site publishing and the in-browser developer workbench."
-  },
-  {
-   "id": "platform-bundles",
-   "title": "Platform, Ibexa and Netgen bundles",
-   "parent": "Forks of upstream projects",
-   "fork": true,
-   "names": [
-    "bundle",
-    "ezplatform",
-    "ibexa",
-    "^layouts-",
-    "^content-browser",
-    "^platform",
-    "^admin-ui",
-    "-kernel$",
-    "^netgen-",
-    "^media-site",
-    "^site-",
-    "^rest$",
-    "^user$",
-    "^core",
-    "^search$",
-    "^solr$",
-    "^http-cache$",
-    "^graphql",
-    "^openapi",
-    "^design-",
-    "^fieldtype-",
-    "^standard-design$",
-    "^system-info$",
-    "^i18n$",
-    "^ezpublish-(community|tools)",
-    "^Netgen",
-    "^NovaeZ",
-    "^Ez[A-Z]",
-    "^Cjw[A-Z]",
-    "^Eab[A-Z]",
-    "^AlmaviaCX",
-    "^Edgar",
-    "^ezmigration",
-    "^query-translator",
-    "^repository-forms$",
-    "^content-forms$",
-    "^LegacyBridge$",
-    "^legacy-bridge$"
-   ],
-   "parents": "^(ibexa|ezsystems|netgen|netgen-layouts|Novactive|kaliop-uk|lolautruche|code-rhapsodie|KeyteqLabs|Keyteq|FriendsOfSymfony|sensiolabs|KnpLabs|platformsh|arfaram|eab-dev|Open-Wide|bdunogier|tutei|emodric|heliopsis|dspe)$",
-   "summary": "Forks of the Symfony bundles of the Exponential Platform line (eZ Platform, Ibexa) and of Netgen, Novactive, Kaliop, Open Wide and other vendors, kept installable for the Platform distributions.",
-   "detailed": false,
-   "not_extension": true
   },
   {
    "id": "site-packages",
@@ -319,9 +267,8 @@
   },
   {
    "id": "libraries",
-   "title": "Libraries and frameworks",
-   "parent": "Forks of upstream projects",
-   "summary": "Forks of the libraries and frameworks Exponential depends on or works next to: Symfony components, Zeta (expcomponents), Twig, Flysystem, database tools and other PHP and JavaScript projects.",
+   "title": "Libraries",
+   "summary": "Libraries the Exponential kernel and its extensions depend on, and forks 7x keeps alive for them: expcomponents (Zeta Components), SOAP, mail and other PHP and JavaScript projects.",
    "detailed": false,
    "not_extension": true
   }
@@ -329,5 +276,11 @@
  "default_sources": [
   "https://raw.githubusercontent.com/se7enxweb/exponential/HEAD/composer.json",
   "https://raw.githubusercontent.com/se7enxweb/exponential-php-floor/HEAD/composer.json"
- ]
+ ],
+ "domain": "exponential",
+ "title": "Awesome Exponential",
+ "see_also": "Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See [Awesome Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation).",
+ "whole_title": "Whole list of Exponential repositories",
+ "whole_lead": "Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs.",
+ "see_also_whole": "The curated list with summaries and status is the [README](README.md). Platform, Ibexa and Netgen repositories are in the [Awesome Exponential Platform whole list](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md)."
 }

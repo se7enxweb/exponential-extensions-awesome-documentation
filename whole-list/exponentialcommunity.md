@@ -1,6 +1,6 @@
 # exponentialcommunity
 
-Organization of the Exponential community. 0 public repositories on [github.com/exponentialcommunity](https://github.com/exponentialcommunity).
+Organization of the Exponential community. 0 of its public repositories belong to this list; see [github.com/exponentialcommunity](https://github.com/exponentialcommunity) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 

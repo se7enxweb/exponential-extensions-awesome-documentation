@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-# Build the Awesome Exponential list (README.md) and the WHOLE_LIST pages
-# from the public GitHub metadata of the 7x accounts.
+# Build an Awesome Exponential list (README.md) and its WHOLE_LIST pages from
+# the public GitHub metadata of the 7x accounts. The same script builds the
+# Exponential list and the Exponential Platform list: scripts/config.json
+# names the list, scripts/domains.json (identical in both repositories)
+# decides which list each repository belongs to.
 #
 # Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
 # Permission is granted to copy, distribute and/or modify this document under
@@ -28,6 +31,8 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "scripts", "config.json")
+DOMAINS = os.path.join(ROOT, "scripts", "domains.json")
+CLASSIFIED = os.path.join(ROOT, "data", "classification.json")
 CACHE = os.path.join(ROOT, "data", "cache.json")
 STATS = os.path.join(ROOT, "data", "stats.json")
 
@@ -99,8 +104,14 @@ BLOBS = """
         readme3: object(expression: "HEAD:README") { ... on Blob { text } }
         readme4: object(expression: "HEAD:README.markdown") { ... on Blob { text } }
         readme5: object(expression: "HEAD:README.txt") { ... on Blob { text } }
+"""
+
+META = """
         composer: object(expression: "HEAD:composer.json") { ... on Blob { text } }
         extxml: object(expression: "HEAD:extension.xml") { ... on Blob { text } }
+        ezinfo: object(expression: "HEAD:ezinfo.php") { __typename }
+        settings: object(expression: "HEAD:settings") { __typename }
+        bundlefile: object(expression: "HEAD:src") { __typename }
 """
 
 QUERY = """
@@ -125,8 +136,8 @@ query($login: String!, $after: String, $n: Int!) {
 
 
 def fetch_account(tok, login, detailed, pause):
-    q = QUERY % (BLOBS if detailed else "")
-    n = 20 if detailed else 100
+    q = QUERY % ((BLOBS if detailed else "") + META)
+    n = 20 if detailed else 50
     after, repos = None, []
     while True:
         data = graphql(tok, q, {"login": login, "after": after, "n": n})
@@ -162,6 +173,15 @@ def slim(r, detailed):
         "topics": [t["topic"]["name"] for t in (r.get("repositoryTopics") or {}).get("nodes", [])],
         "parent": (r.get("parent") or {}).get("nameWithOwner"),
     }
+    out["files"] = [k for k in ("ezinfo", "settings", "bundlefile") if r.get(k)]
+    out["composer"] = composer_facts(blob(r, "composer"))
+    ext = blob(r, "extxml")
+    out["summary"] = []
+    if ext:
+        out["files"].append("extxml")
+        m = re.search(r"<status>\s*([A-Za-z ]+?)\s*</status>", ext)
+        if m:
+            out["extxml_status"] = m.group(1).strip().lower()
     if detailed:
         readme = None
         for k in ("readme1", "readme2", "readme3", "readme4", "readme5"):
@@ -169,17 +189,10 @@ def slim(r, detailed):
             if readme:
                 break
         out["summary"] = summarize(readme or "")
-        comp = blob(r, "composer")
-        out["composer"] = composer_facts(comp)
-        ext = blob(r, "extxml")
-        if ext:
-            m = re.search(r"<status>\s*([A-Za-z ]+?)\s*</status>", ext)
+        if not out["summary"] and ext:
+            m = re.search(r"<description>(.*?)</description>", ext, re.S)
             if m:
-                out["extxml_status"] = m.group(1).strip().lower()
-            if not out["summary"]:
-                m = re.search(r"<description>(.*?)</description>", ext, re.S)
-                if m:
-                    out["summary"] = summarize(m.group(1))
+                out["summary"] = summarize(m.group(1))
     return out
 
 
@@ -203,6 +216,7 @@ def composer_facts(text):
         "license": lic,
         "status": (exp.get("status") or "").lower() or None,
         "replaced_by": exp.get("replaced-by"),
+        "require": dict((k.lower(), str(v)) for k, v in (req if isinstance(req, dict) else {}).items()),
     }
 
 
@@ -343,6 +357,67 @@ def haystack(r):
     return " ".join([r["name"], r["description"], " ".join(r["topics"])]).lower()
 
 
+def rule_matches(rule, r):
+    name = r["name"]
+    comp = r.get("composer") or {}
+    if "names" in rule:
+        return any(re.search(p, name) for p in rule["names"])
+    if "files" in rule:
+        return any(f in r.get("files", []) for f in rule["files"])
+    if "composer_types" in rule:
+        return (comp.get("type") or "").lower() in rule["composer_types"]
+    if "require" in rule:
+        return any(re.search(rule["require"], k) for k in (comp.get("require") or {}))
+    if "topics" in rule:
+        return any(t in r["topics"] for t in rule["topics"])
+    if "words" in rule:
+        return bool(re.search(rule["words"], " ".join([name, r["description"]]), re.I))
+    if "parents" in rule:
+        return bool(r["fork"] and re.search(rule["parents"], (r.get("parent") or "/").split("/")[0]))
+    if "accounts" in rule:
+        return r.get("account") in rule["accounts"]
+    return False
+
+
+def domain_of(r, domains):
+    """First matching rule wins; returns (domain or None, reason, ambiguous)."""
+    hits = [rule for rule in domains["rules"] if rule_matches(rule, r)]
+    if not hits:
+        return None, "no rule matched", False
+    first = hits[0]
+    strong_other = [h for h in hits[1:] if h["domain"] != first["domain"] and h.get("strong")]
+    weak_other = [h for h in hits[1:] if h["domain"] != first["domain"]]
+    if strong_other and first.get("strong"):
+        ambiguous = "strong"
+    elif weak_other and not first.get("strong") and "names" not in first:
+        ambiguous = "weak"
+    else:
+        ambiguous = False
+    shown = strong_other if ambiguous == "strong" else weak_other
+    why = first["why"] + ("; also: " + "; ".join(h["why"] for h in shown) if ambiguous else "")
+    return first["domain"], why, ambiguous
+
+
+def platform_line(r):
+    """The newest Platform line a repository targets, from its composer.json require."""
+    req = (r.get("composer") or {}).get("require") or {}
+    lines = set()
+    for k, c in req.items():
+        majors = set(int(x) for x in re.findall(r"(?<![\d.])(\d+)(?=\.|\b)", c))
+        if k.startswith("ibexa/"):
+            lines.update("ibexa%d" % m for m in majors & {3, 4, 5})
+        elif k == "ezsystems/ezplatform-kernel":
+            lines.add("ibexa3")
+        elif k == "ezsystems/ezpublish-kernel":
+            lines.update({7: "ezp2", 6: "ezp1", 5: "p5"}[m] for m in majors & {5, 6, 7})
+        elif k.startswith("ezsystems/ezplatform-"):
+            lines.update({2: "ibexa3", 1: "ezp2"}[m] for m in majors & {1, 2})
+    for line in ("ibexa5", "ibexa4", "ibexa3", "ezp2", "ezp1", "p5"):
+        if line in lines:
+            return line
+    return None
+
+
 def classify(r, cfg):
     name = r["name"]
     text = haystack(r)
@@ -350,6 +425,10 @@ def classify(r, cfg):
     ext = None
     for cat in cfg["categories"]:
         if "fork" in cat and cat["fork"] != r["fork"]:
+            continue
+        if "lines" in cat:
+            if r.get("line") in cat["lines"]:
+                return cat["id"]
             continue
         if cat.get("not_extension") and strict_extension(r):
             continue
@@ -491,6 +570,10 @@ def entry(r, detailed=True):
     for p in (r.get("summary") or [])[:4]:
         if p.endswith(":") or p.rstrip(".") in desc or re.search(r"(?i)licen[sc]ed under|copyright", p):
             continue
+        p = re.sub(r"^\s*([*+-]|\d+[.)])\s+", "", p).replace("*", "")
+        p = re.sub(r"(?<!\w)_+|_+(?!\w)", "", p).strip()
+        if len(p) < 60:
+            continue
         p = esc(balance(clip(spell(balance(p)), 260)))
         if used + len(p) > 560:
             break
@@ -517,9 +600,11 @@ def build_readme(cfg, repos):
     for r in repos:
         groups.setdefault(r["category"], []).append(r)
     lines = []
-    lines.append("# Awesome Exponential [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)")
+    lines.append("# %s [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)" % cfg["title"])
     lines.append("")
     lines.append(cfg["intro"])
+    lines.append("")
+    lines.append(cfg["see_also"])
     lines.append("")
     lines.append(cfg["intro2"])
     lines.append("")
@@ -580,13 +665,14 @@ def build_readme(cfg, repos):
 
 def build_whole(cfg, accounts, cats):
     total = sum(len(v) for v in accounts.values())
-    idx = ["# Whole list of 7x repositories", ""]
+    idx = ["# %s" % cfg["whole_title"], ""]
     idx.append(
-        "Every public, non-archived repository of every GitHub account of 7x and the Exponential "
-        "project, on one outline per account: grouped by category, then alphabetical, one line per "
+        cfg["whole_lead"] + " One outline per account: grouped by category, then alphabetical, one line per "
         "repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. "
         "Built %s by `scripts/build.py`; %d repositories in %d accounts." % (time.strftime("%Y-%m-%d"), total, len(accounts))
     )
+    idx.append("")
+    idx.append(cfg["see_also_whole"])
     idx.append("")
     idx.append("The curated list with summaries and status is the [README](README.md).")
     idx.append("")
@@ -595,7 +681,7 @@ def build_whole(cfg, accounts, cats):
     for acc in cfg["accounts"]:
         login = acc["login"]
         repos = accounts.get(login, [])
-        idx.append("- [%s](whole-list/%s.md) - %s %d repositories." % (login, login, acc["about"], len(repos)))
+        idx.append("- [%s](whole-list/%s.md) - %s %d repositories in this list." % (login, login, acc["about"], len(repos)))
     idx.append("")
     idx.append("## Outline")
     idx.append("")
@@ -606,7 +692,7 @@ def build_whole(cfg, accounts, cats):
         groups = {}
         for r in repos:
             groups.setdefault(r["category"], []).append(r)
-        page = ["# %s" % login, "", "%s %d public repositories on [github.com/%s](https://github.com/%s)." % (acc["about"], len(repos), login, login), "",
+        page = ["# %s" % login, "", "%s %d of its public repositories belong to this list; see [github.com/%s](https://github.com/%s) for the account." % (acc["about"], len(repos), login, login), "",
                 "Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).", ""]
         idx.append("- **%s** (%d)" % (login, len(repos)))
         if not repos:
@@ -664,6 +750,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-cache", action="store_true")
     ap.add_argument("--pause", type=float, default=1.5)
+    ap.add_argument("--fetch-only", action="store_true")
     a = ap.parse_args()
     cfg = load_config()
     if a.from_cache:
@@ -677,15 +764,28 @@ def main():
             time.sleep(a.pause)
         data["default"] = sorted(default_installed(tok, cfg))
         write(CACHE, json.dumps(data, indent=1, sort_keys=True) + "\n")
+        if a.fetch_only:
+            print("PASS: fetched")
+            return
     default = set(data["default"])
+    with open(DOMAINS) as f:
+        domains = json.load(f)
     cats = {c["id"]: c for c in cfg["categories"]}
     accounts = {}
+    classified = []
     for login, repos in data["accounts"].items():
         keep = []
         for r in repos:
             if r["private"] or r["archived"] or re.search(cfg["never_list"], r["name"], re.I):
                 continue
             r.setdefault("summary", [])
+            r.setdefault("files", [])
+            r["account"] = login
+            dom, why, amb = domain_of(r, domains)
+            classified.append({"account": login, "name": r["name"], "list": dom or "none", "why": why, "ambiguous": amb})
+            if dom != cfg["domain"]:
+                continue
+            r["line"] = platform_line(r)
             r["category"] = classify(r, cfg)
             name = ((r.get("composer") or {}).get("name") or "").lower()
             r["default_installed"] = bool(name and name in default)
@@ -706,7 +806,13 @@ def main():
         stats["primary_by_status"][s] = stats["primary_by_status"].get(s, 0) + 1
         if r["default_installed"]:
             stats["primary_by_status"]["default"] = stats["primary_by_status"].get("default", 0) + 1
+    stats["lists"] = {}
+    for c in classified:
+        stats["lists"][c["list"]] = stats["lists"].get(c["list"], 0) + 1
+    stats["ambiguous"] = {"strong": sum(1 for c in classified if c["ambiguous"] == "strong"),
+                          "weak": sum(1 for c in classified if c["ambiguous"] == "weak")}
     write(STATS, json.dumps(stats, indent=1, sort_keys=True) + "\n")
+    write(CLASSIFIED, json.dumps(classified, indent=0, sort_keys=True) + "\n")
     print("PASS: %s" % json.dumps(stats["accounts"]))
 
 

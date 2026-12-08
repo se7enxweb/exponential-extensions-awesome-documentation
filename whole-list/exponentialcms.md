@@ -1,6 +1,6 @@
 # exponentialcms
 
-Organization of the Exponential project. 0 public repositories on [github.com/exponentialcms](https://github.com/exponentialcms).
+Organization of the Exponential project. 0 of its public repositories belong to this list; see [github.com/exponentialcms](https://github.com/exponentialcms) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 

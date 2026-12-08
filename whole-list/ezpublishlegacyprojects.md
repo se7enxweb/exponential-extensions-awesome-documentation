@@ -1,10 +1,10 @@
 # ezpublishlegacyprojects
 
-Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days. 987 public repositories on [github.com/ezpublishlegacyprojects](https://github.com/ezpublishlegacyprojects).
+Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days. 987 of its public repositories belong to this list; see [github.com/ezpublishlegacyprojects](https://github.com/ezpublishlegacyprojects) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Installers and tooling (1)](#installers-and-tooling) · [Content, datatypes and workflows (730)](#content-datatypes-and-workflows) · [Admin UI and editing (47)](#admin-ui-and-editing) · [Commerce (21)](#commerce) · [Newsletter and mail (31)](#newsletter-and-mail) · [Security and users (33)](#security-and-users) · [Search and SEO (27)](#search-and-seo) · [Themes and designs (1)](#themes-and-designs) · [Developer, API and performance (95)](#developer-api-and-performance) · [Libraries and frameworks (1)](#libraries-and-frameworks)
+Contents: [Installers and tooling (1)](#installers-and-tooling) · [Content, datatypes and workflows (730)](#content-datatypes-and-workflows) · [Admin UI and editing (47)](#admin-ui-and-editing) · [Commerce (21)](#commerce) · [Newsletter and mail (31)](#newsletter-and-mail) · [Security and users (33)](#security-and-users) · [Search and SEO (27)](#search-and-seo) · [Themes and designs (1)](#themes-and-designs) · [Developer, API and performance (95)](#developer-api-and-performance) · [Libraries (1)](#libraries)
 
 ## Installers and tooling
 
@@ -1019,7 +1019,7 @@ Contents: [Installers and tooling (1)](#installers-and-tooling) · [Content, dat
 - [xrowclusterfilepassthrough](https://github.com/ezpublishlegacyprojects/xrowclusterfilepassthrough) - No description.
 - [xslt_template_operator_downloads](https://github.com/ezpublishlegacyprojects/xslt_template_operator_downloads) - No description.
 
-## Libraries and frameworks
+## Libraries
 
 - [nusoap](https://github.com/ezpublishlegacyprojects/nusoap) - No description.
 
