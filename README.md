@@ -1883,6 +1883,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>⏳ Status pending</summary>
 
+  Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See Awesome Exponential Platform.
+
   Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week.
 
   The status of each entry comes from the public metadata of its repository: the GitHub topics supported, approved, community or deprecated, else extra.exponential.status in composer.json, else in extension.xml.
