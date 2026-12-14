@@ -39,7 +39,7 @@ The status of each entry comes from the public metadata of its repository: the G
 
 The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, its starter and the Basic line. Install the kernel with Composer or with the one-command installer.
 
-- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential CMS Version 6.0.15-alpha11. Stable release in 2026/Q4. Please Fund Our Work with a GitHub Sponsor Subscription.
+- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential (AppOS/CMS/DXP/CMF/PHP Stack) Version 6.0.15-alpha12. Stable release in 2026/Q4. Fund Our Groundbreaking New Modern Work with a GitHub Sponsor Subscription.
 
   <details><summary>⏳ Status pending</summary>
 
@@ -521,7 +521,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  Generates TypeScript types for the content classes of an Exponential siteaccess from its GraphQL API, for developers who query Exponential from TypeScript and want the compiler to know their content model: one interface per class, the union and map of ...
+  Generates TypeScript from the contract an Exponential siteaccess serves, for developers who query Exponential from TypeScript and want the compiler to know their content model: its OpenAPI 3.1 document (--openapi: the value types and a typed REST client), its ...
 
   No peer dependencies. The command needs Node.js 20 or later; @exponentialcms/datatypes is needed only by the generated module, at type level.
 
@@ -975,11 +975,9 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   <details><summary>⏳ Status pending</summary>
 
-  One command to install Exponential: install, log in, go live.
+  One line to a running Exponential site. The Exponential Installer downloads, verifies, installs, configures and serves Exponential, the open source PHP content management system, then checks that the front page answers and that the administrator can log in ...
 
-  On a terminal you get five seconds to choose something else: Quickstart / Site package / Custom install / Pick a recipe / Plan only. Without a terminal, or with --yes, quickstart runs.
-
-  IIS with PHP over FastCGI as Administrator. installer.bat runs only the install.ps1 whose sha256 it pins, and passes every option and the exit code through. Details: docs/en/windows.md.
+  Every step is checked before it runs and applied only when needed, so running the same command twice is safe, and a run that stopped halfway continues where it left off.
 
   Composer: `se7enxweb/exponential-installer` · PHP )=8.1 · License: GPL-2.0-or-later · PHP
 
@@ -1115,7 +1113,7 @@ The documentation sites, books, the project portals and community repositories. 
 
   Download archives (.tar.gz and .zip) are generated automatically and served from /trunk/.
 
-  Build logs are written to build/log/doxygen-{,ns-,basic-}build.log and warnings to build/log/doxygen-{,ns-,basic-}warnings.log.
+  Also: /call-in-api/, the install and upgrade call-in API of install.exponential.earth (POST /api/v1/telemetry, its schema and its public aggregates).
 
   PHP
 
@@ -1285,15 +1283,15 @@ Site packages install a complete site with content classes, content and design t
 
   </details>
 
-- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - The 7x DiggClone Project now provides a working clone of the next generation social news website digg.one which is powered by the Linux (OS) + PHP (Language) + MySQL (Database) + Exponential 6 (CMS Application) under ...
+- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - DiggClone, the social news website engine behind digg.one social network, as one free / open turnkey product powered at the core by Exponential 6.0.15 with features like submit, digg, upcoming and popular stories ...
 
   <details><summary>⏳ Status pending</summary>
 
-  Exponential has made it beyond it's end of life in 2021 and survived. Current releases are primarily aimed at easing the requirements to support current versions of the PHP language like PHP 8.2 and 8.3.
+  diggClone is the complete social news website behind digg.one, packaged as one installable product. Members submit links and stories, digg the ones they like, discuss them in comments and follow the categories and members they care about.
 
-  Exponential with a full complement of all popular and available PHP extensions installed like SQLite3 users no longer require a dedicated database server anymore with Exponential 6.
+  This repository is the whole solution, ready to install and ship to production: the Exponential 6.0.15 kernel, the same shared design and extensions digg.one runs, the site settings, a Composer project that pulls in every package the site uses, and a clean ...
 
-  Composer: `se7enxweb/clone.digg.one` · PHP ^7.4 or ^8.1 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/clone.digg.one` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -1523,9 +1521,15 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
-- [bcimagealias](https://github.com/se7enxweb/bcimagealias) - BC Image Alias is an extension based solution which provides a useful set of tools to manipulate, create and remove content object image attribute, image alias, image variation, image files (Image Aliases) in ...
+- [bcimagealias](https://github.com/se7enxweb/bcimagealias) - Deprecated in Exponential 6.0.15 — replaced by the kernel's on-demand image aliases. Final release 0.0.27 for Exponential 6.0.14 and earlier: create, regenerate and remove image aliases per object, node or subtree.
 
-  <details><summary>☑️ Officially Approved</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
+
+  Official status: Officially Approved for Exponential 6 (6.0.14 and earlier).
+
+  Also in the kernel: status with pause, resume and cancel of bulk runs, --since and --limit, --queue to run as an expqueue job, resync from a source installation for staging sites, the log imagealias.log, and WebP/AVIF variants per alias.
+
+  Aliases this extension already made stay on disk; the kernel serves an alias that exists from its storage path.
 
   Composer: `se7enxweb/bcimagealias` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcimagealias`
 
@@ -1735,6 +1739,18 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [exp_share](https://github.com/se7enxweb/exp_share) - Exponential Share: one quiet Share button that opens a grid of sharing actions (copy, citation, Markdown, native share, email, social networks, QR code, print, GitHub Gist, anonymous pastebins), loaded on demand so page ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  One quiet Share button for any Exponential site. A click opens a grid of every way to pass the page on: copy the link, the title, a Markdown link or a citation, the phone's own share sheet, email, the social networks, a QR code, print, a GitHub Gist or an ...
+
+  That is all for a design that loads (StylesheetSettings) CSSFileList() and (JavaScriptSettings) JavaScriptList(): exp_share adds its button styles and loader to both lists. A design with lists of its own names adds the two files there (see INSTALL).
+
+  Composer: `se7enxweb/exp_share` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+
+  </details>
+
 - [expcomponents-base](https://github.com/se7enxweb/expcomponents-base) - Exponential's maintained fork of Zeta Components Base.
 
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
@@ -1882,6 +1898,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 - [exponential-extensions-awesome-documentation](https://github.com/se7enxweb/exponential-extensions-awesome-documentation) - Exponential Awesome! A curated awesome list of Exponential CMS repositories, extensions and tools! (Sorry for the wait!).
 
   <details><summary>⏳ Status pending</summary>
+
+  Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See Awesome Exponential Platform.
 
   Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week.
 
@@ -3617,11 +3635,49 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [sevenx_responsive_images](https://github.com/se7enxweb/sevenx_responsive_images) - Content images open in a larger, responsive image view (the digg.one lightbox) on Exponential sites.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  Content images on an Exponential site open in a larger, responsive image view over the page: digg.one's lightbox, packaged as an extension and driven by settings.
+
+  The Exponential legacy installer puts the extension in extension/sevenx_responsive_images.
+
+  The extension does not add it itself, on purpose: an extension's CSSFileList() entries come before the site's, and in a packed bundle (ezjscore) a stylesheet placed before one that starts with @import breaks that import (web fonts, for example).
+
+  Composer: `se7enxweb/sevenx_responsive_images` · PHP ^8.0 · License: GPL-2.0-or-later · JavaScript
+
+  </details>
+
+- [sevenx_slash](https://github.com/se7enxweb/sevenx_slash) - Slash, the free social news engine behind slashnews.earth: the engine extension for Exponential 6.0.15, built on diggClone.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  slash is the free and open source social news engine that runs slashnews.earth: members submit stories, vote them up, discuss them, ask and show, and read it all by feed, by search or by date. Project portal, in English and German: project.slashnews.earth.
+
+  This is the engine extension of the slash distribution for Exponential 6.0.15. It builds on the diggClone engine (se7enxweb/sevenx_digg and se7enxweb/sevenx_diggclone) instead of copying it, so a fix to voting or moderation reaches every site of the family.
+
+  Composer: `se7enxweb/sevenx_slash` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+
+  </details>
+
 - [simpleselection](https://github.com/se7enxweb/simpleselection) - Extension for Exponential provides a simple selection datatype and related templates, created by VisionWT, updated for Exponential 4++.
 
   <details><summary>☑️ Officially Approved</summary>
 
   Composer: `se7enxweb/simpleselection` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/simpleselection`
+
+  </details>
+
+- [slash](https://github.com/se7enxweb/slash) - The social news website behind slashnews.earth, on Exponential 6.0.15 and diggClone. composer create-project se7enxweb/slash.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  slash is the free and open source social news website behind slashnews.earth: members submit stories, vote them up, discuss them, ask the community and show what they built, and read it all by category, by feed, by search or by date.
+
+  The starter content is made up: the members are fictional, their addresses use example.invalid, the stories link to example.org, example.com and example.net, and the quotes are public-domain or written for slash.
+
+  Composer: `se7enxweb/slash` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -4263,15 +4319,13 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>✅ Officially Supported</summary>
 
-  sevenx_valkey is an extension that allows the integration of the Redis Compabible Databases like Valkey, Redis, DragonflyDB to be accessed in your Exponential Templates and Modules.
+  sevenx_valkey is an extension that allows the integration of the Redis Compatible Databases like Valkey, Redis, DragonflyDB to be accessed in your Exponential templates and modules (Exponential was formerly known as Exponential).
 
   Valkey is an open source key-value data store that supports a variety of workloads such as caching, and message queues. Valkey GLIDE is one of the official client libraries for Valkey and it supports all Valkey commands.
 
   A PHP extension for Redis and other compatible key / value store databases.
 
-  This software is required and must be installed before using this solution.
-
-  Composer: `se7enxweb/sevenx_valkey` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_valkey` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -4367,9 +4421,15 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   </details>
 
-- [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Exponential web shop customized for USA Customers.
+- [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Deprecated in Exponential 6.0.15 — the kernel's shop includes what this added (basket view name cart, US account handler bcusauser, address form and wish list fixes).
 
-  <details><summary>☑️ Officially Approved</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
+
+  Official status: Officially Approved for Exponential 6 (6.0.14 and earlier).
+
+  Also in the kernel shop since 6.0.15: the store dashboard (shop/dashboard) with fourteen order statuses, permanent order receipts (shop/orderreceipt/ ), "My orders" for signed-in customers (shop/myorders), sorting on every column of the order list, and a cart ...
+
+  Orders, VAT rules, currencies and discount rules are kernel tables; they stay as they are.
 
   Composer: `se7enxweb/bcwebshop` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcwebshop`
 
@@ -4679,6 +4739,22 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   </details>
 
+- [expformmail](https://github.com/se7enxweb/expformmail) - Exponential extension providing advanced customized security focused features for flexible Information collection mail routing for Exponential: department routing chosen on the server, To/Cc/Bcc from settings, content ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  "How do I mail the form to the department the visitor chooses?" and "how do I send a copy to the visitor?" were the most asked questions on the old community forums from 2002 to 2014.
+
+  Or by hand: download the latest release and unpack it to extension/expformmail.
+
+  The full procedure (the content classes, permissions, the request shield line, the daily cronjob): doc/INSTALL.md.
+
+  That is all: the extension ships the full view, the staff mail, the confirmation and the result page for contact_form, and its collection type contact.
+
+  Composer: `se7enxweb/expformmail` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+
+  </details>
+
 - [eznewsletter](https://github.com/se7enxweb/eznewsletter) - Ongoing development efforts of the eznewsletter tool.
 
   <details><summary>⛔ Officially Deprecated</summary>
@@ -4830,6 +4906,20 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
   Each of these is a few lines in the site's rule file, with examples that prove them. doc/cookbook.md has every one ready to copy; doc/reference.md lists every rule line and setting with its default.
 
   Composer: `se7enxweb/exp_request_shield` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+
+  </details>
+
+- [exp_sso](https://github.com/se7enxweb/exp_sso) - Exponential Single Sign-On: sign in once on a login site, signed in on every site of the group. Shared sessions, signed single-use token handoff across domains, silent sign-in, sign-out everywhere, user accounts kept in ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Sign in once, on one site, and be signed in on every site of the group.
+
+  exp_sso is an extension for Exponential 6.x. A visitor signs in on a login site for example or the ordinary and is then signed in on every member site  or sites on entirely different domains without typing a password again.
+
+  Organizations that run more than one Exponential site (a main site, a forum, a shop, a members' area, a partner site on another domain) want their users to have one account and one sign-in.
+
+  Composer: `se7enxweb/exp_sso` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -5289,6 +5379,20 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   </details>
 
+- [exppackagestats](https://github.com/se7enxweb/exppackagestats) - Package download statistics for Exponential: npm and Packagist, with daily history, an interactive chart, a sortable table or cards, and a public JSON.
+
+  <details><summary>☑️ Officially Approved</summary>
+
+  Download statistics of your packages on npm and Packagist, shown on an Exponential page: headline tiles with the change against the period before, an interactive chart (30 days, 90 days, a year or all; daily, weekly or monthly), a sortable and searchable ...
+
+  Pages never call npm or Packagist. A scheduled command fetches the figures, keeps the daily history and stores it; templates and the JSON read the stored copy.
+
+  A failed request keeps the stored figures; the page says when the last complete update was.
+
+  Composer: `se7enxweb/exppackagestats` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+
+  </details>
+
 - [ezfind](https://github.com/se7enxweb/ezfind) - EZ Find LS replaces the built-in database search of Exponential with Apache Solr. It is for site owners and developers who want search results ranked by relevance, the search words highlighted in the results, facets ...
 
   <details><summary>✅ Officially Supported</summary>
@@ -5647,6 +5751,18 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   </details>
 
+- [exp_ecosystem](https://github.com/se7enxweb/exp_ecosystem) - The theme of exponential.earth (design exp2027), an Exponential extension.
+
+  <details><summary>⏳ Status pending</summary>
+
+  The exp_ecosystem extension is the theme of exponential.earth. It provides the site's designs (exp2027 is the active one), templates, stylesheets, JavaScript, images and videos, together with the extension's settings, modules, classes, cron jobs and command ...
+
+  tests/mobile_nav_reachability.py proves that the collapsed (mobile) header menu works on phones: on 360x640, 375x667, 390x844, 412x915 and 844x390, in Chromium (Android Chrome) and WebKit (iOS Safari) with touch, every menu item and submenu item can be ...
+
+  Smarty
+
+  </details>
+
 - [itobjectsync](https://github.com/se7enxweb/itobjectsync) - Synchronization of content classes between siteaccess Synchronization of tags (eZTags) between siteaccess Ability to schedule the automatic import of new content from a repository on a specific tag (Theme).
 
   <details><summary>☑️ Officially Approved</summary>
@@ -5789,13 +5905,13 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   </details>
 
-- [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR plus hydration) from the API contract, with the PHP media design as fallback.
+- [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - Exponential React - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR plus hydration) from the API contract, with the PHP media design as fallback.
 
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
 
   The design react_media for Exponential 6: the media design of sevenx_themes_media, rendered by React.
 
-  Status: 0.0.1.4, early development. React renders the front page, landing and topic pages, articles, blog posts, news, categories, recipes and galleries, and the site map each switched on by name in ssr/site.config.json; the tag cloud and the forgotten ...
+  Status: 0.0.1.17, early development. React renders the front page, landing and topic pages, articles, blog posts, news, categories, recipes, galleries, videos, the contact form, the showcase and its blocks, the site map and tag cloud, search, the 404 page ...
 
   Composer: `se7enxweb/sevenx-themes-react` · PHP ^7.4 or ^8.0 · License: MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later · TypeScript
 
@@ -5806,6 +5922,18 @@ Front-end and admin designs: the media, simple and React themes, the classic and
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   Composer: `se7enxweb/sevenx_themes_simple` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty
+
+  </details>
+
+- [sevenx_themes_slash](https://github.com/se7enxweb/sevenx_themes_slash) - The slashnews design of slash, the free social news engine behind slashnews.earth, for Exponential 6.0.15 with diggClone.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  The slashnews design of slash, the free and open source social news engine that runs slashnews.earth. Project portal: project.slashnews.earth.
+
+  A news-for-nerds front end for Exponential 6.0.15 on top of the diggClone engine: recent and firehose lists, popular, all, past (day by day), Ask, Show, a site-wide comment stream, categories, member pages, rotating quotes, and a light and dark mode.
+
+  Composer: `se7enxweb/sevenx_themes_slash` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty
 
   </details>
 
@@ -6005,7 +6133,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
 
-  Composer: `se7enxweb/exponentialbasic` · PHP ^8.2 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcommunity2`
+  Composer: `se7enxweb/exponentialbasic` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcommunity2`
 
   </details>
 
@@ -6621,9 +6749,9 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Cache entries are stored in Redis/Valkey with TTL based expiry, generation locks and reverse node / subtree indexes so that publishing content selectively purges the affected cache entries.
 
-  If the kernel does not yet contain these calls, the same hooks can be applied as a manual patch. The current rollout (which kernels are already patched) is tracked in /root/bin/doc/SEVENX_VALKEY_CACHE_ROLLOUT.md.
+  If the kernel does not yet contain these calls, the same hooks can be applied as a manual patch (doc/kernel_content_view.patch for the content view; see the note at its top).
 
-  Then activate the extension and regenerate autoloads as described above.
+  The current rollout (which kernels are already patched) is tracked in /root/bin/doc/SEVENX_VALKEY_CACHE_ROLLOUT.md.
 
   Composer: `se7enxweb/sevenx_valkey_cache` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
 
