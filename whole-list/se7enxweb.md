@@ -1,14 +1,14 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 645 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 666 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (41)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (226)](#content-datatypes-and-workflows) · [Admin UI and editing (38)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (13)](#newsletter-and-mail) · [Security and users (38)](#security-and-users) · [Search and SEO (34)](#search-and-seo) · [AI and MCP (2)](#ai-and-mcp) · [Themes and designs (18)](#themes-and-designs) · [Developer, API and performance (80)](#developer-api-and-performance) · [Libraries (56)](#libraries)
+Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (41)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (232)](#content-datatypes-and-workflows) · [Admin UI and editing (38)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (40)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (2)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (86)](#developer-api-and-performance) · [Libraries (55)](#libraries)
 
 ## Kernel and distributions
 
-- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential CMS Version 6.0.15-alpha11. Stable release in 2026/Q4. Please Fund Our Work with a GitHub Sponsor Subscription.
+- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential (AppOS/CMS/DXP/CMF/PHP Stack) Version 6.0.15-alpha12. Stable release in 2026/Q4.
 - [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - Exponential Basic Platform CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork to use to integreate Exponential 2 ...
 - [exponential-kernel-legacy](https://github.com/se7enxweb/exponential-kernel-legacy) - Exponential Kernel (PHP Classes; Private PHP Classes) for Exponential Kernel.
 - [exponential-lib-legacy](https://github.com/se7enxweb/exponential-lib-legacy) - Exponential Kernel Libraries (ezdb, ezdbschema, ezdiff, ezfile, ezi18n, ezimage, ezlocale, ezmath, ezpdf, ezsession, ezsoap, eztemplate ...
@@ -89,7 +89,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 
 - ✅ [exp_app_market](https://github.com/se7enxweb/exp_app_market) - The app market of Exponential: paid and free apps from partners, licenses, warranty, support and guarantees, payouts.
 - ✅ [exp_app_store](https://github.com/se7enxweb/exp_app_store) - The App Store of Exponential: find, install, update and roll back apps on every node, from the administration.
-- [exp_code](https://github.com/se7enxweb/exp_code) - Exponential Code: a browser workbench for an Exponential installation's templates, settings and extensions.
+- ✅ [exp_code](https://github.com/se7enxweb/exp_code) - Exponential Code: a browser workbench for an Exponential installation's templates, settings and extensions.
 - ✅ [exp_package_registry](https://github.com/se7enxweb/exp_package_registry) - Exponential package registry: a Packagist port with Composer v2 metadata, signed dist zips, private packages by license key, REST/GraphQL ...
 - [exponential-basic-composer-installer](https://github.com/se7enxweb/exponential-basic-composer-installer) - Public Forked from se7enxweb/exponential-legacy-installer A custom composer installer for Exponential Basic (psudo legacy) extensions based ...
 - [exponential-installer](https://github.com/se7enxweb/exponential-installer) - Exponential Installer - The one Internet network aware command to install Exponential. Quickstart by default. Works fast in minutes!
@@ -114,7 +114,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - [doc.core.exponential.earth](https://github.com/se7enxweb/doc.core.exponential.earth) - Official Exponential Core (Legacy 6.x) Documentation hosted at:.
 - [doc.exponential.earth](https://github.com/se7enxweb/doc.exponential.earth) - Official Exponential Platform (Exponential 6.x + Exponential Platform) Documentation hosted at:.
 - [doc.sdk.exponential.earth](https://github.com/se7enxweb/doc.sdk.exponential.earth) - Official Exponential SDK (Legacy 6.x) Documentation hosted at:.
-- [exp_doc](https://github.com/se7enxweb/exp_doc) - Exponential documentation site: content classes, import of the static docs, Classic (doc2025) and Modern (doc2026) designs.
+- 🤝 [exp_doc](https://github.com/se7enxweb/exp_doc) - Exponential documentation site: content classes, import of the static docs, Classic (doc2025) and Modern (doc2026) designs.
 - [exponential-community](https://github.com/se7enxweb/exponential-community) - Exponential Community Project - Report an issue you see today! Join the discussions!
 - [exponential-demo-site-static](https://github.com/se7enxweb/exponential-demo-site-static) - Static copy of the Exponential demo site on GitHub Pages, built with Exponential static publishing (coming soon).
 - [ezpedia.exponential.earth](https://github.com/se7enxweb/ezpedia.exponential.earth) - Exponential - Family of CMSs - Exponential Project Wiki Website Portal.
@@ -123,23 +123,23 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 
 ## Site packages and site projects
 
-- [cjw_multisite-ezpackage](https://github.com/se7enxweb/cjw_multisite-ezpackage) - Exponential : CJW : Site Installer packages : CJW MultiSite is The Offical Design of CJW Network / JAC Systems for Exponential 6.0.15+  ...
-- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - The 7x DiggClone Project now provides a working clone of the next generation social news website digg.one which is powered by the Linux ...
+- ✅ [cjw_multisite-ezpackage](https://github.com/se7enxweb/cjw_multisite-ezpackage) - Exponential : CJW : Site Installer packages : CJW MultiSite is The Offical Design of CJW Network / JAC Systems for Exponential 6.0.15+  ...
+- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - DiggClone, the social news website engine behind digg.one social network, as one free / open turnkey product powered at the core by ...
 - [clone.hackerNewsDelta.com](https://github.com/se7enxweb/clone.hackerNewsDelta.com) - HackerNewsClone is a diggClone based project to produce a re-useable, easyly installable website package.
-- [exp_app_market-ezpackage](https://github.com/se7enxweb/exp_app_market-ezpackage) - Exponential package of exp_app_market.
-- [exp_app_store-ezpackage](https://github.com/se7enxweb/exp_app_store-ezpackage) - The Exponential package (.ezpkg) of the exp_app_store extension.
-- [ezcomments-ezpackage](https://github.com/se7enxweb/ezcomments-ezpackage) - EZ Comments introduces a number features which extend the functionality for commenting on content online.
+- ✅ [exp_app_market-ezpackage](https://github.com/se7enxweb/exp_app_market-ezpackage) - Exponential package of exp_app_market.
+- ✅ [exp_app_store-ezpackage](https://github.com/se7enxweb/exp_app_store-ezpackage) - The Exponential package (.ezpkg) of the exp_app_store extension.
+- ☑️ [ezcomments-ezpackage](https://github.com/se7enxweb/ezcomments-ezpackage) - EZ Comments introduces a number features which extend the functionality for commenting on content online.
 - ✅ [ezdemo](https://github.com/se7enxweb/ezdemo) - (READ-ONLY) Subtree split from se7enxweb/ezdemo-ezpackage, for everyone to use via composer installation tool.
-- [ezdemo-ezpackage](https://github.com/se7enxweb/ezdemo-ezpackage) - Exponential demo design, released with Exponential Etna (4.7), for 5.x see also corresponding DemoBundle.
-- [ezflow-ezpackage](https://github.com/se7enxweb/ezflow-ezpackage) - Dynamic Content Layouts.
-- [ezgmaplocation-ezpackage](https://github.com/se7enxweb/ezgmaplocation-ezpackage) - Exponential Google Mapping Location solution within an extension.
-- [ezpaypal-ezpackage](https://github.com/se7enxweb/ezpaypal-ezpackage) - Exponential eZ PayPal eCommerce Solution Package : The ezpaypal Extension and Package Configuration.
-- [ezstarrating-ezpackage](https://github.com/se7enxweb/ezstarrating-ezpackage) - Star Rating is an extension that allows the addition of a rating system to Exponential content objects via a dedicated datatype.
+- ✅ [ezdemo-ezpackage](https://github.com/se7enxweb/ezdemo-ezpackage) - Exponential demo design, released with Exponential Etna (4.7), for 5.x see also corresponding DemoBundle.
+- ⛔ [ezflow-ezpackage](https://github.com/se7enxweb/ezflow-ezpackage) - Dynamic Content Layouts.
+- ✅ [ezgmaplocation-ezpackage](https://github.com/se7enxweb/ezgmaplocation-ezpackage) - Exponential Google Mapping Location solution within an extension.
+- ⛔ [ezpaypal-ezpackage](https://github.com/se7enxweb/ezpaypal-ezpackage) - Exponential eZ PayPal eCommerce Solution Package : The ezpaypal Extension and Package Configuration.
+- ✅ [ezstarrating-ezpackage](https://github.com/se7enxweb/ezstarrating-ezpackage) - Star Rating is an extension that allows the addition of a rating system to Exponential content objects via a dedicated datatype.
 - ✅ [ezwebin](https://github.com/se7enxweb/ezwebin) - (READ-ONLY) Subtree split from se7enxweb/ezwebin-ezpackage, for everyone to use via composer installation tool.
-- [ezwebin-ezpackage](https://github.com/se7enxweb/ezwebin-ezpackage) - Future home of a refreshed design extension for Exponential.
-- [ezwt-ezpackage](https://github.com/se7enxweb/ezwt-ezpackage) - Exponential website toolbar extension. Great for editing small to medium sized website content by untrained end users.
-- [plain_site-ezpackage](https://github.com/se7enxweb/plain_site-ezpackage) - Source of the Plain site package (plain_site) for Exponential.
-- [sevenx-ezpackage](https://github.com/se7enxweb/sevenx-ezpackage) - Exponential : 7x : Site Installer packages : 7x MultiSite is The Offical Default Design of Exponential 6.0.15+ : Site Package + Extensions ...
+- ✅ [ezwebin-ezpackage](https://github.com/se7enxweb/ezwebin-ezpackage) - Future home of a refreshed design extension for Exponential.
+- ⛔ [ezwt-ezpackage](https://github.com/se7enxweb/ezwt-ezpackage) - Exponential website toolbar extension. Great for editing small to medium sized website content by untrained end users.
+- ✅ [plain_site-ezpackage](https://github.com/se7enxweb/plain_site-ezpackage) - Source of the Plain site package (plain_site) for Exponential.
+- ✅ [sevenx-ezpackage](https://github.com/se7enxweb/sevenx-ezpackage) - Exponential : 7x : Site Installer packages : 7x MultiSite is The Offical Default Design of Exponential 6.0.15+ : Site Package + Extensions ...
 - 🤝 [sevenx_digg](https://github.com/se7enxweb/sevenx_digg) - A implementation of a limited digg v2 PHP js end user features implementation of user submitted content for a popular news web platform.
 - 🤝 [sevenx_diggclone](https://github.com/se7enxweb/sevenx_diggclone) - 7x Digg Clone Project to provide a working clone of the digg.one website for others to build a network of similar website platform to ...
 - 🤝 [sevenx_hackerNewsDelta](https://github.com/se7enxweb/sevenx_hackerNewsDelta) - HackerNewsDelta is a diggClone based project to produce a re-useable, easyly installable exponential extension based solution.
@@ -150,7 +150,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [addcollabrule](https://github.com/se7enxweb/addcollabrule) - This project for addcollabrule which is an Exponential extension that allows the integration of the collaboration system features like ...
 - [alcapon](https://github.com/se7enxweb/alcapon) - Give your Exponential installation the power of Capistrano.
 - ☑️ [bcgmapslocation](https://github.com/se7enxweb/bcgmapslocation) - Bcgmapslocation is a simple design/datatype extension which displays Exponential content objects on Google Map.
-- ☑️ [bcimagealias](https://github.com/se7enxweb/bcimagealias) - BC Image Alias is an extension based solution which provides a useful set of tools to manipulate, create and remove content object image ...
+- ⛔ [bcimagealias](https://github.com/se7enxweb/bcimagealias) - Deprecated in Exponential 6.0.15 — replaced by the kernel's on-demand image aliases.
 - ⛔ [bckernelmoduleoverride](https://github.com/se7enxweb/bckernelmoduleoverride) - BC Kernel Module Override is a simple Exponential Platform (Legacy) kernel override extension which overrides the default ezmodule class to ...
 - ⛔ [bcmarkuptidyoutputfilter](https://github.com/se7enxweb/bcmarkuptidyoutputfilter) - BC Markup Tidy Output Filter provides a simple event (output filter) which tidys website html output before it is sent to the browser.
 - ☑️ [bcsmoothgallery](https://github.com/se7enxweb/bcsmoothgallery) - Exponential / Exponential 4 - Slide Show Image Gallery (Extension / Solution).
@@ -169,7 +169,10 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - 🤝 [easyvocs_connector](https://github.com/se7enxweb/easyvocs_connector) - No description.
 - ✅ [enhancedezbinaryfile](https://github.com/se7enxweb/enhancedezbinaryfile) - No description.
 - ✅ [enhancedselection2](https://github.com/se7enxweb/enhancedselection2) - The Enhanced Selection type was initially based on the standard Exponential Selection ('ezselection') datatype.
+- ✅ [exp_attribute_validation](https://github.com/se7enxweb/exp_attribute_validation) - Exponential extension: validation rules for existing content class fields, set in INI (pattern, length, words, range, allowed/forbidden ...
 - ✅ [exp_enhanced_link](https://github.com/se7enxweb/exp_enhanced_link) - Enhanced Link eZ4 datatype for Exponential 6.x, ported from the Netgen Ibexa field type.
+- ✅ [exp_image_filters](https://github.com/se7enxweb/exp_image_filters) - Exponential image alias filters for exact sizes: fill around the focal point, scale-min, pad/letterbox, borders, sharpen and strip, for GD ...
+- ✅ [exp_share](https://github.com/se7enxweb/exp_share) - Exponential Share: one quiet Share button that opens a grid of sharing actions (copy, citation, Markdown, native share, email, social ...
 - [expcomponents-base](https://github.com/se7enxweb/expcomponents-base) - Exponential's maintained fork of Zeta Components Base.
 - [expcomponents-configuration](https://github.com/se7enxweb/expcomponents-configuration) - Exponential's maintained fork of Zeta Components Configuration.
 - [expcomponents-console-tools](https://github.com/se7enxweb/expcomponents-console-tools) - Exponential's maintained fork of Zeta Components ConsoleTools.
@@ -233,7 +236,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - 🤝 [eztika](https://github.com/se7enxweb/eztika) - EZPublish4 extension: a wrapper for the standalone Tika toolkit that allows conversion to plain text and indexing of a large variety of ...
 - ☑️ [ezuniquedatatypes](https://github.com/se7enxweb/ezuniquedatatypes) - EZ Unique Datatypes extension for Exponential 4.0.
 - [ezupgrade](https://github.com/se7enxweb/ezupgrade) - No description.
-- [ezurlfilterchinese](https://github.com/se7enxweb/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
+- 🤝 [ezurlfilterchinese](https://github.com/se7enxweb/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
 - ⛔ [ezuserformtoken](https://github.com/se7enxweb/ezuserformtoken) - No description.
 - 🤝 [ftcoop-2018](https://github.com/se7enxweb/ftcoop-2018) - No description.
 - 🤝 [ftcoop-cda](https://github.com/se7enxweb/ftcoop-cda) - No description.
@@ -246,7 +249,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - 🤝 [ilpedibus_reserved_area](https://github.com/se7enxweb/ilpedibus_reserved_area) - No description.
 - 🤝 [istitutoladino](https://github.com/se7enxweb/istitutoladino) - Customizzazioni design Istituto Culturale Ladino.
 - ☑️ [jcremoteid](https://github.com/se7enxweb/jcremoteid) - RemoteID datatype allowing object and note remote id.
-- [jdfilter](https://github.com/se7enxweb/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
+- 🤝 [jdfilter](https://github.com/se7enxweb/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
 - ☑️ [jvembedtag](https://github.com/se7enxweb/jvembedtag) - Collection of custom tags for Exponential, to embed external content like from Spotify, YouTube, DailyMotion or Vimeo.
 - 🤝 [keymedia-extension](https://github.com/se7enxweb/keymedia-extension) - KeyMedia eZ connectivity.
 - 🤝 [legacy-operations-bridge](https://github.com/se7enxweb/legacy-operations-bridge) - Legacy Exponential operations to eZ Platform bridge.
@@ -347,7 +350,10 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - [projects-legacy-ez-no](https://github.com/se7enxweb/projects-legacy-ez-no) - (httrack based ) mirror of of projects-legacy.ez.no website to retain access to GPL CMS Plugins.
 - 🤝 [pvr500px](https://github.com/se7enxweb/pvr500px) - Connect Exponential with 500px.com.
 - 🤝 [pvrupdatesocial](https://github.com/se7enxweb/pvrupdatesocial) - Publish article automaticaly on Social Web Site via Exponential.
+- 🤝 [sevenx_responsive_images](https://github.com/se7enxweb/sevenx_responsive_images) - Content images open in a larger, responsive image view (the digg.one lightbox) on Exponential sites.
+- 🤝 [sevenx_slash](https://github.com/se7enxweb/sevenx_slash) - Slash, the free social news engine behind slashnews.earth: the engine extension for Exponential 6.0.15, built on diggClone.
 - ☑️ [simpleselection](https://github.com/se7enxweb/simpleselection) - Simpleselection extension for Exponential provides a simple selection datatype and related templates, created by VisionWT, updated for ...
+- 🤝 [slash](https://github.com/se7enxweb/slash) - Slash: the social news website behind slashnews.earth, on Exponential 6.0.15 and diggClone. composer create-project se7enxweb/slash.
 - ☑️ [smilebinaryfilecollectordatatype](https://github.com/se7enxweb/smilebinaryfilecollectordatatype) - No description.
 - ☑️ [smilecollectattributes](https://github.com/se7enxweb/smilecollectattributes) - You enable the Information Collector check box for attributes of type Object Relation and File.
 - ☑️ [smilematrixcollectordatatype](https://github.com/se7enxweb/smilematrixcollectordatatype) - No description.
@@ -419,7 +425,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [bcproductinventory](https://github.com/se7enxweb/bcproductinventory) - Bcproductinventory is a workflow event which decrements the product count for ordered products from the webshop to prevent reorderes where ...
 - ☑️ [bcsimplesubscription](https://github.com/se7enxweb/bcsimplesubscription) - Bcsimplesubscription is a basic extension providing webshop purchased content subscription features through Exponential.
 - ☑️ [bcstaticshipping](https://github.com/se7enxweb/bcstaticshipping) - Bcstaticshipping is a simple workflow event based extension which provides features for developers to add calculated order shipping cost ...
-- ☑️ [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Exponential web shop customized for USA Customers.
+- ⛔ [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Deprecated in Exponential 6.0.15 — the kernel's shop includes what this added (basket view name cart, US account handler bcusauser, address ...
 - ✅ [bcwebsitestatistics](https://github.com/se7enxweb/bcwebsitestatistics) - The BC Website Statistics extension allows a website to collect page view, web shop order and other statistics using Google Analytics.
 - [cjw-ezsc2015-workshop](https://github.com/se7enxweb/cjw-ezsc2015-workshop) - The CJW Network workshop at ezsummercamp 2015 - multiple colors of migration.
 - ✅ [exppaystack](https://github.com/se7enxweb/exppaystack) - Paystack payment gateway for the Exponential shop: inline Paystack checkout (cards, M-Pesa mobile money) as a kernel payment gateway on ...
@@ -444,10 +450,13 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 
 - ☑️ [autonotifications](https://github.com/se7enxweb/autonotifications) - Exponential extension to add automatic notifications when a user registers.
 - ☑️ [bccontentdiffnotifications](https://github.com/se7enxweb/bccontentdiffnotifications) - Bccontentdiffnotifications is an extension based solution for providing detailed content diff email notifications.
-- [cjw_newsletter](https://github.com/se7enxweb/cjw_newsletter) - CJW Newsletter - Exponential 6.x Newsletter Solution Extension (Stable).
+- ✅ [cjw_newsletter](https://github.com/se7enxweb/cjw_newsletter) - CJW Newsletter - Exponential 6.x Newsletter Solution Extension (Stable).
 - ☑️ [createsubtreenotificationruleevent](https://github.com/se7enxweb/createsubtreenotificationruleevent) - Fork of.
 - 🤝 [eabmcsubscribe](https://github.com/se7enxweb/eabmcsubscribe) - Exponential extension allowing users to sign up to Mailchimp.
+- ✅ [exp_ip_login](https://github.com/se7enxweb/exp_ip_login) - Exponential institution sign-in: members of subscribing libraries, schools and companies are signed in by IPv4/IPv6 range (trusted proxies ...
+- ✅ [exp_richtext_inject](https://github.com/se7enxweb/exp_richtext_inject) - Exponential Rich Text Inject: place newsletter boxes, related links, ad slots or any template between the paragraphs of rich text, safely ...
 - [expcomponents-mail](https://github.com/se7enxweb/expcomponents-mail) - Exponential's maintained fork of Zeta Components Mail.
+- ✅ [expformmail](https://github.com/se7enxweb/expformmail) - Exponential extension providing advanced customized security focused features for flexible Information collection mail routing for ...
 - ⛔ [eznewsletter](https://github.com/se7enxweb/eznewsletter) - Ongoing development efforts of the eznewsletter tool.
 - ☑️ [novennotification](https://github.com/se7enxweb/novennotification) - Exponential 4 / 5LE extension to display or delete notifications for users. Forked from.
 - 🤝 [ocmailalert](https://github.com/se7enxweb/ocmailalert) - Permette l'invio di mail in base ai risultati di un query ocopendata.
@@ -464,6 +473,8 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [bugmebar](https://github.com/se7enxweb/bugmebar) - Exponential extension providing a cookie based pop-up notice.
 - 🤝 [eabresetusersmail](https://github.com/se7enxweb/eabresetusersmail) - CLI script to reset email address of all Exponential users.
 - ✅ [exp_request_shield](https://github.com/se7enxweb/exp_request_shield) - Request-shield for Exponential: a mini web application firewall that decides every request before the kernel starts, with Setup ) Request ...
+- ✅ [exp_sso](https://github.com/se7enxweb/exp_sso) - Exponential Single Sign-On: sign in once on a login site, signed in on every site of the group.
+- ✅ [exp_video_facade](https://github.com/se7enxweb/exp_video_facade) - Exponential Video Facade: click-to-load YouTube and Vimeo videos with a local poster, accessible play button and privacy-enhanced player ...
 - [expcomponents-authentication](https://github.com/se7enxweb/expcomponents-authentication) - Exponential's maintained fork of Zeta Components Authentication.
 - [expcomponents-authentication-database-tiein](https://github.com/se7enxweb/expcomponents-authentication-database-tiein) - Exponential's maintained fork of Zeta Components AuthenticationDatabaseTiein.
 - [exponential.packages.exponential.earth](https://github.com/se7enxweb/exponential.packages.exponential.earth) - 7x Exponential Package Server - Installation / Addons Packages for Exponential CMS. Actively Maintained!
@@ -506,7 +517,10 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ⛔ [bcsoapsearch](https://github.com/se7enxweb/bcsoapsearch) - Bcsoapsearch is an extension to Exponential which cleanly provides solutions by providing a simple soap webservice search of Exponential ...
 - ☑️ [children_indexer](https://github.com/se7enxweb/children_indexer) - Ezpublish extension: Allowing you to index subitems as an attribute of the parent node. It also work with eZfind.
 - ☑️ [eaberrorpages](https://github.com/se7enxweb/eaberrorpages) - Simple Exponential extension providing a template with a search box for "Page Not Found" errors.
+- ✅ [exp_find_index_extras](https://github.com/se7enxweb/exp_find_index_extras) - Exponential extension: ready ezfind index-time plugins (ancestor names, related names and keywords, tags, reading time, publish year/month ...
+- ✅ [exp_find_relevance](https://github.com/se7enxweb/exp_find_relevance) - Named relevance profiles for ezfind (Solr) searches in Exponential: recency decay, relative minimum score, exact title and class boosts ...
 - [expcomponents-feed](https://github.com/se7enxweb/expcomponents-feed) - Exponential's maintained fork of Zeta Components Feed.
+- ☑️ [exppackagestats](https://github.com/se7enxweb/exppackagestats) - Package download statistics for Exponential: npm and Packagist, with daily history, an interactive chart, a sortable table or cards, and a ...
 - ✅ [ezfind](https://github.com/se7enxweb/ezfind) - No description.
 - [ezfind-solr-scripts](https://github.com/se7enxweb/ezfind-solr-scripts) - EZ Find init scripts.
 - ⛔ [ezmemcachedcluster](https://github.com/se7enxweb/ezmemcachedcluster) - (Deprecated) A previous labs feature for using memcache(d) for caching DFS Cluster metadata.
@@ -525,7 +539,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [nxc_sitemap](https://github.com/se7enxweb/nxc_sitemap) - Generates sitemap in xml.
 - 🤝 [nxc_view_from_ga](https://github.com/se7enxweb/nxc_view_from_ga) - Update views count from google analytics.
 - ☑️ [nxcmetatags](https://github.com/se7enxweb/nxcmetatags) - Adding metatags to specified classes.
-- [ocsearchtools](https://github.com/se7enxweb/ocsearchtools) - Extension for Exponential that uses eZFind to expose new features and views.
+- 🤝 [ocsearchtools](https://github.com/se7enxweb/ocsearchtools) - Extension for Exponential that uses eZFind to expose new features and views.
 - ☑️ [OwFilterSearch](https://github.com/se7enxweb/OwFilterSearch) - Exponential solution.
 - ☑️ [OWRobotsTxt](https://github.com/se7enxweb/OWRobotsTxt) - Exponential extension.
 - 🤝 [OWSeo](https://github.com/se7enxweb/OWSeo) - Provides Search Engine Optimisation datatype for Exponential.
@@ -544,6 +558,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ✅ [cjw_bootstrap5](https://github.com/se7enxweb/cjw_bootstrap5) - Exponential Extension for full bootstrap 5 integration and BS Icons. Great for Designers!
 - ✅ [cjw_themes_jumper](https://github.com/se7enxweb/cjw_themes_jumper) - Converted Exponential Platform Nexus v2.5+ media-site based design theme for Exponential Legacy / Exponential 6 - hand-maintained eZ4 ...
 - ✅ [cjw_tmv](https://github.com/se7enxweb/cjw_tmv) - CJW TMV Extension Solution (Exponential Extension) Provides required tools to use the web service via cli cronjob tools and more!
+- ✅ [exp_ecosystem](https://github.com/se7enxweb/exp_ecosystem) - Exp_ecosystem: the theme of exponential.earth (design exp2027), an Exponential extension.
 - ☑️ [itobjectsync](https://github.com/se7enxweb/itobjectsync) - Synchronization of content classes between siteaccess Synchronization of tags (eZTags) between siteaccess Ability to schedule the automatic ...
 - 🤝 [ocbootstrap](https://github.com/se7enxweb/ocbootstrap) - OpenContent Exponential Design Base.
 - 🤝 [ocopendata_forms_design](https://github.com/se7enxweb/ocopendata_forms_design) - No description.
@@ -557,8 +572,9 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ⛔ [sevenx_themes_admin3](https://github.com/se7enxweb/sevenx_themes_admin3) - Exponential 7x : Default Repsonsive Admin Design Theme : Admin3! Great for Exponential Based Sites which require modern responsive admin ...
 - ⛔ [sevenx_themes_admin_classic](https://github.com/se7enxweb/sevenx_themes_admin_classic) - Sevenx_themes_admin_classic is a SSR compatibility-first, speed-friendly Exponential / Exponential Platform Legacy extension that ...
 - ✅ [sevenx_themes_media](https://github.com/se7enxweb/sevenx_themes_media) - Converted Netgen media-site theme for Exponential Legacy / Exponential 6 - hand-maintained eZ4 templates, media design, template operators ...
-- [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR plus hydration) from ...
+- ✅ [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - Exponential React - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR ...
 - ✅ [sevenx_themes_simple](https://github.com/se7enxweb/sevenx_themes_simple) - 7x Exponential : Default Design Theme : Simple.
+- 🤝 [sevenx_themes_slash](https://github.com/se7enxweb/sevenx_themes_slash) - The slashnews design of slash, the free social news engine behind slashnews.earth, for Exponential 6.0.15 with diggClone.
 
 ## Developer, API and performance
 
@@ -571,7 +587,12 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [data_import](https://github.com/se7enxweb/data_import) - Flexible tool to import any type of content to Exponential.
 - ☑️ [eabickmull](https://github.com/se7enxweb/eabickmull) - Exponential 4 extension to export articles in ICML format, suitable for import into Adobe InDesign.
 - [eep](https://github.com/se7enxweb/eep) - A developer's command line tool for working with Exponential.
+- ✅ [exp_announcement_banner](https://github.com/se7enxweb/exp_announcement_banner) - Exponential extension: site-wide announcement banners published as content, scheduled, by severity, per siteaccess or subtree, dismissible ...
+- ✅ [exp_attribute_tools](https://github.com/se7enxweb/exp_attribute_tools) - Exponential console commands to change content classes on a live site: add attributes with computed values, rename, remove, copy, move and ...
+- ✅ [exp_content_archive](https://github.com/se7enxweb/exp_content_archive) - Exponential extension: rule-based archiving that moves old content into dated archive folders, keeps old URLs redirecting, sets ...
+- ✅ [exp_proxy_purge](https://github.com/se7enxweb/exp_proxy_purge) - Exponential extension: purge Varnish, nginx, any HTTP purge API and Cloudflare when content changes, with the kernel's own purge tags.
 - ✅ [exp_static_html_imports](https://github.com/se7enxweb/exp_static_html_imports) - Exponential static site import framework: import static HTML, Markdown and crawled sites into the content tree by content classes.
+- ✅ [exp_typography](https://github.com/se7enxweb/exp_typography) - Exponential Typography: language-aware curly quotes, apostrophes, primes, dashes and ellipses for Exponential content: publish workflow ...
 - ✅ [expchangeclass](https://github.com/se7enxweb/expchangeclass) - This Exponential extension allows to change a content object's content class. Great for active content developers!
 - [expcomponents-cache](https://github.com/se7enxweb/expcomponents-cache) - Exponential's maintained fork of Zeta Components Cache.
 - [expcomponents-database](https://github.com/se7enxweb/expcomponents-database) - Exponential's maintained fork of Zeta Components Database.
@@ -585,8 +606,8 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [ezdbintegrity](https://github.com/se7enxweb/ezdbintegrity) - Exponential extension allowing to check integrity of data in the database and filesystem storage.
 - ☑️ [ezdevtools](https://github.com/se7enxweb/ezdevtools) - Developer tools extension for Exponential.
 - ☑️ [ezgeshi](https://github.com/se7enxweb/ezgeshi) - Exponential Content Source Code Highlighter. Great for Developers!
-- [ezjscore](https://github.com/se7enxweb/ezjscore) - Exponential CSS Stylesheet and JavaScript Asset Packer Solution. Proven to improve your performence!
-- [ezodf](https://github.com/se7enxweb/ezodf) - EZ ODF Enables import and export of OpenOffice.org Writer documents within Exponential.
+- ✅ [ezjscore](https://github.com/se7enxweb/ezjscore) - Exponential CSS Stylesheet and JavaScript Asset Packer Solution. Proven to improve your performence!
+- ⛔ [ezodf](https://github.com/se7enxweb/ezodf) - EZ ODF Enables import and export of OpenOffice.org Writer documents within Exponential.
 - [ezpgraphql](https://github.com/se7enxweb/ezpgraphql) - Exponential GraphQL API v2 content provider for fetching and updating Exponential Content Remotely. Great for smarter developers!
 - [ezpnormalizelatlng](https://github.com/se7enxweb/ezpnormalizelatlng) - An Exponential script extension which provides a simple example of how to normalize content attribute data / content.
 - ✅ [ezprestapi](https://github.com/se7enxweb/ezprestapi) - Exponential 6 REST API v2 content provider for updating Exponential Content Remotely. Great for smarter developers!
@@ -605,9 +626,10 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - 🤝 [mugo_memcache](https://github.com/se7enxweb/mugo_memcache) - Proof of Concept: stores cache-blocks and content cache in memcache.
 - 🤝 [mugo_queue](https://github.com/se7enxweb/mugo_queue) - A framework to handle queued tasks in Exponential.
 - ☑️ [mugo_varnish](https://github.com/se7enxweb/mugo_varnish) - This extension integrates Exponential operations with Varnish; for example, it will purge the relevant Varnish caches when content is ...
-- [mzcategoryselection](https://github.com/se7enxweb/mzcategoryselection) - A multi attribute content selection datatype. Great for developers!
+- 🤝 [mzcategoryselection](https://github.com/se7enxweb/mzcategoryselection) - A multi attribute content selection datatype. Great for developers!
 - ✅ [ngclasslist](https://github.com/se7enxweb/ngclasslist) - NG Class List Datatype is an Exponential extension that provides a datatype to select and store a list of content classes.
 - ☑️ [ngsymfonytools](https://github.com/se7enxweb/ngsymfonytools) - 7x Netgen Symfony Tools is an Exponential 6 extension that provides a way to include Twig templates, as well as running Symfony ...
+- 🤝 [nusoap](https://github.com/se7enxweb/nusoap) - Advanced Soap Web Service API Library for Exponential (Tested with Exponential 6.0).
 - 🤝 [nxc_export](https://github.com/se7enxweb/nxc_export) - Exponential 4.x extension which allows to export content objects data into different formats.
 - ☑️ [nxc_import](https://github.com/se7enxweb/nxc_import) - Exponential import framework.
 - 🤝 [nxc_memcache](https://github.com/se7enxweb/nxc_memcache) - NXC Memcache Exponential extension.
@@ -670,7 +692,6 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - [MvcMailTiein](https://github.com/se7enxweb/MvcMailTiein) - No description.
 - [MvcTemplateTiein](https://github.com/se7enxweb/MvcTemplateTiein) - No description.
 - [netgen-vagrant-ansible-ezpublish](https://github.com/se7enxweb/netgen-vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
-- [nusoap](https://github.com/se7enxweb/nusoap) - Advanced Soap Web Service API Library for Exponential (Tested with Exponential 6.0).
 - [oci18n](https://github.com/se7enxweb/oci18n) - No description.
 - [ocsensorapi](https://github.com/se7enxweb/ocsensorapi) - No description.
 - [payum-redsys](https://github.com/se7enxweb/payum-redsys) - No description.

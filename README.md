@@ -39,7 +39,7 @@ The status of each entry comes from the public metadata of its repository: the G
 
 The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, its starter and the Basic line. Install the kernel with Composer or with the one-command installer.
 
-- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential CMS Version 6.0.15-alpha11. Stable release in 2026/Q4. Please Fund Our Work with a GitHub Sponsor Subscription.
+- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential (AppOS/CMS/DXP/CMF/PHP Stack) Version 6.0.15-alpha12. Stable release in 2026/Q4. Fund Our Groundbreaking New Modern Work with a GitHub Sponsor Subscription.
 
   <details><summary>⏳ Status pending</summary>
 
@@ -47,7 +47,7 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
 
   New here? Read Introducing Exponential for the whole story (what it is, its history, features, editions, architecture and community) and Getting Started for the first hour: install, sign in, a tour of the administration, first content, upgrades and help.
 
-  Composer: `se7enxweb/exponential` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP · Fork of `netgen/ezpublish-legacy`
+  Composer: `se7enxweb/exponential` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP · Fork of `netgen/ezpublish-legacy` · [Packagist](https://packagist.org/packages/se7enxweb/exponential)
 
   </details>
 
@@ -147,7 +147,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Layouts API under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/explayouts-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-api)
 
   </details>
 
@@ -161,7 +161,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Layouts Content Browser under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/explayouts-content-browser` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-content-browser` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-content-browser)
 
   </details>
 
@@ -177,7 +177,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Extension dependencies - explayouts_content_browser — provides the expLayoutsContentBrowserItem value object returned by the backend. Activate it first.
 
-  Composer: `se7enxweb/explayouts-content-browser-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-content-browser-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-content-browser-core)
 
   </details>
 
@@ -193,7 +193,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
-  Composer: `se7enxweb/explayouts-content-browser-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-content-browser-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-content-browser-ui)
 
   </details>
 
@@ -207,7 +207,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Layouts Core under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/explayouts-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-core)
 
   </details>
 
@@ -223,7 +223,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
-  Composer: `se7enxweb/explayouts-relation-list-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-relation-list-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-relation-list-query)
 
   </details>
 
@@ -239,7 +239,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
-  Composer: `se7enxweb/explayouts-site-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-site-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-site-api)
 
   </details>
 
@@ -253,7 +253,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Layouts Standard under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/explayouts-standard` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-standard` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-standard)
 
   </details>
 
@@ -269,7 +269,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   PHP version - Make sure you have PHP 8.0 or higher (8.0 to 8.5).
 
-  Composer: `se7enxweb/explayouts-tags-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-tags-query` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-tags-query)
 
   </details>
 
@@ -283,7 +283,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Layouts UI under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/explayouts-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/explayouts-ui` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-ui)
 
   </details>
 
@@ -299,7 +299,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Exponential version - Make sure you use Exponential 6 / Exponential Legacy (required) or higher.
 
-  Composer: `se7enxweb/explayouts-ui-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript
+  Composer: `se7enxweb/explayouts-ui-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/explayouts-ui-api)
 
   </details>
 
@@ -313,7 +313,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher.
 
-  Composer: `se7enxweb/expquery-translator` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expquery-translator` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expquery-translator)
 
   </details>
 
@@ -325,7 +325,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Query key defaults: parent_id 2, limit 25, offset 0, sort_by array( 'name', true ). content_type_identifier becomes ClassFilterType=include + ClassFilterArray. findContent() always uses depth 1; only findLocations() honours depth.
 
-  Composer: `se7enxweb/expsite-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expsite-api` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expsite-api)
 
   </details>
 
@@ -339,7 +339,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher.
 
-  Composer: `se7enxweb/expsite-app` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expsite-app` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expsite-app)
 
   </details>
 
@@ -353,7 +353,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Using Exponential Site Core under the terms of the GNU GPL is free (as in freedom).
 
-  Composer: `se7enxweb/expsite-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expsite-core` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expsite-core)
 
   </details>
 
@@ -367,7 +367,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Exponential CMS / Exponential version - Make sure you use Exponential 6 (Exponential) or higher, with a SQLite database at var/storage/sqlite3/sqlite.db (the import path is fixed in installDataPack()).
 
-  Composer: `se7enxweb/expsite-data-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expsite-data-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expsite-data-media)
 
   </details>
 
@@ -381,7 +381,7 @@ Exponential Layouts is the visual page builder of Exponential: layouts, zones, b
 
   Package-level dependency resolution is handled by the Exponential 6 kernel package installer, which installs a package's declared dependencies before the package itself; this extension complements that by wiring up the extension activation and data-pack side.
 
-  Composer: `se7enxweb/expsite-installer` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expsite-installer` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expsite-installer)
 
   </details>
 
@@ -425,7 +425,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   The browser libraries of Exponential Code (extension exp_code), as an Exponential extension (exponential_editor_assets): Monaco Editor 0.57.0, codicons 0.0.36, xterm.js 6.0.0 with its fit addon 0.11.0, unchanged npm releases pinned and checked against the ...
 
-  Composer: `se7enxweb/exponential-editor-assets` · License: MIT or CC-BY-4.0 · JavaScript
+  Composer: `se7enxweb/exponential-editor-assets` · License: MIT or CC-BY-4.0 · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/exponential-editor-assets)
 
   </details>
 
@@ -521,7 +521,7 @@ TypeScript SDKs for building front ends on Exponential: a typed GraphQL client, 
 
   <details><summary>⏳ Status pending</summary>
 
-  Generates TypeScript types for the content classes of an Exponential siteaccess from its GraphQL API, for developers who query Exponential from TypeScript and want the compiler to know their content model: one interface per class, the union and map of ...
+  Generates TypeScript from the contract an Exponential siteaccess serves, for developers who query Exponential from TypeScript and want the compiler to know their content model: its OpenAPI 3.1 document (--openapi: the value types and a typed REST client), its ...
 
   No peer dependencies. The command needs Node.js 20 or later; @exponentialcms/datatypes is needed only by the generated module, at type level.
 
@@ -925,7 +925,7 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   The paid side of the Exponential App Store, for the store sites only (appstore.exponential.earth for Exponential Partners, appstore.se7enx.com for 7x Partners). Every other site runs exp_app_store to browse and install; the registry is exp_package_registry.
 
-  Composer: `se7enxweb/exp_app_market` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_app_market` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_app_market)
 
   </details>
 
@@ -937,17 +937,17 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   The pages are built from the administration's shared components and tokens (light and dark mode, every admin design), with no inline CSS or script.
 
-  Composer: `se7enxweb/exp_app_store` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_app_store` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_app_store)
 
   </details>
 
 - [exp_code](https://github.com/se7enxweb/exp_code) - Exponential Code: a browser workbench for an Exponential installation's templates, settings and extensions.
 
-  <details><summary>⏳ Status pending 📦 Installed by default</summary>
+  <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   The code and template workbench of the Exponential administration, at visual/code, visual/templatelist and visual/templateedit/ : an explorer over several workspace roots, tabs, the Monaco editor (CodeMirror 6 on touch screens), a command palette, drafts per ...
 
-  Composer: `se7enxweb/exp_code` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_code` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_code)
 
   </details>
 
@@ -959,7 +959,7 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   Then set (Registry) PublicURL and (Storage) DataDir (outside the web root) in settings/override/exppackageregistry.ini.append.php, and the vhost rules of doc/hosting.md.
 
-  Composer: `se7enxweb/exp_package_registry` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_package_registry` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_package_registry)
 
   </details>
 
@@ -975,11 +975,9 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   <details><summary>⏳ Status pending</summary>
 
-  One command to install Exponential: install, log in, go live.
+  One line to a running Exponential site. The Exponential Installer downloads, verifies, installs, configures and serves Exponential, the open source PHP content management system, then checks that the front page answers and that the administrator can log in ...
 
-  On a terminal you get five seconds to choose something else: Quickstart / Site package / Custom install / Pick a recipe / Plan only. Without a terminal, or with --yes, quickstart runs.
-
-  IIS with PHP over FastCGI as Administrator. installer.bat runs only the install.ps1 whose sha256 it pins, and passes every option and the exit code through. Details: docs/en/windows.md.
+  Every step is checked before it runs and applied only when needed, so running the same command twice is safe, and a run that stopped halfway continues where it left off.
 
   Composer: `se7enxweb/exponential-installer` · PHP )=8.1 · License: GPL-2.0-or-later · PHP
 
@@ -1049,7 +1047,7 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   The pages adapt to the room they get: between the admin's two side panels each package becomes a card (narrow layout).
 
-  Composer: `se7enxweb/ezupdate` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/ezupdate` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/ezupdate)
 
   </details>
 
@@ -1063,7 +1061,7 @@ Tools to install, upgrade and run Exponential: the one-command installer, Compos
 
   The XML structure of each action is defined by the handler. The proccess definition will be executed step by step downwards from top.
 
-  Composer: `se7enxweb/ezxmlinstaller-ls` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezxmlinstaller`
+  Composer: `se7enxweb/ezxmlinstaller-ls` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezxmlinstaller` · [Packagist](https://packagist.org/packages/se7enxweb/ezxmlinstaller-ls)
 
   </details>
 
@@ -1115,7 +1113,7 @@ The documentation sites, books, the project portals and community repositories. 
 
   Download archives (.tar.gz and .zip) are generated automatically and served from /trunk/.
 
-  Build logs are written to build/log/doxygen-{,ns-,basic-}build.log and warnings to build/log/doxygen-{,ns-,basic-}warnings.log.
+  Also: /call-in-api/, the install and upgrade call-in API of install.exponential.earth (POST /api/v1/telemetry, its schema and its public aggregates).
 
   PHP
 
@@ -1203,7 +1201,7 @@ The documentation sites, books, the project portals and community repositories. 
 
 - [exp_doc](https://github.com/se7enxweb/exp_doc) - Exponential documentation site: content classes, import of the static docs, Classic (doc2025) and Modern (doc2026) designs.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   The Exponential documentation site as an Exponential site: the static documentation export  imported into content classes made for documentation, shown in two designs.
 
@@ -1273,7 +1271,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [cjw_multisite-ezpackage](https://github.com/se7enxweb/cjw_multisite-ezpackage) - Exponential : CJW : Site Installer packages : CJW MultiSite is The Offical Design of CJW Network / JAC Systems for Exponential 6.0.15+ : Site Content Packages and SiteAccess Configuration.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   The source of CJW Multisite, the starter site package of the CJW Themes Jumper design (design starter) for Exponential: one folder per package, unpacked.
 
@@ -1285,15 +1283,15 @@ Site packages install a complete site with content classes, content and design t
 
   </details>
 
-- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - The 7x DiggClone Project now provides a working clone of the next generation social news website digg.one which is powered by the Linux (OS) + PHP (Language) + MySQL (Database) + Exponential 6 (CMS Application) under ...
+- [clone.digg.one](https://github.com/se7enxweb/clone.digg.one) - DiggClone, the social news website engine behind digg.one social network, as one free / open turnkey product powered at the core by Exponential 6.0.15 with features like submit, digg, upcoming and popular stories ...
 
   <details><summary>⏳ Status pending</summary>
 
-  Exponential has made it beyond it's end of life in 2021 and survived. Current releases are primarily aimed at easing the requirements to support current versions of the PHP language like PHP 8.2 and 8.3.
+  diggClone is the complete social news website behind digg.one, packaged as one installable product. Members submit links and stories, digg the ones they like, discuss them in comments and follow the categories and members they care about.
 
-  Exponential with a full complement of all popular and available PHP extensions installed like SQLite3 users no longer require a dedicated database server anymore with Exponential 6.
+  This repository is the whole solution, ready to install and ship to production: the Exponential 6.0.15 kernel, the same shared design and extensions digg.one runs, the site settings, a Composer project that pulls in every package the site uses, and a clean ...
 
-  Composer: `se7enxweb/clone.digg.one` · PHP ^7.4 or ^8.1 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/clone.digg.one` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -1305,13 +1303,13 @@ Site packages install a complete site with content classes, content and design t
 
   Exponential with a full complement of all popular and available PHP extensions installed like SQLite3 users no longer require a dedicated database server anymore with Exponential 6.
 
-  Composer: `se7enxweb/sevenx_hacker-news-delta-clone` · PHP ^7.4 or ^8.1 · License: GPL-2.0-or-later · JavaScript
+  Composer: `se7enxweb/sevenx_hacker-news-delta-clone` · PHP ^7.4 or ^8.1 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_hacker-news-delta-clone)
 
   </details>
 
 - [exp_app_market-ezpackage](https://github.com/se7enxweb/exp_app_market-ezpackage) - Exponential package of exp_app_market.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   The Exponential package (.ezpkg) of se7enxweb/exp_app_market, the App Market (paid apps) of the store sites, for sites installed from packages (the setup wizard, the package servers).
 
@@ -1323,7 +1321,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [exp_app_store-ezpackage](https://github.com/se7enxweb/exp_app_store-ezpackage) - The Exponential package (.ezpkg) of the exp_app_store extension.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   The Exponential package (.ezpkg) of se7enxweb/exp_app_store, the App Store of the administration, for sites installed from packages (the setup wizard, the package servers).
 
@@ -1335,7 +1333,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [ezcomments-ezpackage](https://github.com/se7enxweb/ezcomments-ezpackage) - EZ Comments introduces a number features which extend the functionality for commenting on content online. These features are the following: the possibility of editing own & other's comments better anonymous users ...
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>☑️ Officially Approved</summary>
 
   PHP · Fork of `ezsystems/ezcomments`
 
@@ -1345,13 +1343,13 @@ Site packages install a complete site with content classes, content and design t
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Composer: `se7enxweb/ezdemo` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezdemo-ls-extension`
+  Composer: `se7enxweb/ezdemo` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezdemo-ls-extension` · [Packagist](https://packagist.org/packages/se7enxweb/ezdemo)
 
   </details>
 
 - [ezdemo-ezpackage](https://github.com/se7enxweb/ezdemo-ezpackage) - Exponential demo design, released with Exponential Etna (4.7), for 5.x see also corresponding DemoBundle.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   Smarty · Fork of `ezsystems/ezdemo`
 
@@ -1359,7 +1357,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [ezflow-ezpackage](https://github.com/se7enxweb/ezflow-ezpackage) - Dynamic Content Layouts.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
 
   PHP · Fork of `ezsystems/ezflow`
 
@@ -1367,15 +1365,15 @@ Site packages install a complete site with content classes, content and design t
 
 - [ezgmaplocation-ezpackage](https://github.com/se7enxweb/ezgmaplocation-ezpackage) - Exponential Google Mapping Location solution within an extension.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
-  PHP · Fork of `ezsystems/ezgmaplocation`
+  PHP · Fork of `ezsystems/ezgmaplocation` · [Packagist](https://packagist.org/packages/se7enxweb/bcgmaplocation)
 
   </details>
 
 - [ezpaypal-ezpackage](https://github.com/se7enxweb/ezpaypal-ezpackage) - Exponential eZ PayPal eCommerce Solution Package : The ezpaypal Extension and Package Configuration. We Wecome Your Change Requests, File an issue today!
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
 
   This is the basic structure of a repository containing the build structure of an example extension package this one just happens to be programed in package xml data to install ezpaypal v1.2.0 (stable).
 
@@ -1387,9 +1385,9 @@ Site packages install a complete site with content classes, content and design t
 
 - [ezstarrating-ezpackage](https://github.com/se7enxweb/ezstarrating-ezpackage) - Star Rating is an extension that allows the addition of a rating system to Exponential content objects via a dedicated datatype. The current version allows ratings between 1 and 5 stars; users can vote once per session.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
-  PHP · Fork of `ezsystems/ezstarrating`
+  PHP · Fork of `ezsystems/ezstarrating` · [Packagist](https://packagist.org/packages/brookinsconsulting/ezstarrating)
 
   </details>
 
@@ -1397,13 +1395,13 @@ Site packages install a complete site with content classes, content and design t
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Composer: `se7enxweb/ezwebin` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwebin-ls-extension`
+  Composer: `se7enxweb/ezwebin` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwebin-ls-extension` · [Packagist](https://packagist.org/packages/se7enxweb/ezwebin)
 
   </details>
 
 - [ezwebin-ezpackage](https://github.com/se7enxweb/ezwebin-ezpackage) - Future home of a refreshed design extension for Exponential.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   Smarty · Fork of `ezsystems/ezwebin`
 
@@ -1411,7 +1409,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [ezwt-ezpackage](https://github.com/se7enxweb/ezwt-ezpackage) - Exponential website toolbar extension. Great for editing small to medium sized website content by untrained end users.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
 
   Smarty · Fork of `ezsystems/ezwt`
 
@@ -1419,7 +1417,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [plain_site-ezpackage](https://github.com/se7enxweb/plain_site-ezpackage) - Source of the Plain site package (plain_site) for Exponential.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   The source of Plain site, the stripped site package of Exponential: one folder per package, unpacked. The setup wizard, the kickstarter and exp:install download the built archive (.ezpkg) from the package server, exponential.packages.exponential.earth; this ...
 
@@ -1431,7 +1429,7 @@ Site packages install a complete site with content classes, content and design t
 
 - [sevenx-ezpackage](https://github.com/se7enxweb/sevenx-ezpackage) - Exponential : 7x : Site Installer packages : 7x MultiSite is The Offical Default Design of Exponential 6.0.15+ : Site Package + Extensions and Package Configuration. We Wecome Your Change Requests, File an issue today!
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   The source of the 7x site packages of Exponential: one folder per package, unpacked. The setup wizard, the kickstarter and exp:install download the built archives (.ezpkg) from the package server, exponential.packages.exponential.earth; this repository is ...
 
@@ -1449,7 +1447,7 @@ Site packages install a complete site with content classes, content and design t
 
   With this kernel datatype override installed and enabled you can finally use this as a object attribute for displaying a vote and vote count features on the webpage.
 
-  Composer: `se7enxweb/sevenx_digg` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_digg` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_digg)
 
   </details>
 
@@ -1461,7 +1459,7 @@ Site packages install a complete site with content classes, content and design t
 
   With this kernel datatype override installed and enabled you can finally use this as a object attribute for displaying a vote and vote count features on the webpage.
 
-  Composer: `se7enxweb/sevenx_diggclone` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty
+  Composer: `se7enxweb/sevenx_diggclone` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_diggclone)
 
   </details>
 
@@ -1471,7 +1469,7 @@ Site packages install a complete site with content classes, content and design t
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/sevenx_hacker-news-delta` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty
+  Composer: `se7enxweb/sevenx_hacker-news-delta` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_hacker-news-delta)
 
   </details>
 
@@ -1483,7 +1481,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/accolorpicker` · License: GPL-2.0 · JavaScript · Fork of `trentinodigitale/accolorpicker`
+  Composer: `se7enxweb/accolorpicker` · License: GPL-2.0 · JavaScript · Fork of `trentinodigitale/accolorpicker` · [Packagist](https://packagist.org/packages/se7enxweb/accolorpicker)
 
   </details>
 
@@ -1519,15 +1517,21 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcgmapslocation` · PHP )=7.4 · License: GPL-2.0+ · Smarty · Fork of `brookinsconsulting/bcgmapslocation`
+  Composer: `se7enxweb/bcgmapslocation` · PHP )=7.4 · License: GPL-2.0+ · Smarty · Fork of `brookinsconsulting/bcgmapslocation` · [Packagist](https://packagist.org/packages/se7enxweb/bcgmapslocation)
 
   </details>
 
-- [bcimagealias](https://github.com/se7enxweb/bcimagealias) - BC Image Alias is an extension based solution which provides a useful set of tools to manipulate, create and remove content object image attribute, image alias, image variation, image files (Image Aliases) in ...
+- [bcimagealias](https://github.com/se7enxweb/bcimagealias) - Deprecated in Exponential 6.0.15 — replaced by the kernel's on-demand image aliases. Final release 0.0.27 for Exponential 6.0.14 and earlier: create, regenerate and remove image aliases per object, node or subtree.
 
-  <details><summary>☑️ Officially Approved</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
 
-  Composer: `se7enxweb/bcimagealias` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcimagealias`
+  Official status: Officially Approved for Exponential 6 (6.0.14 and earlier).
+
+  Also in the kernel: status with pause, resume and cancel of bulk runs, --since and --limit, --queue to run as an expqueue job, resync from a source installation for staging sites, the log imagealias.log, and WebP/AVIF variants per alias.
+
+  Aliases this extension already made stay on disk; the kernel serves an alias that exists from its storage path.
+
+  Composer: `se7enxweb/bcimagealias` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcimagealias` · [Packagist](https://packagist.org/packages/se7enxweb/bcimagealias)
 
   </details>
 
@@ -1563,7 +1567,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcsmoothgallery` · PHP )=5.0.0 · License: GPL-2.0+ · JavaScript · Fork of `brookinsconsulting/bcsmoothgallery`
+  Composer: `se7enxweb/bcsmoothgallery` · PHP )=5.0.0 · License: GPL-2.0+ · JavaScript · Fork of `brookinsconsulting/bcsmoothgallery` · [Packagist](https://packagist.org/packages/se7enxweb/bcsmoothgallery)
 
   </details>
 
@@ -1577,7 +1581,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Officially Deprecated for Exponential 6 (replaced by -).
 
-  Composer: `se7enxweb/bctoplevelnode` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bctoplevelnode` · Replaced by `-`
+  Composer: `se7enxweb/bctoplevelnode` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bctoplevelnode` · Replaced by `-` · [Packagist](https://packagist.org/packages/se7enxweb/bctoplevelnode)
 
   </details>
 
@@ -1591,7 +1595,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This is helpful and useful for distinguishing website from others with just the default urlalias_compat configuration using underscores in their urls.
 
-  Composer: `se7enxweb/bcurlaliaswithdash` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcurlaliaswithdash`
+  Composer: `se7enxweb/bcurlaliaswithdash` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcurlaliaswithdash` · [Packagist](https://packagist.org/packages/se7enxweb/bcurlaliaswithdash)
 
   </details>
 
@@ -1599,7 +1603,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bfsurveyfile` · License: GPL-2.0-only · PHP · Fork of `Opencontent/bfsurveyfile`
+  Composer: `se7enxweb/bfsurveyfile` · License: GPL-2.0-only · PHP · Fork of `Opencontent/bfsurveyfile` · [Packagist](https://packagist.org/packages/se7enxweb/bfsurveyfile)
 
   </details>
 
@@ -1621,7 +1625,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension adds a new datatype, a new fetch, admin templates to provide an AJAX-based calendar control, and some supporting components.
 
-  Composer: `se7enxweb/blendcalendar` · PHP )=8.0 · JavaScript · Fork of `mugoweb/BlendCalendar`
+  Composer: `se7enxweb/blendcalendar` · PHP )=8.0 · JavaScript · Fork of `mugoweb/BlendCalendar` · [Packagist](https://packagist.org/packages/se7enxweb/blendcalendar)
 
   </details>
 
@@ -1629,7 +1633,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ca_glossary` · PHP )=8.0 · PHP · Fork of `heliopsis/ca_glossary`
+  Composer: `se7enxweb/ca_glossary` · PHP )=8.0 · PHP · Fork of `heliopsis/ca_glossary` · [Packagist](https://packagist.org/packages/se7enxweb/ca_glossary)
 
   </details>
 
@@ -1637,7 +1641,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/calendar2` · PHP )=8.0 · JavaScript · Fork of `mugoweb/calendar2`
+  Composer: `se7enxweb/calendar2` · PHP )=8.0 · JavaScript · Fork of `mugoweb/calendar2` · [Packagist](https://packagist.org/packages/se7enxweb/calendar2)
 
   </details>
 
@@ -1655,7 +1659,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Adds locations to content when they are created dynamicaly via workflow event. Great for savy developers!
 
-  Composer: `se7enxweb/createmultiplelocationruleevent` · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/createmultiplelocationruleevent`
+  Composer: `se7enxweb/createmultiplelocationruleevent` · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/createmultiplelocationruleevent` · [Packagist](https://packagist.org/packages/se7enxweb/createmultiplelocationruleevent)
 
   </details>
 
@@ -1663,7 +1667,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/cryptemail` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/cryptemail`
+  Composer: `se7enxweb/cryptemail` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/cryptemail` · [Packagist](https://packagist.org/packages/se7enxweb/cryptemail)
 
   </details>
 
@@ -1677,7 +1681,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Uncompress the archive in your Exponential extension/ folder.
 
-  Composer: `se7enxweb/eabhtml5` · PHP )=8.0 · Smarty · Fork of `eab-dev/eabhtml5`
+  Composer: `se7enxweb/eabhtml5` · PHP )=8.0 · Smarty · Fork of `eab-dev/eabhtml5` · [Packagist](https://packagist.org/packages/se7enxweb/eabhtml5)
 
   </details>
 
@@ -1691,7 +1695,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This version requires Exponential 4 or Exponential 5 Legacy Edition. The original version requires Exponential 3.
 
-  Composer: `se7enxweb/eabweather` · PHP )=8.0 · PHP · Fork of `eab-dev/weather`
+  Composer: `se7enxweb/eabweather` · PHP )=8.0 · PHP · Fork of `eab-dev/weather` · [Packagist](https://packagist.org/packages/se7enxweb/eabweather)
 
   </details>
 
@@ -1707,7 +1711,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Composer: `se7enxweb/enhancedezbinaryfile` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/enhancedezbinaryfile`
+  Composer: `se7enxweb/enhancedezbinaryfile` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/enhancedezbinaryfile` · [Packagist](https://packagist.org/packages/se7enxweb/enhancedezbinaryfile)
 
   </details>
 
@@ -1725,13 +1729,49 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   </details>
 
+- [exp_attribute_validation](https://github.com/se7enxweb/exp_attribute_validation) - Exponential extension: validation rules for existing content class fields, set in INI (pattern, length, words, range, allowed/forbidden values, unique, dates, required-if, URL/email/phone, custom rule classes).
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Extra validation rules for the fields of the content classes you already have, written in an INI file instead of a new datatype. A rule names a class, a field and a type; the editor sees its message next to the field, exactly where the kernel's own errors ...
+
+  The kernel checks what each datatype knows: a required field, the maximum length of a text line, the bounds of an integer, the shape of an email or ISBN field.
+
+  Composer: `se7enxweb/exp_attribute_validation` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_attribute_validation)
+
+  </details>
+
 - [exp_enhanced_link](https://github.com/se7enxweb/exp_enhanced_link) - Enhanced Link eZ4 datatype for Exponential 6.x, ported from the Netgen Ibexa field type.
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   exp_enhanced_link is an Exponential 4 datatype implementation of the ngenhancedlink field type. It is ported from the Netgen ibexa-fieldtype-enhanced-link package so that content classes and demo data using ngenhancedlink can be installed and rendered on ...
 
-  Composer: `se7enxweb/exp_enhanced_link` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_enhanced_link` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_enhanced_link)
+
+  </details>
+
+- [exp_image_filters](https://github.com/se7enxweb/exp_image_filters) - Exponential image alias filters for exact sizes: fill around the focal point, scale-min, pad/letterbox, borders, sharpen and strip, for GD and ImageMagick.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Image aliases that come out at exactly the size the design asks for: a 400 x 300 teaser is 400 x 300 for a landscape photo, a portrait photo and a tiny logo alike.
+
+  The extension adds nine filters to the two image converters of Exponential (GD and ImageMagick). They are written in image.ini like the built-in filters, work the same with both converters, and their result size is known before the file is made, so on-demand ...
+
+  Composer: `se7enxweb/exp_image_filters` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_image_filters)
+
+  </details>
+
+- [exp_share](https://github.com/se7enxweb/exp_share) - Exponential Share: one quiet Share button that opens a grid of sharing actions (copy, citation, Markdown, native share, email, social networks, QR code, print, GitHub Gist, anonymous pastebins), loaded on demand so page ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  One quiet Share button for any Exponential site. A click opens a grid of every way to pass the page on: copy the link, the title, a Markdown link or a citation, the phone's own share sheet, email, the social networks, a QR code, print, a GitHub Gist or an ...
+
+  That is all for a design that loads (StylesheetSettings) CSSFileList() and (JavaScriptSettings) JavaScriptList(): exp_share adds its button styles and loader to both lists. A design with lists of its own names adds the two files there (see INSTALL).
+
+  Composer: `se7enxweb/exp_share` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_share)
 
   </details>
 
@@ -1883,6 +1923,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>⏳ Status pending</summary>
 
+  Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See Awesome Exponential Platform.
+
   Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week.
 
   The status of each entry comes from the public metadata of its repository: the GitHub topics supported, approved, community or deprecated, else extra.exponential.status in composer.json, else in extension.xml.
@@ -1919,7 +1961,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/ez_sedit` · PHP )=8.0 · PHP · Fork of `crevillo/ez_sedit`
+  Composer: `se7enxweb/ez_sedit` · PHP )=8.0 · PHP · Fork of `crevillo/ez_sedit` · [Packagist](https://packagist.org/packages/se7enxweb/ez_sedit)
 
   </details>
 
@@ -1927,7 +1969,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezapprovetanta` · PHP )=8.0 · PHP · Fork of `crevillo/ezapprovetanta`
+  Composer: `se7enxweb/ezapprovetanta` · PHP )=8.0 · PHP · Fork of `crevillo/ezapprovetanta` · [Packagist](https://packagist.org/packages/se7enxweb/ezapprovetanta)
 
   </details>
 
@@ -1941,7 +1983,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   {exp_config} {ezscript_require array 'ezjsc::jquery', 'exp::core::shared', 'exp::io', 'exp::autosave'  } Exp.readyfunction $ { var as = new Exp.autosave.AutoSubmit{ form: '#editform', action ...
 
-  Composer: `se7enxweb/ezautosave` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezautosave`
+  Composer: `se7enxweb/ezautosave` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezautosave` · [Packagist](https://packagist.org/packages/se7enxweb/ezautosave)
 
   </details>
 
@@ -1971,7 +2013,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezcomments` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezcomments-ls-extension`
+  Composer: `se7enxweb/ezcomments` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezcomments-ls-extension` · [Packagist](https://packagist.org/packages/se7enxweb/ezcomments)
 
   </details>
 
@@ -1979,7 +2021,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/ezcopy` · PHP )=8.0 · PHP · Fork of `heliopsis/eZCopy`
+  Composer: `se7enxweb/ezcopy` · PHP )=8.0 · PHP · Fork of `heliopsis/eZCopy` · [Packagist](https://packagist.org/packages/se7enxweb/ezcopy)
 
   </details>
 
@@ -1993,7 +2035,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   PHP 5.3.x is required if you use the export system as it uses namespaces and some advanced features. Otherwise, the requirements are the same as for Exponential legacy.
 
-  Composer: `se7enxweb/ezdisqus` · License: GPL-3.0 · PHP · Fork of `bdunogier/ezdisqus`
+  Composer: `se7enxweb/ezdisqus` · License: GPL-3.0 · PHP · Fork of `bdunogier/ezdisqus` · [Packagist](https://packagist.org/packages/se7enxweb/ezdisqus)
 
   </details>
 
@@ -2001,7 +2043,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezevent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezevent`
+  Composer: `se7enxweb/ezevent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezevent` · [Packagist](https://packagist.org/packages/se7enxweb/ezevent)
 
   </details>
 
@@ -2027,7 +2069,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/ezexceed-site` · PHP )=8.0 · HTML · Fork of `brookinsconsulting/ezexceed-site`
+  Composer: `se7enxweb/ezexceed-site` · PHP )=8.0 · HTML · Fork of `brookinsconsulting/ezexceed-site` · [Packagist](https://packagist.org/packages/se7enxweb/ezexceed-site)
 
   </details>
 
@@ -2059,7 +2101,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/explayouts).
 
-  Composer: `se7enxweb/ezflow` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezflow-ls-extension` · Replaced by `se7enxweb/explayouts`
+  Composer: `se7enxweb/ezflow` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezflow-ls-extension` · Replaced by `se7enxweb/explayouts` · [Packagist](https://packagist.org/packages/se7enxweb/ezflow)
 
   </details>
 
@@ -2095,7 +2137,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   2. Upload the ezgmaplocation folder to the extensions folder in your Exponential installation.
 
-  Composer: `se7enxweb/ezgmaplocation` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezgmaplocation-ls-extension`
+  Composer: `se7enxweb/ezgmaplocation` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezgmaplocation-ls-extension` · [Packagist](https://packagist.org/packages/se7enxweb/ezgmaplocation)
 
   </details>
 
@@ -2109,7 +2151,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Q: Why do I get a message "The image is not loaded because of a server error." after I click 'Edit' button in image attribute? A: That is because there is a connection error. Please check log file to see the log.
 
-  Composer: `se7enxweb/ezie` · License: GPL-2.0-or-later · JavaScript · Fork of `ezsystems/ezie` · Replaced by `expimageeditor`
+  Composer: `se7enxweb/ezie` · License: GPL-2.0-or-later · JavaScript · Fork of `ezsystems/ezie` · Replaced by `expimageeditor` · [Packagist](https://packagist.org/packages/se7enxweb/ezie)
 
   </details>
 
@@ -2149,7 +2191,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Some problems are more common than others. The most common ones are listed in the FAQ.
 
-  Composer: `se7enxweb/ezlightbox` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezlightbox`
+  Composer: `se7enxweb/ezlightbox` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezlightbox` · [Packagist](https://packagist.org/packages/se7enxweb/ezlightbox)
 
   </details>
 
@@ -2159,7 +2201,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The mbpaex extension allows you to define a lifetime for how long passwords should be valid. Once a password has expired it the extension will ask the user to create a new password.
 
-  Composer: `se7enxweb/ezmbpaex` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezmbpaex`
+  Composer: `se7enxweb/ezmbpaex` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezmbpaex` · [Packagist](https://packagist.org/packages/se7enxweb/ezmbpaex)
 
   </details>
 
@@ -2181,7 +2223,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Two extensions we are working on did require HTTP requests support, and both needed proxy support. This class is used by both projects in order to avoid duplication.
 
-  Composer: `se7enxweb/ezphttprequest` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezphttprequest`
+  Composer: `se7enxweb/ezphttprequest` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezphttprequest` · [Packagist](https://packagist.org/packages/se7enxweb/ezphttprequest)
 
   </details>
 
@@ -2189,7 +2231,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezplanet` · PHP )=8.0 · PHP · Fork of `eab-dev/ezplanet`
+  Composer: `se7enxweb/ezplanet` · PHP )=8.0 · PHP · Fork of `eab-dev/ezplanet` · [Packagist](https://packagist.org/packages/se7enxweb/ezplanet)
 
   </details>
 
@@ -2197,7 +2239,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/ezpm` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/ezpm` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/ezpm)
 
   </details>
 
@@ -2225,7 +2267,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezpublish-newrelic` · PHP )=5.3.0 · License: NOASSERTION · PHP · Fork of `Opencontent/ezpublish-newrelic`
+  Composer: `se7enxweb/ezpublish-newrelic` · PHP )=5.3.0 · License: NOASSERTION · PHP · Fork of `Opencontent/ezpublish-newrelic` · [Packagist](https://packagist.org/packages/se7enxweb/ezpublish-newrelic)
 
   </details>
 
@@ -2273,7 +2315,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezrss2` · PHP )=8.0 · PHP · Fork of `dspe/eZRSS2`
+  Composer: `se7enxweb/ezrss2` · PHP )=8.0 · PHP · Fork of `dspe/eZRSS2` · [Packagist](https://packagist.org/packages/se7enxweb/ezrss2)
 
   </details>
 
@@ -2305,7 +2347,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezsi` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezsi`
+  Composer: `se7enxweb/ezsi` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezsi` · [Packagist](https://packagist.org/packages/se7enxweb/ezsi)
 
   </details>
 
@@ -2321,7 +2363,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   (if you already have the (ExtensionSettings) block, just add the second line)
 
-  Composer: `se7enxweb/ezstarrating` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezstarrating-ls-extension`
+  Composer: `se7enxweb/ezstarrating` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezstarrating-ls-extension` · [Packagist](https://packagist.org/packages/se7enxweb/ezstarrating)
 
   </details>
 
@@ -2351,7 +2393,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   (sql/postgresql/schema.sql plus indices.sql, and sql/oracle/schema.sql, for the other databases.) The classes can also be imported in Setup ) Packages ) Import new package from extension/ezsurvey/packages/.
 
-  Composer: `se7enxweb/ezsurvey` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `ezsystems/ezsurvey`
+  Composer: `se7enxweb/ezsurvey` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `ezsystems/ezsurvey` · [Packagist](https://packagist.org/packages/se7enxweb/ezsurvey)
 
   </details>
 
@@ -2361,7 +2403,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Create a map in Exponential with links to objects that have a geographical location as tag. This extension builds on the eZTags extension.
 
-  Composer: `se7enxweb/eztagmaps` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/eztagmaps`
+  Composer: `se7enxweb/eztagmaps` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/eztagmaps` · [Packagist](https://packagist.org/packages/se7enxweb/eztagmaps)
 
   </details>
 
@@ -2375,7 +2417,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The original notes, with older details, are in doc/INSTALL.md.
 
-  Composer: `se7enxweb/eztags` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/eztags`
+  Composer: `se7enxweb/eztags` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/eztags` · [Packagist](https://packagist.org/packages/se7enxweb/eztags)
 
   </details>
 
@@ -2383,7 +2425,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezteamroom` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezteamroom`
+  Composer: `se7enxweb/ezteamroom` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezteamroom` · [Packagist](https://packagist.org/packages/se7enxweb/ezteamroom)
 
   </details>
 
@@ -2393,7 +2435,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   A complete solution of tools for cleaning with Tidy the HTML code generated by Exponential 4.
 
-  Composer: `se7enxweb/eztidy` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/eztidy`
+  Composer: `se7enxweb/eztidy` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/eztidy` · [Packagist](https://packagist.org/packages/se7enxweb/eztidy)
 
   </details>
 
@@ -2417,7 +2459,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Edit classes and add attributes using the relevant datatype.
 
-  Composer: `se7enxweb/ezuniquedatatypes` · License: GPL-2.0 · PHP · Fork of `eab-dev/ezuniquedatatypes`
+  Composer: `se7enxweb/ezuniquedatatypes` · License: GPL-2.0 · PHP · Fork of `eab-dev/ezuniquedatatypes` · [Packagist](https://packagist.org/packages/se7enxweb/ezuniquedatatypes)
 
   </details>
 
@@ -2437,7 +2479,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
 - [ezurlfilterchinese](https://github.com/se7enxweb/ezurlfilterchinese) - Exponential URL Filter for Chinese websites.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   This project is provided as is, completely free of use and charge.
 
@@ -2515,7 +2557,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   hwgroupsa overrides two kernel files ezsiteaccess.php and ezini.php to push the subdirectory's settings further referred to as "sub-siteaccess settings" to the settings override array.
 
-  Composer: `se7enxweb/hwgroupsa` · PHP )=8.0 · PHP · Fork of `holzweg/hwgroupsa`
+  Composer: `se7enxweb/hwgroupsa` · PHP )=8.0 · PHP · Fork of `holzweg/hwgroupsa` · [Packagist](https://packagist.org/packages/se7enxweb/hwgroupsa)
 
   </details>
 
@@ -2529,7 +2571,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The Settings Manager allows you to comfortably compare the values set in the individual siteaccess settings, default and override settings, provided by a filterable / searchable grid view powered by ExtJS.
 
-  Composer: `se7enxweb/hwsettingsmanager` · PHP )=8.0 · PHP · Fork of `holzweg/hwsettingsmanager`
+  Composer: `se7enxweb/hwsettingsmanager` · PHP )=8.0 · PHP · Fork of `holzweg/hwsettingsmanager` · [Packagist](https://packagist.org/packages/se7enxweb/hwsettingsmanager)
 
   </details>
 
@@ -2539,7 +2581,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `interline/ilpedibus-ls` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ilpedibus`
+  Composer: `interline/ilpedibus-ls` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ilpedibus` · [Packagist](https://packagist.org/packages/interline/ilpedibus-ls)
 
   </details>
 
@@ -2547,7 +2589,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `interline/ilpedibus_reserved_area-ls` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ilpedibus_reserved_area`
+  Composer: `interline/ilpedibus_reserved_area-ls` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ilpedibus_reserved_area` · [Packagist](https://packagist.org/packages/interline/ilpedibus_reserved_area-ls)
 
   </details>
 
@@ -2569,13 +2611,13 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension has been created to avoid the use of nodeID or objectID within configuration (any ini) and also override.ini (not documented but override are working on remote id condition).
 
-  Composer: `se7enxweb/jcremoteid` · License: GPL-2.0 · PHP · Fork of `Opencontent/jcremoteid`
+  Composer: `se7enxweb/jcremoteid` · License: GPL-2.0 · PHP · Fork of `Opencontent/jcremoteid` · [Packagist](https://packagist.org/packages/se7enxweb/jcremoteid)
 
   </details>
 
 - [jdfilter](https://github.com/se7enxweb/jdfilter) - URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess to create URLs based on the English object names.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   URL Alias Filter for multilingual Exponential websites with a Chinese siteaccess. Will create URLs for Chinese translation of an object using (by default) the English name of the object, if an English translation exists. See
 
@@ -2589,7 +2631,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/jvembedtag` · License: MIT · PHP · Fork of `brookinsconsulting/jvembedtag`
+  Composer: `se7enxweb/jvembedtag` · License: MIT · PHP · Fork of `brookinsconsulting/jvembedtag` · [Packagist](https://packagist.org/packages/se7enxweb/jvembedtag)
 
   </details>
 
@@ -2603,7 +2645,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The Exponential legacy installer places the package in extension/keymedia, and Composer installs keyteqlabs/ezote too.
 
-  Composer: `se7enxweb/keymedia-extension` · PHP )=8.0 · JavaScript · Fork of `KeyteqLabs/keymedia-extension`
+  Composer: `se7enxweb/keymedia-extension` · PHP )=8.0 · JavaScript · Fork of `KeyteqLabs/keymedia-extension` · [Packagist](https://packagist.org/packages/se7enxweb/keymedia-extension)
 
   </details>
 
@@ -2625,7 +2667,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/less_css` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/less_css`
+  Composer: `se7enxweb/less_css` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/less_css` · [Packagist](https://packagist.org/packages/se7enxweb/less_css)
 
   </details>
 
@@ -2667,7 +2709,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/mugo_calendar` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_calendar`
+  Composer: `se7enxweb/mugo_calendar` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_calendar` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_calendar)
 
   </details>
 
@@ -2697,7 +2739,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The TTL of your widget can be set in your custom PHP function or in an INI file.
 
-  Composer: `se7enxweb/mugo_esi` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_esi`
+  Composer: `se7enxweb/mugo_esi` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_esi` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_esi)
 
   </details>
 
@@ -2709,7 +2751,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Note: The extension uses the SiteURL in site.ini setting to generate the pdf, please make sure it is correct pointing to the current host url.
 
-  Composer: `se7enxweb/mugo_wkhtmltopdf` · PHP )=5.0.0 · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_wkhtmltopdf`
+  Composer: `se7enxweb/mugo_wkhtmltopdf` · PHP )=5.0.0 · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_wkhtmltopdf` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_wkhtmltopdf)
 
   </details>
 
@@ -2761,7 +2803,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/netgen-hideuntildate` · License: GPL-2.0-only · PHP · Fork of `netgen/hideuntildate`
+  Composer: `se7enxweb/netgen-hideuntildate` · License: GPL-2.0-only · PHP · Fork of `netgen/hideuntildate` · [Packagist](https://packagist.org/packages/se7enxweb/netgen-hideuntildate)
 
   </details>
 
@@ -2775,7 +2817,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Netgen Comments is technically built on top of eZ Comments, so it requires it. All the configuration is done in eZ Comments extension, Netgen Comments uses already available settings and honors them.
 
-  Composer: `se7enxweb/ngcomments` · License: GPL-2.0 · Smarty · Fork of `netgen/ngcomments`
+  Composer: `se7enxweb/ngcomments` · License: GPL-2.0 · Smarty · Fork of `netgen/ngcomments` · [Packagist](https://packagist.org/packages/se7enxweb/ngcomments)
 
   </details>
 
@@ -2783,7 +2825,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nglanguageswitcher` · License: GPL-2.0 · PHP · Fork of `netgen/nglanguageswitcher`
+  Composer: `se7enxweb/nglanguageswitcher` · License: GPL-2.0 · PHP · Fork of `netgen/nglanguageswitcher` · [Packagist](https://packagist.org/packages/se7enxweb/nglanguageswitcher)
 
   </details>
 
@@ -2807,7 +2849,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   All configuration is done through one ini file (ngopengraph.ini), allowing for very simple and painless installation and flexible use.
 
-  Composer: `se7enxweb/ngopengraph` · License: GPL-2.0 · PHP · Fork of `Opencontent/ngopengraph`
+  Composer: `se7enxweb/ngopengraph` · License: GPL-2.0 · PHP · Fork of `Opencontent/ngopengraph` · [Packagist](https://packagist.org/packages/se7enxweb/ngopengraph)
 
   </details>
 
@@ -2835,7 +2877,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   After that you need to create the group in ngresponsiveimages.ini file for each image alias in your Exponential installation that you would like to make responsive.
 
-  Composer: `se7enxweb/ngresponsiveimages` · License: GPL-2.0 · Smarty · Fork of `netgen/ngresponsiveimages`
+  Composer: `se7enxweb/ngresponsiveimages` · License: GPL-2.0 · Smarty · Fork of `netgen/ngresponsiveimages` · [Packagist](https://packagist.org/packages/se7enxweb/ngresponsiveimages)
 
   </details>
 
@@ -2843,7 +2885,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/nutriretrento` · PHP )=8.0 · JavaScript · Fork of `OpencontentCoop/nutriretrento`
+  Composer: `se7enxweb/nutriretrento` · PHP )=8.0 · JavaScript · Fork of `OpencontentCoop/nutriretrento` · [Packagist](https://packagist.org/packages/se7enxweb/nutriretrento)
 
   </details>
 
@@ -2851,7 +2893,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_content_class_diff` · PHP )=8.0 · PHP · Fork of `nxc/nxc_content_class_diff`
+  Composer: `se7enxweb/nxc_content_class_diff` · PHP )=8.0 · PHP · Fork of `nxc/nxc_content_class_diff` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_content_class_diff)
 
   </details>
 
@@ -2861,7 +2903,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_dibs_gw` · PHP )=8.0 · PHP · Fork of `nxc/nxc_dibs_gw`
+  Composer: `se7enxweb/nxc_dibs_gw` · PHP )=8.0 · PHP · Fork of `nxc/nxc_dibs_gw` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_dibs_gw)
 
   </details>
 
@@ -2877,7 +2919,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   See the file doc/es-include.txt for more information on this function and its implementations.
 
-  Composer: `se7enxweb/nxc_esi` · PHP )=8.0 · PHP · Fork of `nxc/nxc_esi`
+  Composer: `se7enxweb/nxc_esi` · PHP )=8.0 · PHP · Fork of `nxc/nxc_esi` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_esi)
 
   </details>
 
@@ -2887,7 +2929,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This is extendedattribte filter, which allows you to use as many extended attribute filters, as you wish (Exponential kernel limitation - only one extended attributefilter per fetch).
 
-  Composer: `se7enxweb/nxc_extendedfilter` · PHP )=8.0 · PHP · Fork of `nxc/nxc_extendedfilter`
+  Composer: `se7enxweb/nxc_extendedfilter` · PHP )=8.0 · PHP · Fork of `nxc/nxc_extendedfilter` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_extendedfilter)
 
   </details>
 
@@ -2897,7 +2939,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension provides keybord shortcuts for: - editing the content node - saving the draft - discarding the draft - previewing the draft - publishing the draft
 
-  Composer: `se7enxweb/nxc_hotkeys` · PHP )=8.0 · JavaScript · Fork of `nxc/nxc_hotkeys`
+  Composer: `se7enxweb/nxc_hotkeys` · PHP )=8.0 · JavaScript · Fork of `nxc/nxc_hotkeys` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_hotkeys)
 
   </details>
 
@@ -2905,7 +2947,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/nxc_images` · PHP )=8.0 · Smarty · Fork of `nxc/nxc_images`
+  Composer: `se7enxweb/nxc_images` · PHP )=8.0 · Smarty · Fork of `nxc/nxc_images` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_images)
 
   </details>
 
@@ -2913,7 +2955,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_pdfgallery` · PHP )=8.0 · PHP · Fork of `nxc/nxc_pdfgallery`
+  Composer: `se7enxweb/nxc_pdfgallery` · PHP )=8.0 · PHP · Fork of `nxc/nxc_pdfgallery` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_pdfgallery)
 
   </details>
 
@@ -2925,7 +2967,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/powercontent).
 
-  Composer: `se7enxweb/nxc_powercontent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `nxc/nxc_powercontent` · Replaced by `se7enxweb/powercontent`
+  Composer: `se7enxweb/nxc_powercontent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `nxc/nxc_powercontent` · Replaced by `se7enxweb/powercontent` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_powercontent)
 
   </details>
 
@@ -2939,7 +2981,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   $config = $t-)getEML(); nxcSerenata::get()-)send( ' ', $config ); // or $t-)send( ' ' );
 
-  Composer: `se7enxweb/nxc_serenata` · PHP )=8.0 · PHP · Fork of `nxc/nxc_serenata`
+  Composer: `se7enxweb/nxc_serenata` · PHP )=8.0 · PHP · Fork of `nxc/nxc_serenata` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_serenata)
 
   </details>
 
@@ -2955,7 +2997,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Read the FAQ - Some problems are more common than others. The most common ones are listed in the the doc/FAQ.
 
-  Composer: `nxc/nxc_social_networks` · License: GPL-2.0 · PHP · Fork of `nxc/nxc_social_networks`
+  Composer: `nxc/nxc_social_networks` · License: GPL-2.0 · PHP · Fork of `nxc/nxc_social_networks` · [Packagist](https://packagist.org/packages/nxc/nxc_social_networks)
 
   </details>
 
@@ -2969,7 +3011,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_sso` · PHP )=8.0 · PHP · Fork of `nxc/nxc_sso`
+  Composer: `se7enxweb/nxc_sso` · PHP )=8.0 · PHP · Fork of `nxc/nxc_sso` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_sso)
 
   </details>
 
@@ -2981,7 +3023,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   There are 2 limitation groups: - matching (string should pass each of this type limitations) - not matching (string sholdnt pass each of this type limitations)
 
-  Composer: `se7enxweb/nxc_string` · PHP )=8.0 · PHP · Fork of `nxc/nxc_string`
+  Composer: `se7enxweb/nxc_string` · PHP )=8.0 · PHP · Fork of `nxc/nxc_string` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_string)
 
   </details>
 
@@ -2995,7 +3037,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Example: $cache = new nxcCache( 'key' ); $cache-)store( 'content' ); $content = $cache-)getContent(); $cache-)setIndexList( array( 'test' =) 1 ) ); nxcCache::clearByIndexList( array( 'test' =) 1 ) );
 
-  Composer: `se7enxweb/nxc_tools` · PHP )=8.0 · PHP · Fork of `nxc/nxc_tools`
+  Composer: `se7enxweb/nxc_tools` · PHP )=8.0 · PHP · Fork of `nxc/nxc_tools` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_tools)
 
   </details>
 
@@ -3003,7 +3045,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_world_map` · PHP )=8.0 · PHP · Fork of `nxc/nxc_world_map`
+  Composer: `se7enxweb/nxc_world_map` · PHP )=8.0 · PHP · Fork of `nxc/nxc_world_map` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_world_map)
 
   </details>
 
@@ -3017,7 +3059,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Original credits go to Sebastiaan Van der Vliet who originally designed this extension.
 
-  Composer: `se7enxweb/objectrelationbrowse` · License: GPL-2.0 · PHP · Fork of `lolautruche/objectrelationbrowse`
+  Composer: `se7enxweb/objectrelationbrowse` · License: GPL-2.0 · PHP · Fork of `lolautruche/objectrelationbrowse` · [Packagist](https://packagist.org/packages/se7enxweb/objectrelationbrowse)
 
   </details>
 
@@ -3041,7 +3083,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocbinarynullparser` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocbinarynullparser`
+  Composer: `se7enxweb/ocbinarynullparser` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocbinarynullparser` · [Packagist](https://packagist.org/packages/se7enxweb/ocbinarynullparser)
 
   </details>
 
@@ -3065,7 +3107,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/occhangeobjectdate` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occhangeobjectdate`
+  Composer: `se7enxweb/occhangeobjectdate` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occhangeobjectdate` · [Packagist](https://packagist.org/packages/se7enxweb/occhangeobjectdate)
 
   </details>
 
@@ -3101,7 +3143,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/occpsauth` · PHP )=8.0 · PHP · Fork of `OpencontentCoop/occpsauth`
+  Composer: `se7enxweb/occpsauth` · PHP )=8.0 · PHP · Fork of `OpencontentCoop/occpsauth` · [Packagist](https://packagist.org/packages/se7enxweb/occpsauth)
 
   </details>
 
@@ -3133,7 +3175,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   These are the steps the extension was designed for. With the code as it is they do not complete (see Current state).
 
-  Composer: `se7enxweb/ocdropbox` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/ocdropbox`
+  Composer: `se7enxweb/ocdropbox` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/ocdropbox` · [Packagist](https://packagist.org/packages/se7enxweb/ocdropbox)
 
   </details>
 
@@ -3173,7 +3215,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Clear all caches (from admin 'Setup' tab or from command line).
 
-  Composer: `se7enxweb/ocevents` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocevents`
+  Composer: `se7enxweb/ocevents` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocevents` · [Packagist](https://packagist.org/packages/se7enxweb/ocevents)
 
   </details>
 
@@ -3221,7 +3263,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocmediaplayer` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ocmediaplayer`
+  Composer: `se7enxweb/ocmediaplayer` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ocmediaplayer` · [Packagist](https://packagist.org/packages/se7enxweb/ocmediaplayer)
 
   </details>
 
@@ -3237,7 +3279,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocmultibinary` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocmultibinary`
+  Composer: `se7enxweb/ocmultibinary` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocmultibinary` · [Packagist](https://packagist.org/packages/se7enxweb/ocmultibinary)
 
   </details>
 
@@ -3281,7 +3323,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocredirect` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocredirect`
+  Composer: `se7enxweb/ocredirect` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocredirect` · [Packagist](https://packagist.org/packages/se7enxweb/ocredirect)
 
   </details>
 
@@ -3289,7 +3331,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocrolestools` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocrolestools`
+  Composer: `se7enxweb/ocrolestools` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocrolestools` · [Packagist](https://packagist.org/packages/se7enxweb/ocrolestools)
 
   </details>
 
@@ -3297,7 +3339,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocrss` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocrss`
+  Composer: `se7enxweb/ocrss` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocrss` · [Packagist](https://packagist.org/packages/se7enxweb/ocrss)
 
   </details>
 
@@ -3329,7 +3371,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocsocialbuttons` · PHP )=8.0 · CSS · Fork of `OpencontentCoop/ocsocialbuttons`
+  Composer: `se7enxweb/ocsocialbuttons` · PHP )=8.0 · CSS · Fork of `OpencontentCoop/ocsocialbuttons` · [Packagist](https://packagist.org/packages/se7enxweb/ocsocialbuttons)
 
   </details>
 
@@ -3373,7 +3415,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This Exponential extension allows you to configure and send webhooks easily.
 
-  Composer: `se7enxweb/ocwebhookserver` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ocwebhookserver`
+  Composer: `se7enxweb/ocwebhookserver` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/ocwebhookserver` · [Packagist](https://packagist.org/packages/se7enxweb/ocwebhookserver)
 
   </details>
 
@@ -3395,7 +3437,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Who it is for: integrators who run or migrate an OpenPA site on Exponential 6.x, and developers who want to reuse its operators, fetch functions or workflow events.
 
-  Composer: `se7enxweb/openpa` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/openpa`
+  Composer: `se7enxweb/openpa` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/openpa` · [Packagist](https://packagist.org/packages/se7enxweb/openpa)
 
   </details>
 
@@ -3485,7 +3527,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owattributebackoffice` · PHP )=8.0 · JavaScript · Fork of `Open-Wide/owattributebackoffice`
+  Composer: `se7enxweb/owattributebackoffice` · PHP )=8.0 · JavaScript · Fork of `Open-Wide/owattributebackoffice` · [Packagist](https://packagist.org/packages/se7enxweb/owattributebackoffice)
 
   </details>
 
@@ -3499,7 +3541,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   3.0 : Warning : New ajax call Supports custom ajax variables to preserve environment variables (exemple: current uri, current node id...)
 
-  Composer: `se7enxweb/owcalendar` · PHP )=8.0 · Smarty · Fork of `Open-Wide/OWCalendar`
+  Composer: `se7enxweb/owcalendar` · PHP )=8.0 · Smarty · Fork of `Open-Wide/OWCalendar` · [Packagist](https://packagist.org/packages/se7enxweb/owcalendar)
 
   </details>
 
@@ -3515,7 +3557,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owform` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWForm`
+  Composer: `se7enxweb/owform` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWForm` · [Packagist](https://packagist.org/packages/se7enxweb/owform)
 
   </details>
 
@@ -3527,7 +3569,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   owini allows you to read settings for a specific siteaccess, even if it is not current siteaccess.
 
-  Composer: `se7enxweb/owmultisite` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/OWMultiSite`
+  Composer: `se7enxweb/owmultisite` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/OWMultiSite` · [Packagist](https://packagist.org/packages/se7enxweb/owmultisite)
 
   </details>
 
@@ -3539,7 +3581,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   {def $nodeList = fetch(content, list, hash(parent_node_id, XX, extended_attribute_filter, hash( 'id', 'orfilter', 'params', array( array('classe1/attribut1', 61) ) )))}
 
-  Composer: `se7enxweb/oworfilter` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWOrFilter`
+  Composer: `se7enxweb/oworfilter` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWOrFilter` · [Packagist](https://packagist.org/packages/se7enxweb/oworfilter)
 
   </details>
 
@@ -3547,7 +3589,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owselectioncategory` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSelectionCategory`
+  Composer: `se7enxweb/owselectioncategory` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSelectionCategory` · [Packagist](https://packagist.org/packages/se7enxweb/owselectioncategory)
 
   </details>
 
@@ -3561,7 +3603,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Open the Translation tab and choose Generation in the left menu (/translate/generation). Tick the extensions to scan and press Send generation.
 
-  Composer: `se7enxweb/owtranslate` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWTranslate`
+  Composer: `se7enxweb/owtranslate` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWTranslate` · [Packagist](https://packagist.org/packages/se7enxweb/owtranslate)
 
   </details>
 
@@ -3569,7 +3611,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/payperdownload` · PHP )=8.0 · Smarty · Fork of `mugoweb/payperdownload`
+  Composer: `se7enxweb/payperdownload` · PHP )=8.0 · Smarty · Fork of `mugoweb/payperdownload` · [Packagist](https://packagist.org/packages/se7enxweb/payperdownload)
 
   </details>
 
@@ -3583,7 +3625,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   The main idea is to add new attributes that are going to contain the values you want instead of the default ones on ez publish. This module associate these new fields with standard fields that exist when editing with the default edit template.
 
-  Composer: `se7enxweb/powercontent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `heliopsis/powercontent`
+  Composer: `se7enxweb/powercontent` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `heliopsis/powercontent` · [Packagist](https://packagist.org/packages/se7enxweb/powercontent)
 
   </details>
 
@@ -3603,7 +3645,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/pvr500px` · PHP )=8.0 · PHP · Fork of `dspe/pvr500px`
+  Composer: `se7enxweb/pvr500px` · PHP )=8.0 · PHP · Fork of `dspe/pvr500px` · [Packagist](https://packagist.org/packages/se7enxweb/pvr500px)
 
   </details>
 
@@ -3613,7 +3655,33 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/pvrupdatesocial` · PHP )=8.0 · PHP · Fork of `dspe/pvrupdatesocial`
+  Composer: `se7enxweb/pvrupdatesocial` · PHP )=8.0 · PHP · Fork of `dspe/pvrupdatesocial` · [Packagist](https://packagist.org/packages/se7enxweb/pvrupdatesocial)
+
+  </details>
+
+- [sevenx_responsive_images](https://github.com/se7enxweb/sevenx_responsive_images) - Content images open in a larger, responsive image view (the digg.one lightbox) on Exponential sites.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  Content images on an Exponential site open in a larger, responsive image view over the page: digg.one's lightbox, packaged as an extension and driven by settings.
+
+  The Exponential legacy installer puts the extension in extension/sevenx_responsive_images.
+
+  The extension does not add it itself, on purpose: an extension's CSSFileList() entries come before the site's, and in a packed bundle (ezjscore) a stylesheet placed before one that starts with @import breaks that import (web fonts, for example).
+
+  Composer: `se7enxweb/sevenx_responsive_images` · PHP ^8.0 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_responsive_images)
+
+  </details>
+
+- [sevenx_slash](https://github.com/se7enxweb/sevenx_slash) - Slash, the free social news engine behind slashnews.earth: the engine extension for Exponential 6.0.15, built on diggClone.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  slash is the free and open source social news engine that runs slashnews.earth: members submit stories, vote them up, discuss them, ask and show, and read it all by feed, by search or by date. Project portal, in English and German: project.slashnews.earth.
+
+  This is the engine extension of the slash distribution for Exponential 6.0.15. It builds on the diggClone engine (se7enxweb/sevenx_digg and se7enxweb/sevenx_diggclone) instead of copying it, so a fix to voting or moderation reaches every site of the family.
+
+  Composer: `se7enxweb/sevenx_slash` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_slash)
 
   </details>
 
@@ -3621,7 +3689,19 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/simpleselection` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/simpleselection`
+  Composer: `se7enxweb/simpleselection` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/simpleselection` · [Packagist](https://packagist.org/packages/se7enxweb/simpleselection)
+
+  </details>
+
+- [slash](https://github.com/se7enxweb/slash) - The social news website behind slashnews.earth, on Exponential 6.0.15 and diggClone. composer create-project se7enxweb/slash.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  slash is the free and open source social news website behind slashnews.earth: members submit stories, vote them up, discuss them, ask the community and show what they built, and read it all by category, by feed, by search or by date.
+
+  The starter content is made up: the members are fictional, their addresses use example.invalid, the stories link to example.org, example.com and example.net, and the quotes are public-domain or written for slash.
+
+  Composer: `se7enxweb/slash` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 or ^8.8 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/slash)
 
   </details>
 
@@ -3629,7 +3709,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/smilebinaryfilecollectordatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilebinaryfilecollectordatatype`
+  Composer: `se7enxweb/smilebinaryfilecollectordatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilebinaryfilecollectordatatype` · [Packagist](https://packagist.org/packages/se7enxweb/smilebinaryfilecollectordatatype)
 
   </details>
 
@@ -3637,7 +3717,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/smilecollectattributes` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilecollectattributes`
+  Composer: `se7enxweb/smilecollectattributes` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilecollectattributes` · [Packagist](https://packagist.org/packages/se7enxweb/smilecollectattributes)
 
   </details>
 
@@ -3645,7 +3725,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/smilematrixcollectordatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilematrixcollectordatatype`
+  Composer: `se7enxweb/smilematrixcollectordatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smilematrixcollectordatatype` · [Packagist](https://packagist.org/packages/se7enxweb/smilematrixcollectordatatype)
 
   </details>
 
@@ -3653,7 +3733,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/smileobjectrelationlistdatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smileobjectrelationlistdatatype`
+  Composer: `se7enxweb/smileobjectrelationlistdatatype` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/smileobjectrelationlistdatatype` · [Packagist](https://packagist.org/packages/se7enxweb/smileobjectrelationlistdatatype)
 
   </details>
 
@@ -3661,7 +3741,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/sqlicolorpicker` · License: GPL-2.0 · JavaScript · Fork of `OpencontentCoop/sqlicolorpicker`
+  Composer: `se7enxweb/sqlicolorpicker` · License: GPL-2.0 · JavaScript · Fork of `OpencontentCoop/sqlicolorpicker` · [Packagist](https://packagist.org/packages/se7enxweb/sqlicolorpicker)
 
   </details>
 
@@ -3669,7 +3749,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/stamppdf` · PHP )=8.0 · PHP · Fork of `mugoweb/stamppdf`
+  Composer: `se7enxweb/stamppdf` · PHP )=8.0 · PHP · Fork of `mugoweb/stamppdf` · [Packagist](https://packagist.org/packages/se7enxweb/stamppdf)
 
   </details>
 
@@ -3681,7 +3761,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   ticketsystem was written by xrow GbR (Hannover, Germany) in 2006 and 2007 for Exponential 3.9 and published on projects.ez.no. 7x took it over in 2026 to keep it alive for its users: it now runs on Exponential 6.0.15 with PHP 8.0 to 8.5, and it was cleaned ...
 
-  Composer: `se7enxweb/ticketsystem` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/ticketsystem` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/ticketsystem)
 
   </details>
 
@@ -3745,7 +3825,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Option A. Set an ttl in seconds option for each ez module in (Settings).Modules in xrowcdn.ini
 
-  Composer: `se7enxweb/xrowakamai` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowakamai`
+  Composer: `se7enxweb/xrowakamai` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowakamai` · [Packagist](https://packagist.org/packages/se7enxweb/xrowakamai)
 
   </details>
 
@@ -3755,7 +3835,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/xrowaws` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowaws`
+  Composer: `se7enxweb/xrowaws` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowaws` · [Packagist](https://packagist.org/packages/se7enxweb/xrowaws)
 
   </details>
 
@@ -3763,7 +3843,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/xrowcdn` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowcdn`
+  Composer: `se7enxweb/xrowcdn` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowcdn` · [Packagist](https://packagist.org/packages/se7enxweb/xrowcdn)
 
   </details>
 
@@ -3777,7 +3857,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This creates xrowforum_notification, xrowforum_viewcount, xrowforum_rank, xrowforum_pm_messages and xrowforum_pm_network. The scripts drop these tables first if they exist.
 
-  Composer: `se7enxweb/xrowforum` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `xrowgmbh/xrowforum`
+  Composer: `se7enxweb/xrowforum` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `xrowgmbh/xrowforum` · [Packagist](https://packagist.org/packages/se7enxweb/xrowforum)
 
   </details>
 
@@ -3789,7 +3869,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   MySQL DROP TABLE IF EXISTS xrowgroupworkflow; CREATE TABLE xrowgroupworkflow ( id int(11) NOT NULL auto_increment, status int(11) default NULL, date int(11) NOT NULL default '0', data longtext NOT NULL, PRIMARY KEY (id) ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
-  Composer: `se7enxweb/xrowgroupworkflow` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowgroupworkflow`
+  Composer: `se7enxweb/xrowgroupworkflow` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowgroupworkflow` · [Packagist](https://packagist.org/packages/se7enxweb/xrowgroupworkflow)
 
   </details>
 
@@ -3799,7 +3879,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   Contains: - block-design element - extended Attribute Filter - INI-Files for configuration - class for Ajax-Call - Backend template
 
-  Composer: `se7enxweb/xrowmostviewed` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/xrowmostviewed`
+  Composer: `se7enxweb/xrowmostviewed` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/xrowmostviewed` · [Packagist](https://packagist.org/packages/se7enxweb/xrowmostviewed)
 
   </details>
 
@@ -3807,7 +3887,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrownoderelation` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/xrownoderelation`
+  Composer: `se7enxweb/xrownoderelation` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/xrownoderelation` · [Packagist](https://packagist.org/packages/se7enxweb/xrownoderelation)
 
   </details>
 
@@ -3815,7 +3895,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrowpodcast` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowpodcast`
+  Composer: `se7enxweb/xrowpodcast` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowpodcast` · [Packagist](https://packagist.org/packages/se7enxweb/xrowpodcast)
 
   </details>
 
@@ -3823,7 +3903,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrowqualifiedrelationlist` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowqualifiedrelationlist`
+  Composer: `se7enxweb/xrowqualifiedrelationlist` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowqualifiedrelationlist` · [Packagist](https://packagist.org/packages/se7enxweb/xrowqualifiedrelationlist)
 
   </details>
 
@@ -3831,7 +3911,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrowquestionnaire` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowquestionnaire`
+  Composer: `se7enxweb/xrowquestionnaire` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowquestionnaire` · [Packagist](https://packagist.org/packages/se7enxweb/xrowquestionnaire)
 
   </details>
 
@@ -3839,7 +3919,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrowsalesforce` · License: MIT · PHP · Fork of `xrowgmbh/xrowsalesforce`
+  Composer: `se7enxweb/xrowsalesforce` · License: MIT · PHP · Fork of `xrowgmbh/xrowsalesforce` · [Packagist](https://packagist.org/packages/se7enxweb/xrowsalesforce)
 
   </details>
 
@@ -3881,7 +3961,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   How to complete the following dependencies setup (if not already provided by your installation) is covered later in the README.md documentation
 
-  Composer: `se7enxweb/bcswitchadminlanguage` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcswitchadminlanguage`
+  Composer: `se7enxweb/bcswitchadminlanguage` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcswitchadminlanguage` · [Packagist](https://packagist.org/packages/se7enxweb/bcswitchadminlanguage)
 
   </details>
 
@@ -3889,7 +3969,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/changelog` · PHP )=8.0 · Smarty · Fork of `brookinsconsulting/changelog`
+  Composer: `se7enxweb/changelog` · PHP )=8.0 · Smarty · Fork of `brookinsconsulting/changelog` · [Packagist](https://packagist.org/packages/se7enxweb/changelog)
 
   </details>
 
@@ -3903,7 +3983,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   $.ez 'ezjscwhois::info::'+domain, {http_accept: 'JSON'}, function ezp_data  { if  ezp_data.error_text  { alert ezp_data.error_text ; } else { $"#whoisfeedback".html " Domain details: " ;
 
-  Composer: `se7enxweb/eabwhois` · PHP )=8.0 · PHP · Fork of `eab-dev/eabwhois`
+  Composer: `se7enxweb/eabwhois` · PHP )=8.0 · PHP · Fork of `eab-dev/eabwhois` · [Packagist](https://packagist.org/packages/se7enxweb/eabwhois)
 
   </details>
 
@@ -3915,7 +3995,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   It is for site owners and editors who prefer the Admin UI way of working, and for integrators who want to offer it without Symfony. The extension is plain Exponential template code: a design with settings, no PHP classes, no modules and no database tables.
 
-  Composer: `se7enxweb/exp_adminui` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty
+  Composer: `se7enxweb/exp_adminui` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/exp_adminui)
 
   </details>
 
@@ -3927,7 +4007,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Status: 0.1.1 (compare-ready). Not for production yet: ezoe's TinyMCE stays the default editor until the round-trip test suite is green on your content. See doc/plan.md for the phases.
 
-  Composer: `se7enxweb/exp_oe_tiptap` · PHP )=8.0 · License: GPL-2.0-or-later · JavaScript
+  Composer: `se7enxweb/exp_oe_tiptap` · PHP )=8.0 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/exp_oe_tiptap)
 
   </details>
 
@@ -3943,7 +4023,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Edit fckeditor/fckconfig.js and modify the FCKConfig.ToolbarSets("Default") array to enable or reorder toolbar buttons.
 
-  Composer: `se7enxweb/expfckeditorhtmlblock` · License: GPL-2.0-or-later · JavaScript · Fork of `brookinsconsulting/smilefckeditor` · Replaced by `se7enxweb/exp_oe_tiptap`
+  Composer: `se7enxweb/expfckeditorhtmlblock` · License: GPL-2.0-or-later · JavaScript · Fork of `brookinsconsulting/smilefckeditor` · Replaced by `se7enxweb/exp_oe_tiptap` · [Packagist](https://packagist.org/packages/se7enxweb/expfckeditorhtmlblock)
 
   </details>
 
@@ -3955,7 +4035,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Each module has its page in doc/MODULES.md. The modules that take over the remaining YUI widgets (ezflow's tabs, drag and drop and timeline, the site designs' galleries, fly-outs and star rating …) land release by release; the roadmap says which and when.
 
-  Composer: `se7enxweb/expui` · PHP )=7.4 · License: GPL-2.0-or-later · JavaScript
+  Composer: `se7enxweb/expui` · PHP )=7.4 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/expui)
 
   </details>
 
@@ -3967,7 +4047,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Version 0.1.0 (first phase): the sidebar on every design (tab, push or overlay, drag, keyboard, width, per user and per device), the Me panel, editing on a draft in the panel and on the page, preview, publish now or later, create, tree operations, soft locks ...
 
-  Composer: `se7enxweb/expwt` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expwt` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expwt)
 
   </details>
 
@@ -3977,7 +4057,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/ezbbcode` · PHP )=8.0 · HTML · Fork of `crevillo/ezbbcode`
+  Composer: `se7enxweb/ezbbcode` · PHP )=8.0 · HTML · Fork of `crevillo/ezbbcode` · [Packagist](https://packagist.org/packages/se7enxweb/ezbbcode)
 
   </details>
 
@@ -3989,7 +4069,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   It is meant for site administrators and editors who need an overview of "all objects of class X": cleaning up test content, checking what was published recently, or finding objects that are hard to reach through the tree.
 
-  Composer: `se7enxweb/ezclasslists` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `Opencontent/ezclasslists` · Replaced by `-`
+  Composer: `se7enxweb/ezclasslists` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `Opencontent/ezclasslists` · Replaced by `-` · [Packagist](https://packagist.org/packages/se7enxweb/ezclasslists)
 
   </details>
 
@@ -4037,7 +4117,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Also they might have limitatins on the number of translation requests per day.
 
-  Composer: `se7enxweb/ezgoogletranslate` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Fork of `brookinsconsulting/ezgoogletranslate`
+  Composer: `se7enxweb/ezgoogletranslate` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Fork of `brookinsconsulting/ezgoogletranslate` · [Packagist](https://packagist.org/packages/se7enxweb/ezgoogletranslate)
 
   </details>
 
@@ -4047,7 +4127,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The admin4 upload template draws its controls with a4-btn; the main actions (upload, cancel all) carry a Bootstrap Icons glyph (a4-icon a4-bi- ).
 
-  Composer: `se7enxweb/ezmultiupload` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezmultiupload`
+  Composer: `se7enxweb/ezmultiupload` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezmultiupload` · [Packagist](https://packagist.org/packages/se7enxweb/ezmultiupload)
 
   </details>
 
@@ -4067,7 +4147,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezoe_smilies` · PHP )=8.0 · JavaScript · Fork of `mugoweb/ezoe_smilies`
+  Composer: `se7enxweb/ezoe_smilies` · PHP )=8.0 · JavaScript · Fork of `mugoweb/ezoe_smilies` · [Packagist](https://packagist.org/packages/se7enxweb/ezoe_smilies)
 
   </details>
 
@@ -4081,7 +4161,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   See INSTALL: installation, configuration, the settings reference of every feature, the console commands and the cronjobs.
 
-  Composer: `se7enxweb/ezoracle` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezoracle`
+  Composer: `se7enxweb/ezoracle` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezoracle` · [Packagist](https://packagist.org/packages/se7enxweb/ezoracle)
 
   </details>
 
@@ -4095,7 +4175,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Administrators (the Administrator role has every policy) can use it right away. For other roles, see doc/permissions.md.
 
-  Composer: `se7enxweb/ezownerchange` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `kaliop-uk/ezownerchange`
+  Composer: `se7enxweb/ezownerchange` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `kaliop-uk/ezownerchange` · [Packagist](https://packagist.org/packages/se7enxweb/ezownerchange)
 
   </details>
 
@@ -4107,7 +4187,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Official status: Officially Deprecated for Exponential 6 (replaced by kernel).
 
-  Composer: `se7enxweb/ezpostgresqlcluster` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezpostgresqlcluster` · Replaced by `kernel`
+  Composer: `se7enxweb/ezpostgresqlcluster` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezpostgresqlcluster` · Replaced by `kernel` · [Packagist](https://packagist.org/packages/se7enxweb/ezpostgresqlcluster)
 
   </details>
 
@@ -4123,7 +4203,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/ezs3upload` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/ezs3upload`
+  Composer: `se7enxweb/ezs3upload` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/ezs3upload` · [Packagist](https://packagist.org/packages/se7enxweb/ezs3upload)
 
   </details>
 
@@ -4135,7 +4215,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The legacy extension installer puts the files in extension/ggsysinfo.
 
-  Composer: `se7enxweb/ggsysinfo` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ggsysinfo`
+  Composer: `se7enxweb/ggsysinfo` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ggsysinfo` · [Packagist](https://packagist.org/packages/se7enxweb/ggsysinfo)
 
   </details>
 
@@ -4147,7 +4227,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   This extension is used by going to Admin -) Setup -) Merge objects, and choosing two content objects of the same class with the browse button. You can then select the master object, which is the object you will end up with after the merge.
 
-  Composer: `se7enxweb/merge` · License: GPL-2.0 · PHP · Fork of `trentinodigitale/merge`
+  Composer: `se7enxweb/merge` · License: GPL-2.0 · PHP · Fork of `trentinodigitale/merge` · [Packagist](https://packagist.org/packages/se7enxweb/merge)
 
   </details>
 
@@ -4159,7 +4239,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   Currently, the extension only allows to edit HTML, CSS and JavaScript code.
 
-  Composer: `se7enxweb/mugo_codemirror` · License: GPL-2.0-or-later · JavaScript · Fork of `mugoweb/mugo_codemirror`
+  Composer: `se7enxweb/mugo_codemirror` · License: GPL-2.0-or-later · JavaScript · Fork of `mugoweb/mugo_codemirror` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_codemirror)
 
   </details>
 
@@ -4167,7 +4247,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/mugo_oe_tools` · License: GPL-2.0-only · JavaScript · Fork of `mugoweb/mugo_oe_tools`
+  Composer: `se7enxweb/mugo_oe_tools` · License: GPL-2.0-only · JavaScript · Fork of `mugoweb/mugo_oe_tools` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_oe_tools)
 
   </details>
 
@@ -4179,7 +4259,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   This is useful if you have template not in context of a node_id and you use another template in the same request which sets the default view_extra array.
 
-  Composer: `se7enxweb/mugo_view_extras` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_view_extras`
+  Composer: `se7enxweb/mugo_view_extras` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_view_extras` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_view_extras)
 
   </details>
 
@@ -4191,7 +4271,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   It is for editors and administrators who need answers such as "all articles modified since Monday", "every image under this folder" or "the blog posts this user owns", and for cleaning up content of one type without walking the content tree.
 
-  Composer: `se7enxweb/netgen-ezclasslists` · PHP )=7.4 · License: GPL-2.0-only · Smarty · Fork of `netgen/ezclasslists` · Replaced by `-`
+  Composer: `se7enxweb/netgen-ezclasslists` · PHP )=7.4 · License: GPL-2.0-only · Smarty · Fork of `netgen/ezclasslists` · Replaced by `-` · [Packagist](https://packagist.org/packages/se7enxweb/netgen-ezclasslists)
 
   </details>
 
@@ -4205,7 +4285,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   The Exponential legacy installer places the package in extension/nl_cronjobs.
 
-  Composer: `se7enxweb/nl_cronjobs` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `brookinsconsulting/nl_cronjobs`
+  Composer: `se7enxweb/nl_cronjobs` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `brookinsconsulting/nl_cronjobs` · [Packagist](https://packagist.org/packages/se7enxweb/nl_cronjobs)
 
   </details>
 
@@ -4213,7 +4293,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_datalist` · PHP )=8.0 · PHP · Fork of `nxc/nxc_datalist`
+  Composer: `se7enxweb/nxc_datalist` · PHP )=8.0 · PHP · Fork of `nxc/nxc_datalist` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_datalist)
 
   </details>
 
@@ -4229,7 +4309,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   If class identifier is empty, notification is sent at all class.
 
-  Composer: `se7enxweb/oweditorial` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWEditorial`
+  Composer: `se7enxweb/oweditorial` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWEditorial` · [Packagist](https://packagist.org/packages/se7enxweb/oweditorial)
 
   </details>
 
@@ -4243,7 +4323,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   It can act like a regular "Text line" datatype by allowing all input (regexp: /./).
 
-  Composer: `se7enxweb/regexpline` · License: GPL-2.0-or-later · PHP · Fork of `xrowgmbh/regexpline`
+  Composer: `se7enxweb/regexpline` · License: GPL-2.0-or-later · PHP · Fork of `xrowgmbh/regexpline` · [Packagist](https://packagist.org/packages/se7enxweb/regexpline)
 
   </details>
 
@@ -4255,7 +4335,7 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   It is meant for site administrators and developers who already have full control of an installation and need direct access to its database now and then: checking a row, repairing data after a failed import, exporting a table, running a one-off query.
 
-  Composer: `se7enxweb/sevenx_dse` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_dse` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_dse)
 
   </details>
 
@@ -4263,15 +4343,13 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   <details><summary>✅ Officially Supported</summary>
 
-  sevenx_valkey is an extension that allows the integration of the Redis Compabible Databases like Valkey, Redis, DragonflyDB to be accessed in your Exponential Templates and Modules.
+  sevenx_valkey is an extension that allows the integration of the Redis Compatible Databases like Valkey, Redis, DragonflyDB to be accessed in your Exponential templates and modules (Exponential was formerly known as Exponential).
 
   Valkey is an open source key-value data store that supports a variety of workloads such as caching, and message queues. Valkey GLIDE is one of the official client libraries for Valkey and it supports all Valkey commands.
 
   A PHP extension for Redis and other compatible key / value store databases.
 
-  This software is required and must be installed before using this solution.
-
-  Composer: `se7enxweb/sevenx_valkey` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_valkey` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_valkey)
 
   </details>
 
@@ -4347,7 +4425,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcproductinventory` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcproductinventory`
+  Composer: `se7enxweb/bcproductinventory` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcproductinventory` · [Packagist](https://packagist.org/packages/se7enxweb/bcproductinventory)
 
   </details>
 
@@ -4355,7 +4433,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcsimplesubscription` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcsimplesubscription`
+  Composer: `se7enxweb/bcsimplesubscription` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcsimplesubscription` · [Packagist](https://packagist.org/packages/se7enxweb/bcsimplesubscription)
 
   </details>
 
@@ -4363,13 +4441,19 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcstaticshipping` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcstaticshipping`
+  Composer: `se7enxweb/bcstaticshipping` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcstaticshipping` · [Packagist](https://packagist.org/packages/se7enxweb/bcstaticshipping)
 
   </details>
 
-- [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Exponential web shop customized for USA Customers.
+- [bcwebshop](https://github.com/se7enxweb/bcwebshop) - Deprecated in Exponential 6.0.15 — the kernel's shop includes what this added (basket view name cart, US account handler bcusauser, address form and wish list fixes).
 
-  <details><summary>☑️ Officially Approved</summary>
+  <details><summary>⛔ Officially Deprecated</summary>
+
+  Official status: Officially Approved for Exponential 6 (6.0.14 and earlier).
+
+  Also in the kernel shop since 6.0.15: the store dashboard (shop/dashboard) with fourteen order statuses, permanent order receipts (shop/orderreceipt/ ), "My orders" for signed-in customers (shop/myorders), sorting on every column of the order list, and a cart ...
+
+  Orders, VAT rules, currencies and discount rules are kernel tables; they stay as they are.
 
   Composer: `se7enxweb/bcwebshop` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcwebshop`
 
@@ -4387,7 +4471,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   Make sure you have installed Exponential on a webserver that is reachable from the internet.
 
-  Composer: `se7enxweb/bcwebsitestatistics` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcwebsitestatistics`
+  Composer: `se7enxweb/bcwebsitestatistics` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcwebsitestatistics` · [Packagist](https://packagist.org/packages/se7enxweb/bcwebsitestatistics)
 
   </details>
 
@@ -4415,7 +4499,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   The secret key never goes into an INI file, a template or Git.
 
-  Composer: `se7enxweb/exppaystack` · PHP ^7.4 or ^8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exppaystack` · PHP ^7.4 or ^8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exppaystack)
 
   </details>
 
@@ -4427,7 +4511,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   Documentation: INSTALL.md, USAGE.md and doc/: architecture, scheduling, the API for producers with a worked example handler, workers (CLI, cron, systemd), admin pages, CLI, configuration, database per engine, troubleshooting.
 
-  Composer: `se7enxweb/expqueue` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expqueue` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expqueue)
 
   </details>
 
@@ -4435,7 +4519,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezauthorize` · PHP )=5.0.0 · License: GPL-2.0+ · Smarty · Fork of `brookinsconsulting/ezauthorize`
+  Composer: `se7enxweb/ezauthorize` · PHP )=5.0.0 · License: GPL-2.0+ · Smarty · Fork of `brookinsconsulting/ezauthorize` · [Packagist](https://packagist.org/packages/se7enxweb/ezauthorize)
 
   </details>
 
@@ -4443,7 +4527,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezcurlgateway` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcurlgateway`
+  Composer: `se7enxweb/ezcurlgateway` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcurlgateway` · [Packagist](https://packagist.org/packages/se7enxweb/ezcurlgateway)
 
   </details>
 
@@ -4459,7 +4543,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   Make sure you have installed Exponential on a webserver that is reachable by the PayPal service.
 
-  Composer: `se7enxweb/ezpaypal` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `mugoweb/ezpaypal` · Replaced by `se7enxweb/sevenx_paypal`
+  Composer: `se7enxweb/ezpaypal` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `mugoweb/ezpaypal` · Replaced by `se7enxweb/sevenx_paypal` · [Packagist](https://packagist.org/packages/se7enxweb/ezpaypal)
 
   </details>
 
@@ -4471,7 +4555,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   It is meant for sites where Git is installed on the server but nobody has (or should need) a shell: shared hosting, managed servers, and teams that deploy by switching a branch rather than by typing commands.
 
-  Composer: `se7enxweb/git_manager` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/git_manager`
+  Composer: `se7enxweb/git_manager` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/git_manager` · [Packagist](https://packagist.org/packages/se7enxweb/git_manager)
 
   </details>
 
@@ -4509,7 +4593,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   The Exponential legacy installer places the package in extension/noveniniupdate.
 
-  Composer: `se7enxweb/noveniniupdate` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `lolautruche/noveniniupdate`
+  Composer: `se7enxweb/noveniniupdate` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `lolautruche/noveniniupdate` · [Packagist](https://packagist.org/packages/se7enxweb/noveniniupdate)
 
   </details>
 
@@ -4519,7 +4603,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_dibs` · PHP )=8.0 · PHP · Fork of `nxc/nxc_dibs`
+  Composer: `se7enxweb/nxc_dibs` · PHP )=8.0 · PHP · Fork of `nxc/nxc_dibs` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_dibs)
 
   </details>
 
@@ -4543,7 +4627,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   These are the defaults of every new transaction. Your code can override each of them per transaction (see Usage).
 
-  Composer: `se7enxweb/nxc_saferpay` · PHP )=8.0 · PHP · Fork of `nxc/nxc_saferpay`
+  Composer: `se7enxweb/nxc_saferpay` · PHP )=8.0 · PHP · Fork of `nxc/nxc_saferpay` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_saferpay)
 
   </details>
 
@@ -4551,7 +4635,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_saferpay_gw` · PHP )=8.0 · PHP · Fork of `nxc/nxc_saferpay_gw`
+  Composer: `se7enxweb/nxc_saferpay_gw` · PHP )=8.0 · PHP · Fork of `nxc/nxc_saferpay_gw` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_saferpay_gw)
 
   </details>
 
@@ -4559,7 +4643,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owshop` · PHP )=8.0 · PHP · Fork of `Open-Wide/owshop`
+  Composer: `se7enxweb/owshop` · PHP )=8.0 · PHP · Fork of `Open-Wide/owshop` · [Packagist](https://packagist.org/packages/se7enxweb/owshop)
 
   </details>
 
@@ -4571,7 +4655,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   The extension integrates with the Exponential shop workflow event system. When a customer reaches the payment step, Exponential calls loadForm() on the gateway class, which renders the Stripe Payment Element.
 
-  Composer: `se7enxweb/sevenx_payment_stripe` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_payment_stripe` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_payment_stripe)
 
   </details>
 
@@ -4583,7 +4667,7 @@ The Exponential shop and its gateways: Stripe, PayPal, Paystack, Authorize.Net a
 
   Amounts are always computed on the server; nothing the browser sends is trusted. Credentials live in the kernel's secret store (Setup ) Secrets), never in INI files.
 
-  Composer: `se7enxweb/sevenx_paypal` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_paypal` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_paypal)
 
   </details>
 
@@ -4617,7 +4701,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   a. Copy the autonotifications folder to the extension folder.
 
-  Composer: `se7enxweb/autonotifications` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `eab-dev/autonotifications`
+  Composer: `se7enxweb/autonotifications` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `eab-dev/autonotifications` · [Packagist](https://packagist.org/packages/se7enxweb/autonotifications)
 
   </details>
 
@@ -4625,13 +4709,13 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bccontentdiffnotifications` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bccontentdiffnotifications`
+  Composer: `se7enxweb/bccontentdiffnotifications` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bccontentdiffnotifications` · [Packagist](https://packagist.org/packages/se7enxweb/bccontentdiffnotifications)
 
   </details>
 
 - [cjw_newsletter](https://github.com/se7enxweb/cjw_newsletter) - Exponential 6.x Newsletter Solution Extension (Stable).
 
-  <details><summary>⏳ Status pending 📦 Installed by default</summary>
+  <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   CJW Newsletter is the newsletter system of Exponential. Newsletter editions are ordinary content (lists, editions and articles in the content tree), visitors subscribe to lists with a double opt-in, editions go out from the cron in the background, and ...
 
@@ -4639,7 +4723,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   The legacy extension installer puts the files in extension/cjw_newsletter.
 
-  Composer: `se7enxweb/cjw_newsletter` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `cjw-network/cjw_newsletter`
+  Composer: `se7enxweb/cjw_newsletter` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `cjw-network/cjw_newsletter` · [Packagist](https://packagist.org/packages/se7enxweb/cjw_newsletter)
 
   </details>
 
@@ -4647,7 +4731,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/createsubtreenotificationruleevent` · PHP )=8.0 · PHP · Fork of `Opencontent/createsubtreenotificationruleevent`
+  Composer: `se7enxweb/createsubtreenotificationruleevent` · PHP )=8.0 · PHP · Fork of `Opencontent/createsubtreenotificationruleevent` · [Packagist](https://packagist.org/packages/se7enxweb/createsubtreenotificationruleevent)
 
   </details>
 
@@ -4667,6 +4751,32 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   </details>
 
+- [exp_ip_login](https://github.com/se7enxweb/exp_ip_login) - Exponential institution sign-in: members of subscribing libraries, schools and companies are signed in by IPv4/IPv6 range (trusted proxies only) or an HMAC-signed, expiring portal link.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Libraries, schools, universities and companies subscribe once; their members read the subscribed material without creating accounts. exp_ip_login signs a visitor in as the institution's account when
+
+  The institution account is an ordinary user. Members who have a personal account still sign in with it as usual, on top of the institution session.
+
+  Nothing is signed in yet: see doc/INSTALL.md for the settings (enable it, name the public siteaccesses, check the proxy setup) and doc/USAGE.md for adding institutions and the portal side.
+
+  Composer: `se7enxweb/exp_ip_login` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_ip_login)
+
+  </details>
+
+- [exp_richtext_inject](https://github.com/se7enxweb/exp_richtext_inject) - Exponential Rich Text Inject: place newsletter boxes, related links, ad slots or any template between the paragraphs of rich text, safely with DOM, without editors touching the body.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Place blocks between the paragraphs of an article's rich text, in the template, without editors touching the body: a newsletter sign-up box after the third paragraph, the newest articles of the section in the middle, an ad slot every six paragraphs, or any ...
+
+  Editors write the body; the site wants something inside it. Asking editors to paste a box into every article does not scale, gets forgotten, and leaves stale boxes behind when the campaign ends.
+
+  Composer: `se7enxweb/exp_richtext_inject` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_richtext_inject)
+
+  </details>
+
 - [expcomponents-mail](https://github.com/se7enxweb/expcomponents-mail) - Exponential's maintained fork of Zeta Components Mail.
 
   <details><summary>⏳ Status pending 📦 Installed by default</summary>
@@ -4676,6 +4786,22 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
   The suite runs on every push for PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5.
 
   Composer: `se7enxweb/expcomponents-mail` · PHP )=7.1 · License: Apache-2.0 · PHP · Fork of `zetacomponents/Mail`
+
+  </details>
+
+- [expformmail](https://github.com/se7enxweb/expformmail) - Exponential extension providing advanced customized security focused features for flexible Information collection mail routing for Exponential: department routing chosen on the server, To/Cc/Bcc from settings, content ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  "How do I mail the form to the department the visitor chooses?" and "how do I send a copy to the visitor?" were the most asked questions on the old community forums from 2002 to 2014.
+
+  Or by hand: download the latest release and unpack it to extension/expformmail.
+
+  The full procedure (the content classes, permissions, the request shield line, the daily cronjob): doc/INSTALL.md.
+
+  That is all: the extension ships the full view, the staff mail, the confirmation and the result page for contact_form, and its collection type contact.
+
+  Composer: `se7enxweb/expformmail` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expformmail)
 
   </details>
 
@@ -4689,7 +4815,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   When the type is not personalized, (name) is replaced with an empty string.
 
-  Composer: `se7enxweb/eznewsletter` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `xrowgmbh/eznewsletter` · Replaced by `se7enxweb/cjw_newsletter`
+  Composer: `se7enxweb/eznewsletter` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `xrowgmbh/eznewsletter` · Replaced by `se7enxweb/cjw_newsletter` · [Packagist](https://packagist.org/packages/se7enxweb/eznewsletter)
 
   </details>
 
@@ -4701,7 +4827,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   It is useful when a user receives mail they no longer want and cannot change it themselves, when you clean up subscriptions of users who left, or when support staff need to see why somebody gets (or does not get) notification mail.
 
-  Composer: `se7enxweb/novennotification` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `eab-dev/novennotification`
+  Composer: `se7enxweb/novennotification` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `eab-dev/novennotification` · [Packagist](https://packagist.org/packages/se7enxweb/novennotification)
 
   </details>
 
@@ -4723,7 +4849,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/ocmailchimp` · PHP )=8.0 · PHP · Fork of `OpencontentCoop/ocmailchimp`
+  Composer: `se7enxweb/ocmailchimp` · PHP )=8.0 · PHP · Fork of `OpencontentCoop/ocmailchimp` · [Packagist](https://packagist.org/packages/se7enxweb/ocmailchimp)
 
   </details>
 
@@ -4745,7 +4871,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   The Exponential legacy installer places the extension in extension/ownewsletter. Then continue with step 2 of the manual installation.
 
-  Composer: `se7enxweb/ownewsletter` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWNewsletter` · Replaced by `se7enxweb/cjw_newsletter`
+  Composer: `se7enxweb/ownewsletter` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWNewsletter` · Replaced by `se7enxweb/cjw_newsletter` · [Packagist](https://packagist.org/packages/se7enxweb/ownewsletter)
 
   </details>
 
@@ -4753,7 +4879,7 @@ Newsletters, mailing lists, notifications and mail transport for Exponential sit
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/xrowmailchange` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowmailchange`
+  Composer: `se7enxweb/xrowmailchange` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowmailchange` · [Packagist](https://packagist.org/packages/se7enxweb/xrowmailchange)
 
   </details>
 
@@ -4771,7 +4897,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   The extension must be installed in a directory named adminaid (lowercase): its settings register the module and the templates under that name (ExtensionRepositories()=adminaid, DesignExtensions()=adminaid).
 
-  Composer: `se7enxweb/adminaid` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `brookinsconsulting/AdminAid`
+  Composer: `se7enxweb/adminaid` · PHP )=8.0 · License: GPL-2.0-only · Smarty · Fork of `brookinsconsulting/AdminAid` · [Packagist](https://packagist.org/packages/se7enxweb/adminaid)
 
   </details>
 
@@ -4779,7 +4905,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcmemberofrole` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcmemberofrole`
+  Composer: `se7enxweb/bcmemberofrole` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcmemberofrole` · [Packagist](https://packagist.org/packages/se7enxweb/bcmemberofrole)
 
   </details>
 
@@ -4787,7 +4913,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcuserpasswordcheck` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcuserpasswordcheck`
+  Composer: `se7enxweb/bcuserpasswordcheck` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcuserpasswordcheck` · [Packagist](https://packagist.org/packages/se7enxweb/bcuserpasswordcheck)
 
   </details>
 
@@ -4799,7 +4925,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   {literal} // Please click here for more details  // message that goes inside the bug me bar }; }; //))) {/literal}
 
-  Composer: `se7enxweb/bugmebar` · PHP )=8.0 · JavaScript · Fork of `eab-dev/bugmebar`
+  Composer: `se7enxweb/bugmebar` · PHP )=8.0 · JavaScript · Fork of `eab-dev/bugmebar` · [Packagist](https://packagist.org/packages/se7enxweb/bugmebar)
 
   </details>
 
@@ -4815,7 +4941,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/eabresetusersmail` · PHP )=8.0 · PHP · Fork of `eab-dev/eabresetusersmail`
+  Composer: `se7enxweb/eabresetusersmail` · PHP )=8.0 · PHP · Fork of `eab-dev/eabresetusersmail` · [Packagist](https://packagist.org/packages/se7enxweb/eabresetusersmail)
 
   </details>
 
@@ -4829,7 +4955,33 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Each of these is a few lines in the site's rule file, with examples that prove them. doc/cookbook.md has every one ready to copy; doc/reference.md lists every rule line and setting with its default.
 
-  Composer: `se7enxweb/exp_request_shield` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_request_shield` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_request_shield)
+
+  </details>
+
+- [exp_sso](https://github.com/se7enxweb/exp_sso) - Exponential Single Sign-On: sign in once on a login site, signed in on every site of the group. Shared sessions, signed single-use token handoff across domains, silent sign-in, sign-out everywhere, user accounts kept in ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Sign in once, on one site, and be signed in on every site of the group.
+
+  exp_sso is an extension for Exponential 6.x. A visitor signs in on a login site for example or the ordinary and is then signed in on every member site  or sites on entirely different domains without typing a password again.
+
+  Organizations that run more than one Exponential site (a main site, a forum, a shop, a members' area, a partner site on another domain) want their users to have one account and one sign-in.
+
+  Composer: `se7enxweb/exp_sso` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_sso)
+
+  </details>
+
+- [exp_video_facade](https://github.com/se7enxweb/exp_video_facade) - Exponential Video Facade: click-to-load YouTube and Vimeo videos with a local poster, accessible play button and privacy-enhanced player (rich text custom tag, template operators, URL parser).
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Click-to-load YouTube and Vimeo videos for Exponential. A page shows a light poster image and a play button where the video goes; the provider's player is written into the page only when the visitor presses play.
+
+  A plain YouTube or Vimeo embed loads the provider's whole player with the page: scripts, styles, fonts, images and tracking requests, for every video on the page, whether anyone watches it or not.
+
+  Composer: `se7enxweb/exp_video_facade` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_video_facade)
 
   </details>
 
@@ -4879,7 +5031,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   {def $content = fetch(github-project, content, hash(username, $username, project, $project))}
 
-  Composer: `se7enxweb/ezgithub` · PHP )=8.0 · PHP · Fork of `lolautruche/eZGithub`
+  Composer: `se7enxweb/ezgithub` · PHP )=8.0 · PHP · Fork of `lolautruche/eZGithub` · [Packagist](https://packagist.org/packages/se7enxweb/ezgithub)
 
   </details>
 
@@ -4887,7 +5039,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezgpg` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezgpg`
+  Composer: `se7enxweb/ezgpg` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezgpg` · [Packagist](https://packagist.org/packages/se7enxweb/ezgpg)
 
   </details>
 
@@ -4905,7 +5057,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezswarm` · License: OSL-3.0 · JavaScript · Fork of `Novactive/ezswarm`
+  Composer: `se7enxweb/ezswarm` · License: OSL-3.0 · JavaScript · Fork of `Novactive/ezswarm` · [Packagist](https://packagist.org/packages/se7enxweb/ezswarm)
 
   </details>
 
@@ -4921,7 +5073,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   In content/edit.tpl or its override file, include: {include uri='design:parts/website_toolbar_edit.tpl'}
 
-  Composer: `se7enxweb/ezwt` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwt-ls-extension` · Replaced by `se7enxweb/expwt`
+  Composer: `se7enxweb/ezwt` · License: GPL-2.0-or-later · Smarty · Fork of `ezsystems/ezwt-ls-extension` · Replaced by `se7enxweb/expwt` · [Packagist](https://packagist.org/packages/se7enxweb/ezwt)
 
   </details>
 
@@ -4937,7 +5089,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   hCaptcha offers a comparable service as the Google reCAPTCHA solution.
 
-  Composer: `se7enxweb/hcaptcha` · PHP )=7.2.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/hcaptcha` · PHP )=7.2.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/hcaptcha)
 
   </details>
 
@@ -4991,7 +5143,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   For better faceting results we created new type of field for Solr. Existing ezf_df_text can be used but it likes to concatenate words so suggestions will not be relevant.
 
-  Composer: `se7enxweb/ngsuggest` · PHP )=8.0 · JavaScript · Fork of `netgen/ngsuggest`
+  Composer: `se7enxweb/ngsuggest` · PHP )=8.0 · JavaScript · Fork of `netgen/ngsuggest` · [Packagist](https://packagist.org/packages/se7enxweb/ngsuggest)
 
   </details>
 
@@ -5013,7 +5165,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_master_password` · PHP )=8.0 · PHP · Fork of `nxc/nxc_master_password`
+  Composer: `se7enxweb/nxc_master_password` · PHP )=8.0 · PHP · Fork of `nxc/nxc_master_password` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_master_password)
 
   </details>
 
@@ -5029,7 +5181,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/occhangeloginname` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occhangeloginname`
+  Composer: `se7enxweb/occhangeloginname` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occhangeloginname` · [Packagist](https://packagist.org/packages/se7enxweb/occhangeloginname)
 
   </details>
 
@@ -5041,7 +5193,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Non serve inserire template a mano, il filtro di output sostituisce il testo con il contenuto del template.
 
-  Composer: `se7enxweb/occookielaw` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/occookielaw`
+  Composer: `se7enxweb/occookielaw` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/occookielaw` · [Packagist](https://packagist.org/packages/se7enxweb/occookielaw)
 
   </details>
 
@@ -5049,7 +5201,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/occrosslogin` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occrosslogin`
+  Composer: `se7enxweb/occrosslogin` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/occrosslogin` · [Packagist](https://packagist.org/packages/se7enxweb/occrosslogin)
 
   </details>
 
@@ -5071,7 +5223,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   I listeners vanno configurati in gdprtools.ini per dire quali url intercettare e quando un bottone viene premuto
 
-  Composer: `se7enxweb/ocgdprtools` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocgdprtools`
+  Composer: `se7enxweb/ocgdprtools` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocgdprtools` · [Packagist](https://packagist.org/packages/se7enxweb/ocgdprtools)
 
   </details>
 
@@ -5087,7 +5239,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocsimpleldaploginhandler` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocsimpleldaploginhandler`
+  Composer: `se7enxweb/ocsimpleldaploginhandler` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocsimpleldaploginhandler` · [Packagist](https://packagist.org/packages/se7enxweb/ocsimpleldaploginhandler)
 
   </details>
 
@@ -5103,7 +5255,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   OWLanguageRedirect détecte la langue par défaut du navigateur et redirige l'utilisateur vers sa langue préférée.
 
-  Composer: `se7enxweb/owlanguageredirect` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWLanguageRedirect`
+  Composer: `se7enxweb/owlanguageredirect` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWLanguageRedirect` · [Packagist](https://packagist.org/packages/se7enxweb/owlanguageredirect)
 
   </details>
 
@@ -5115,7 +5267,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   It also adds a Migrations tab to the administration (shown with the database icon in the admin4 design) that writes those migration classes for you from what already exists in the database, and shows which migration version each extension is at.
 
-  Composer: `se7enxweb/owmigration` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWMigration`
+  Composer: `se7enxweb/owmigration` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `Open-Wide/OWMigration` · [Packagist](https://packagist.org/packages/se7enxweb/owmigration)
 
   </details>
 
@@ -5131,7 +5283,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   To use, simply add a reCAPTCHA attribute to your content class.
 
-  Composer: `se7enxweb/recaptcha` · PHP )=7.2.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/recaptcha`
+  Composer: `se7enxweb/recaptcha` · PHP )=7.2.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/recaptcha` · [Packagist](https://packagist.org/packages/se7enxweb/recaptcha)
 
   </details>
 
@@ -5147,7 +5299,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   If settings/site.ini already contains LoginHandler()=standard, that line should be removed or commented so the override order takes effect.
 
-  Composer: `se7enxweb/sevenx_authentication_2fa` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_authentication_2fa` · PHP )=8.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_authentication_2fa)
 
   </details>
 
@@ -5157,7 +5309,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/superuser` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/superuser`
+  Composer: `se7enxweb/superuser` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/superuser` · [Packagist](https://packagist.org/packages/se7enxweb/superuser)
 
   </details>
 
@@ -5169,7 +5321,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   Everything is managed from the Syndication tab of the administration (shown with the rss icon in admin4), from the console, and from two cronjob parts.
 
-  Composer: `se7enxweb/syndication` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/syndication` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/syndication)
 
   </details>
 
@@ -5193,7 +5345,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   The package type is ezpublish-legacy-extension, so the installer (se7enxweb/ezpublish-legacy-installer) places it in extension/xrowpiwik.
 
-  Composer: `se7enxweb/xrowpiwik` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `xrowgmbh/xrowpiwik`
+  Composer: `se7enxweb/xrowpiwik` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `xrowgmbh/xrowpiwik` · [Packagist](https://packagist.org/packages/se7enxweb/xrowpiwik)
 
   </details>
 
@@ -5203,7 +5355,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   In the Backend ( User-)Roles and Policies ) create a the policy for the role "Anonymous" with access to the Module "files" with Funtion "read" and Limitation "free". Now do the same for the role "Member" and the Limitation "protected".
 
-  Composer: `se7enxweb/xrowsecuredfiles` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowsecuredfiles`
+  Composer: `se7enxweb/xrowsecuredfiles` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowsecuredfiles` · [Packagist](https://packagist.org/packages/se7enxweb/xrowsecuredfiles)
 
   </details>
 
@@ -5215,7 +5367,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/autorss` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/autorss`
+  Composer: `se7enxweb/autorss` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/autorss` · [Packagist](https://packagist.org/packages/se7enxweb/autorss)
 
   </details>
 
@@ -5223,7 +5375,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bccleanuprss` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bccleanuprss`
+  Composer: `se7enxweb/bccleanuprss` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bccleanuprss` · [Packagist](https://packagist.org/packages/se7enxweb/bccleanuprss)
 
   </details>
 
@@ -5231,7 +5383,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Composer: `se7enxweb/bcgooglesitemaps` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcgooglesitemaps`
+  Composer: `se7enxweb/bcgooglesitemaps` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bcgooglesitemaps` · [Packagist](https://packagist.org/packages/se7enxweb/bcgooglesitemaps)
 
   </details>
 
@@ -5245,7 +5397,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   The solution is configured to work virtually by default once properly installed.
 
-  Composer: `se7enxweb/bcrssfeeds` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcrssfeeds`
+  Composer: `se7enxweb/bcrssfeeds` · PHP )=5.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcrssfeeds` · [Packagist](https://packagist.org/packages/se7enxweb/bcrssfeeds)
 
   </details>
 
@@ -5273,7 +5425,33 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   Translations in English, French and Chinese (both simplified and traditional) are provided.
 
-  Composer: `se7enxweb/eaberrorpages` · PHP )=8.0 · Smarty · Fork of `eab-dev/eaberrorpages`
+  Composer: `se7enxweb/eaberrorpages` · PHP )=8.0 · Smarty · Fork of `eab-dev/eaberrorpages` · [Packagist](https://packagist.org/packages/se7enxweb/eaberrorpages)
+
+  </details>
+
+- [exp_find_index_extras](https://github.com/se7enxweb/exp_find_index_extras) - Exponential extension: ready ezfind index-time plugins (ancestor names, related names and keywords, tags, reading time, publish year/month facets) per class, plus batched subtree/class/node reindexing from CLI, cron ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Ready-made index-time plugins for ezfind (Solr) and batched reindexing for Exponential.
+
+  A Solr search only finds what was put into the index. Out of the box ezfind indexes an object's own attributes and some meta data, so a search does not know which folder an article sits in, what the articles it relates to are called, how long it takes to ...
+
+  What was missing is reindexing an arbitrary subtree, class or node list on demand, in batches, from the command line or the administration, and the ready plugins.
+
+  Composer: `se7enxweb/exp_find_index_extras` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_find_index_extras)
+
+  </details>
+
+- [exp_find_relevance](https://github.com/se7enxweb/exp_find_relevance) - Named relevance profiles for ezfind (Solr) searches in Exponential: recency decay, relative minimum score, exact title and class boosts, with an explain view.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Better search ranking for content sites that search with ezfind (Solr). You describe a ranking once, as a named relevance profile in an INI file, and use it from templates, from content/search and from the command line.
+
+  ezfind already offers parts of this (see "Built in first" below). The package adds what is missing: named, reusable profiles, the half-life arithmetic, the relative cutoff, exact-match handling, a search engine plugin for content/search and the explain view.
+
+  Composer: `se7enxweb/exp_find_relevance` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_find_relevance)
 
   </details>
 
@@ -5289,6 +5467,20 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   </details>
 
+- [exppackagestats](https://github.com/se7enxweb/exppackagestats) - Package download statistics for Exponential: npm and Packagist, with daily history, an interactive chart, a sortable table or cards, and a public JSON.
+
+  <details><summary>☑️ Officially Approved</summary>
+
+  Download statistics of your packages on npm and Packagist, shown on an Exponential page: headline tiles with the change against the period before, an interactive chart (30 days, 90 days, a year or all; daily, weekly or monthly), a sortable and searchable ...
+
+  Pages never call npm or Packagist. A scheduled command fetches the figures, keeps the daily history and stores it; templates and the JSON read the stored copy.
+
+  A failed request keeps the stored figures; the page says when the last complete update was.
+
+  Composer: `se7enxweb/exppackagestats` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exppackagestats)
+
+  </details>
+
 - [ezfind](https://github.com/se7enxweb/ezfind) - EZ Find LS replaces the built-in database search of Exponential with Apache Solr. It is for site owners and developers who want search results ranked by relevance, the search words highlighted in the results, facets ...
 
   <details><summary>✅ Officially Supported</summary>
@@ -5297,7 +5489,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   It is a search engine plugin: once it is active, the normal content/search page, the admin search box and fetch( content, search ) all go through Solr, and the extension adds a richer fetch( ezfind, search ) for templates.
 
-  Composer: `se7enxweb/ezfind` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezfind`
+  Composer: `se7enxweb/ezfind` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezfind` · [Packagist](https://packagist.org/packages/se7enxweb/ezfind)
 
   </details>
 
@@ -5335,7 +5527,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   You have to add a fieldtype (name e.g ezpevent) to your event class. Here you can set "from to"-dates wich are included and also excluded.
 
-  Composer: `se7enxweb/ezpublish-event` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/ezpublish-event`
+  Composer: `se7enxweb/ezpublish-event` · License: GPL-2.0 · PHP · Fork of `xrowgmbh/ezpublish-event` · [Packagist](https://packagist.org/packages/se7enxweb/ezpublish-event)
 
   </details>
 
@@ -5367,7 +5559,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   Suppose you have the following tag structure, with the ID in brackets.
 
-  Composer: `se7enxweb/eztagfeed` · License: GPL-2.0 · PHP · Fork of `harryonline/eztagfeed`
+  Composer: `se7enxweb/eztagfeed` · License: GPL-2.0 · PHP · Fork of `harryonline/eztagfeed` · [Packagist](https://packagist.org/packages/se7enxweb/eztagfeed)
 
   </details>
 
@@ -5379,7 +5571,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/googlesitemapgenerator` · PHP )=8.0 · Smarty · Fork of `eab-dev/googlesitemapgenerator`
+  Composer: `se7enxweb/googlesitemapgenerator` · PHP )=8.0 · Smarty · Fork of `eab-dev/googlesitemapgenerator` · [Packagist](https://packagist.org/packages/se7enxweb/googlesitemapgenerator)
 
   </details>
 
@@ -5403,7 +5595,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/keyteq-sitemap-extension` · PHP )=8.0 · PHP · Fork of `Keyteq/sitemap-extension`
+  Composer: `se7enxweb/keyteq-sitemap-extension` · PHP )=8.0 · PHP · Fork of `Keyteq/sitemap-extension` · [Packagist](https://packagist.org/packages/se7enxweb/keyteq-sitemap-extension)
 
   </details>
 
@@ -5411,7 +5603,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/mugodiskspace` · PHP )=8.0 · PHP · Fork of `mugoweb/mugodiskspace`
+  Composer: `se7enxweb/mugodiskspace` · PHP )=8.0 · PHP · Fork of `mugoweb/mugodiskspace` · [Packagist](https://packagist.org/packages/se7enxweb/mugodiskspace)
 
   </details>
 
@@ -5421,7 +5613,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   The Mugo Object Relations extension is meant to allow using cross reference metadata on your Exponential object relations.
 
-  Composer: `se7enxweb/mugoobjectrelations` · PHP )=8.0 · PHP · Fork of `mugoweb/mugoobjectrelations`
+  Composer: `se7enxweb/mugoobjectrelations` · PHP )=8.0 · PHP · Fork of `mugoweb/mugoobjectrelations` · [Packagist](https://packagist.org/packages/se7enxweb/mugoobjectrelations)
 
   </details>
 
@@ -5429,7 +5621,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/mugorss` · License: GPL-2.0-only · PHP · Fork of `mugoweb/mugorss`
+  Composer: `se7enxweb/mugorss` · License: GPL-2.0-only · PHP · Fork of `mugoweb/mugorss` · [Packagist](https://packagist.org/packages/se7enxweb/mugorss)
 
   </details>
 
@@ -5441,7 +5633,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   You have a folder full of article classes and below each article you have many images. Every image has a selection attribute that tells you where the picture was taken ( home, office, city, vacation... )
 
-  Composer: `se7enxweb/ngindexer` · License: GPL-2.0 · PHP · Fork of `netgen/ngindexer`
+  Composer: `se7enxweb/ngindexer` · License: GPL-2.0 · PHP · Fork of `netgen/ngindexer` · [Packagist](https://packagist.org/packages/se7enxweb/ngindexer)
 
   </details>
 
@@ -5449,7 +5641,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_ajax_search_example` · PHP )=8.0 · PHP · Fork of `nxc/nxc_ajax_search_example`
+  Composer: `se7enxweb/nxc_ajax_search_example` · PHP )=8.0 · PHP · Fork of `nxc/nxc_ajax_search_example` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_ajax_search_example)
 
   </details>
 
@@ -5457,7 +5649,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_news_sitemap` · PHP )=8.0 · PHP · Fork of `nxc/nxc_news_sitemap`
+  Composer: `se7enxweb/nxc_news_sitemap` · PHP )=8.0 · PHP · Fork of `nxc/nxc_news_sitemap` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_news_sitemap)
 
   </details>
 
@@ -5465,7 +5657,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_sitemap` · PHP )=8.0 · PHP · Fork of `nxc/nxc_sitemap`
+  Composer: `se7enxweb/nxc_sitemap` · PHP )=8.0 · PHP · Fork of `nxc/nxc_sitemap` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_sitemap)
 
   </details>
 
@@ -5475,7 +5667,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_view_from_ga` · PHP )=8.0 · PHP · Fork of `nxc/nxc_view_from_ga`
+  Composer: `se7enxweb/nxc_view_from_ga` · PHP )=8.0 · PHP · Fork of `nxc/nxc_view_from_ga` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_view_from_ga)
 
   </details>
 
@@ -5483,13 +5675,13 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxcmetatags` · PHP )=8.0 · PHP · Fork of `nxc/nxcmetatags`
+  Composer: `se7enxweb/nxcmetatags` · PHP )=8.0 · PHP · Fork of `nxc/nxcmetatags` · [Packagist](https://packagist.org/packages/se7enxweb/nxcmetatags)
 
   </details>
 
 - [ocsearchtools](https://github.com/se7enxweb/ocsearchtools) - Extension for Exponential that uses eZFind to expose new features and views.
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   Estensione per Exponential che utilizza eZFind per esporre nuove funzionalità e visualizzazioni
 
@@ -5501,7 +5693,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owfiltersearch` · PHP )=8.0 · Smarty · Fork of `Open-Wide/OwFilterSearch`
+  Composer: `se7enxweb/owfiltersearch` · PHP )=8.0 · Smarty · Fork of `Open-Wide/OwFilterSearch` · [Packagist](https://packagist.org/packages/se7enxweb/owfiltersearch)
 
   </details>
 
@@ -5513,7 +5705,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   OW RobotsTxt provide a content class and its override to manage robot.txt on production and no-production environnement.
 
-  Composer: `se7enxweb/owrobotstxt` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWRobotsTxt`
+  Composer: `se7enxweb/owrobotstxt` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWRobotsTxt` · [Packagist](https://packagist.org/packages/se7enxweb/owrobotstxt)
 
   </details>
 
@@ -5529,7 +5721,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   It's also possible to use attribute names like "{attribute_identifier}" in rules to create dynamic content. You can use condition with "/" {attribute_identifier1/attribute_identifier2} : if a content is not defined, it will use the other field
 
-  Composer: `se7enxweb/owseo` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSeo`
+  Composer: `se7enxweb/owseo` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSeo` · [Packagist](https://packagist.org/packages/se7enxweb/owseo)
 
   </details>
 
@@ -5547,7 +5739,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/xrowfeed` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowfeed`
+  Composer: `se7enxweb/xrowfeed` · PHP )=8.0 · PHP · Fork of `xrowgmbh/xrowfeed` · [Packagist](https://packagist.org/packages/se7enxweb/xrowfeed)
 
   </details>
 
@@ -5561,7 +5753,7 @@ Search engines and filters, Solr, sitemaps, meta data, feeds and statistics: eve
 
   Adding 578 nodes to the sitemap. 578 / 578 (+++++++++++++++++++++++++++++++++++++++++++++++++++++++++)) 100,00%
 
-  Composer: `se7enxweb/xrowmetadata` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/xrowmetadata`
+  Composer: `se7enxweb/xrowmetadata` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/xrowmetadata` · [Packagist](https://packagist.org/packages/se7enxweb/xrowmetadata)
 
   </details>
 
@@ -5613,7 +5805,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   The extension registers itself via settings/design.ini.append.php (DesignExtensions()=cjw_bootstrap5) in the universal fallback design standard — so it works regardless of which design (SiteDesign) the siteaccess uses, and does not need to be copied into your ...
 
-  Composer: `se7enxweb/cjw-bootstrap5` · PHP )=8.0 · License: GPL-2.0-or-later · SCSS
+  Composer: `se7enxweb/cjw-bootstrap5` · PHP )=8.0 · License: GPL-2.0-or-later · SCSS · [Packagist](https://packagist.org/packages/se7enxweb/cjw-bootstrap5)
 
   </details>
 
@@ -5627,7 +5819,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   See INSTALL.md to set it up and CHANGELOG.md for the releases.
 
-  Composer: `se7enxweb/cjw_themes_jumper` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty
+  Composer: `se7enxweb/cjw_themes_jumper` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/cjw_themes_jumper)
 
   </details>
 
@@ -5643,7 +5835,19 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   See INSTALL.md; the changes per release are in CHANGELOG.md.
 
-  Composer: `se7enxweb/cjw_tmv` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/cjw_tmv` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/cjw_tmv)
+
+  </details>
+
+- [exp_ecosystem](https://github.com/se7enxweb/exp_ecosystem) - The theme of exponential.earth (design exp2027), an Exponential extension.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  The exp_ecosystem extension is the theme of exponential.earth. It provides the site's designs (exp2027 is the active one), templates, stylesheets, JavaScript, images and videos, together with the extension's settings, modules, classes, cron jobs and command ...
+
+  tests/mobile_nav_reachability.py proves that the collapsed (mobile) header menu works on phones: on 360x640, 375x667, 390x844, 412x915 and 844x390, in Chromium (Android Chrome) and WebKit (iOS Safari) with touch, every menu item and submenu item can be ...
+
+  Smarty
 
   </details>
 
@@ -5653,7 +5857,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   Possibilità di schedulare l'importazione automatica di nuovi contenuti da un repository su un tag (Tematica) specifico.
 
-  Composer: `se7enxweb/itobjectsync` · License: GPL-2.0 · PHP · Fork of `trentinodigitale/itobjectsync`
+  Composer: `se7enxweb/itobjectsync` · License: GPL-2.0 · PHP · Fork of `trentinodigitale/itobjectsync` · [Packagist](https://packagist.org/packages/se7enxweb/itobjectsync)
 
   </details>
 
@@ -5759,7 +5963,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   None; Only Exponential is required. This solution is compatible with any version of Exponential software (3.x -) 6.x)
 
-  Composer: `se7enxweb/sevenx_themes_admin3` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Replaced by `kernel`
+  Composer: `se7enxweb/sevenx_themes_admin3` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · Replaced by `kernel` · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_themes_admin3)
 
   </details>
 
@@ -5773,7 +5977,7 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   The switch itself, its toolbar tool (admin_ui_switch), its policy and its session handling are part of the Exponential kernel. The extension ships no kernel overrides, no module and no toolbar tool of its own.
 
-  Composer: `se7enxweb/sevenx_themes_admin_classic` · PHP )=5.6 · License: GPL-2.0-or-later · Smarty · Replaced by `kernel`
+  Composer: `se7enxweb/sevenx_themes_admin_classic` · PHP )=5.6 · License: GPL-2.0-or-later · Smarty · Replaced by `kernel` · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_themes_admin_classic)
 
   </details>
 
@@ -5785,19 +5989,19 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   54 operators registered via autoloads/eztemplateautoload.php and activated by (TemplateSettings) ExtensionAutoloadPath()=sevenx_themes_media, including ngsite, app, exponential, path, content_link, image, ng_image_alias, intro, title, enhanced_link ...
 
-  Composer: `se7enxweb/sevenx-themes-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript
+  Composer: `se7enxweb/sevenx-themes-media` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · JavaScript · [Packagist](https://packagist.org/packages/se7enxweb/sevenx-themes-media)
 
   </details>
 
-- [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR plus hydration) from the API contract, with the PHP media design as fallback.
+- [sevenx_themes_react](https://github.com/se7enxweb/sevenx_themes_react) - Exponential React - The Official Exponential React Design react_media for Exponential 6: the media design rendered by React (Node.js SSR plus hydration) from the API contract, with the PHP media design as fallback.
 
-  <details><summary>⏳ Status pending 📦 Installed by default</summary>
+  <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   The design react_media for Exponential 6: the media design of sevenx_themes_media, rendered by React.
 
-  Status: 0.0.1.4, early development. React renders the front page, landing and topic pages, articles, blog posts, news, categories, recipes and galleries, and the site map each switched on by name in ssr/site.config.json; the tag cloud and the forgotten ...
+  Status: 0.0.1.17, early development. React renders the front page, landing and topic pages, articles, blog posts, news, categories, recipes, galleries, videos, the contact form, the showcase and its blocks, the site map and tag cloud, search, the 404 page ...
 
-  Composer: `se7enxweb/sevenx-themes-react` · PHP ^7.4 or ^8.0 · License: MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later · TypeScript
+  Composer: `se7enxweb/sevenx-themes-react` · PHP ^7.4 or ^8.0 · License: MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later · TypeScript · [Packagist](https://packagist.org/packages/se7enxweb/sevenx-themes-react)
 
   </details>
 
@@ -5805,7 +6009,19 @@ Front-end and admin designs: the media, simple and React themes, the classic and
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
-  Composer: `se7enxweb/sevenx_themes_simple` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty
+  Composer: `se7enxweb/sevenx_themes_simple` · PHP )=5.0.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_themes_simple)
+
+  </details>
+
+- [sevenx_themes_slash](https://github.com/se7enxweb/sevenx_themes_slash) - The slashnews design of slash, the free social news engine behind slashnews.earth, for Exponential 6.0.15 with diggClone.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  The slashnews design of slash, the free and open source social news engine that runs slashnews.earth. Project portal: project.slashnews.earth.
+
+  A news-for-nerds front end for Exponential 6.0.15 on top of the diggClone engine: recent and firehose lists, popular, all, past (day by day), Ask, Show, a site-wide comment stream, categories, member pages, rotating quotes, and a light and dark mode.
+
+  Composer: `se7enxweb/sevenx_themes_slash` · PHP )=8.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_themes_slash)
 
   </details>
 
@@ -5823,7 +6039,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   This is intended as a command line tool, allthough it has been set up as a cronjob in case that could come in handy for some tasks.
 
-  Composer: `se7enxweb/batchtool` · PHP )=8.0 · PHP · Fork of `arnebratt/Batchtool`
+  Composer: `se7enxweb/batchtool` · PHP )=8.0 · PHP · Fork of `arnebratt/Batchtool` · [Packagist](https://packagist.org/packages/se7enxweb/batchtool)
 
   </details>
 
@@ -5837,7 +6053,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Download a release from (or Git clone extension/bccie) and place it so that the files are in extension/bccie of your installation. The folder must be called bccie.
 
-  Composer: `se7enxweb/bccie` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bccie`
+  Composer: `se7enxweb/bccie` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/bccie` · [Packagist](https://packagist.org/packages/se7enxweb/bccie)
 
   </details>
 
@@ -5869,7 +6085,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   To use this script you must first regenerate autoloads for your installation
 
-  Composer: `se7enxweb/bcgeneratestaticcache` · PHP )=7.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcgeneratestaticcache`
+  Composer: `se7enxweb/bcgeneratestaticcache` · PHP )=7.0.0 · License: GPL-2.0+ · PHP · Fork of `brookinsconsulting/bcgeneratestaticcache` · [Packagist](https://packagist.org/packages/se7enxweb/bcgeneratestaticcache)
 
   </details>
 
@@ -5877,7 +6093,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/bcsubtreeremovebyrange` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcsubtreeremovebyrange`
+  Composer: `se7enxweb/bcsubtreeremovebyrange` · PHP )=8.0 · PHP · Fork of `brookinsconsulting/bcsubtreeremovebyrange` · [Packagist](https://packagist.org/packages/se7enxweb/bcsubtreeremovebyrange)
 
   </details>
 
@@ -5911,7 +6127,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   It is a wrapper for ickmull and adds a button to the ezwt toolbar allowing a user to download the page's text in a ZIP file containing the content in ICML format plus required images.
 
-  Composer: `se7enxweb/eabickmull` · License: GPL-2.0 · XSLT · Fork of `eab-dev/eabickmull`
+  Composer: `se7enxweb/eabickmull` · License: GPL-2.0 · XSLT · Fork of `eab-dev/eabickmull` · [Packagist](https://packagist.org/packages/se7enxweb/eabickmull)
 
   </details>
 
@@ -5923,13 +6139,75 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   </details>
 
+- [exp_announcement_banner](https://github.com/se7enxweb/exp_announcement_banner) - Exponential extension: site-wide announcement banners published as content, scheduled, by severity, per siteaccess or subtree, dismissible per version, cache-friendly and accessible.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Site-wide notices that editors publish as content: a planned outage, new opening hours, a service disruption. Each banner has a severity (information, warning, critical), an optional start and end, an optional link, and can be aimed at some siteaccesses or at ...
+
+  The pages stay cacheable. A page carries only an empty region; a small script reads the live banners from one cached JSON list per siteaccess and draws them.
+
+  Composer: `se7enxweb/exp_announcement_banner` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_announcement_banner)
+
+  </details>
+
+- [exp_attribute_tools](https://github.com/se7enxweb/exp_attribute_tools) - Exponential console commands to change content classes on a live site: add attributes with computed values, rename, remove, copy, move and transform content with datatype-aware conversion, dry run, batches and JSON ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Console commands that change content classes on a live Exponential site the way a deployment should: planned, repeatable, reversible and without editing objects by hand.
+
+  A content model is never finished. A field gets a better identifier, a plain text field has to become rich text, a new field needs a sensible value on the 4,000 objects that already exist, a title column collected stray spaces over the years.
+
+  Composer: `se7enxweb/exp_attribute_tools` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_attribute_tools)
+
+  </details>
+
+- [exp_content_archive](https://github.com/se7enxweb/exp_content_archive) - Exponential extension: rule-based archiving that moves old content into dated archive folders, keeps old URLs redirecting, sets state/section, with cronjob, console dry run and year/month navigation.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Rule-based archiving for Exponential: content that has grown old is moved out of the live sections into dated archive folders (Archive/2024/05), every old URL keeps working, and visitors get "archive by year and month" navigation.
+
+  A site that publishes every day fills its news, blog and press sections with thousands of pages. Lists get slow, editors scroll past years of old items, and the section's section/role settings apply to content that is no longer current.
+
+  Composer: `se7enxweb/exp_content_archive` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_content_archive)
+
+  </details>
+
+- [exp_proxy_purge](https://github.com/se7enxweb/exp_proxy_purge) - Exponential extension: purge Varnish, nginx, any HTTP purge API and Cloudflare when content changes, with the kernel's own purge tags.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  When an editor publishes, moves, hides or removes content, the pages that show it change. Exponential clears its own caches at once, but a reverse proxy (Varnish, nginx) or a CDN (Cloudflare) in front of the site keeps serving the copy it stored until that ...
+
+  Exponential 6.x has a role-aware HTTP cache of its own (settings/httpcache.ini). It tags every page it stores, purges its own copies on publish (ContentChangePurges=all/tags) and can send the tags in a response header for a proxy ...
+
+  Composer: `se7enxweb/exp_proxy_purge` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_proxy_purge)
+
+  </details>
+
 - [exp_static_html_imports](https://github.com/se7enxweb/exp_static_html_imports) - Exponential static site import framework: import static HTML, Markdown and crawled sites into the content tree by content classes.
 
   <details><summary>✅ Officially Supported</summary>
 
   Imports a static site into the content tree of Exponential, page by page, into content classes, and keeps the imported pages in step with their source on every later run.
 
-  Composer: `se7enxweb/exp_static_html_imports` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/exp_static_html_imports` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_static_html_imports)
+
+  </details>
+
+- [exp_typography](https://github.com/se7enxweb/exp_typography) - Exponential Typography: language-aware curly quotes, apostrophes, primes, dashes and ellipses for Exponential content: publish workflow event, template operator and command line converter.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Plus an editor page, exp_typography/preview, where anyone with the policy can paste text, pick a language and see exactly what the three produce.
+
+  Profiles exist for English, German, French, Polish, Dutch, Spanish and Portuguese (Brazil and Portugal); every character can be changed and new profiles added in exp_typography.ini.
+
+  On publish. Setup, Workflows: add the event "Typography (quotes, dashes, ellipses)" to a workflow and connect it to content / publish / before (Setup, Triggers).
+
+  Composer: `se7enxweb/exp_typography` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_typography)
 
   </details>
 
@@ -5943,7 +6221,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   The OpenContent fork fixed that and added guards, but carried its own faults: a conversion that failed part way through was never rolled back, and the batch script could not terminate if an object refused to convert.
 
-  Composer: `se7enxweb/expchangeclass` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/expchangeclass` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expchangeclass)
 
   </details>
 
@@ -6005,7 +6283,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   "Please Note: This project is not associated with the original Exponential software or its original developer, eZ Systems or Ibexa".
 
-  Composer: `se7enxweb/exponentialbasic` · PHP ^8.2 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcommunity2`
+  Composer: `se7enxweb/exponentialbasic` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezcommunity2` · [Packagist](https://packagist.org/packages/se7enxweb/exponentialbasic)
 
   </details>
 
@@ -6027,7 +6305,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Approval workflow event with support for selecting multiple approvers, and author selected approvers. It also allows the approves to edit the pending objects, and can be used to create multistep approval workflows.
 
-  Composer: `se7enxweb/ezapprove2` · PHP )=8.0 · PHP · Fork of `eab-dev/ezapprove2`
+  Composer: `se7enxweb/ezapprove2` · PHP )=8.0 · PHP · Fork of `eab-dev/ezapprove2` · [Packagist](https://packagist.org/packages/se7enxweb/ezapprove2)
 
   </details>
 
@@ -6049,7 +6327,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   . the extension aims to synchronize content with a 100% accuracy, including e.g. objects states, sections, multiple locations etc... . whenever a content is edited on the source server, the changes are recorded locally in the database (not sent immediately) .
 
-  Composer: `se7enxweb/ezcontentstaging` · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ezcontentstaging`
+  Composer: `se7enxweb/ezcontentstaging` · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ezcontentstaging` · [Packagist](https://packagist.org/packages/se7enxweb/ezcontentstaging)
 
   </details>
 
@@ -6057,7 +6335,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezdbintegrity` · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ezdbintegrity`
+  Composer: `se7enxweb/ezdbintegrity` · License: GPL-2.0-or-later · PHP · Fork of `gggeek/ezdbintegrity` · [Packagist](https://packagist.org/packages/se7enxweb/ezdbintegrity)
 
   </details>
 
@@ -6073,7 +6351,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   eZDevTools requires at least Exponential 4.5 Matterhorn or superior (community edition starting from 2010.4), as it uses and extends REST API introduced in this version.
 
-  Composer: `se7enxweb/ezdevtools` · PHP )=8.0 · PHP · Fork of `lolautruche/ezdevtools`
+  Composer: `se7enxweb/ezdevtools` · PHP )=8.0 · PHP · Fork of `lolautruche/ezdevtools` · [Packagist](https://packagist.org/packages/se7enxweb/ezdevtools)
 
   </details>
 
@@ -6087,13 +6365,13 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   It includes GeSHi files for eZ own .tpl and .ini syntaxes, that can be used in other applications outside of eZ Publish.
 
-  Composer: `se7enxweb/ezgeshi` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezgeshi`
+  Composer: `se7enxweb/ezgeshi` · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/ezgeshi` · [Packagist](https://packagist.org/packages/se7enxweb/ezgeshi)
 
   </details>
 
 - [ezjscore](https://github.com/se7enxweb/ezjscore) - Exponential CSS Stylesheet and JavaScript Asset Packer Solution. Proven to improve your performence!
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>✅ Officially Supported</summary>
 
   ezjscore is the script and style backbone of Exponential: it packs your JavaScript and CSS into single cached files, loads jQuery, and lets JavaScript call PHP functions on the server through one simple endpoint.
 
@@ -6105,7 +6383,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
 - [ezodf](https://github.com/se7enxweb/ezodf) - EZ ODF Enables import and export of OpenOffice.org Writer documents within Exponential.
 
-  <details><summary>⏳ Status pending 📦 Installed by default</summary>
+  <details><summary>⛔ Officially Deprecated 📦 Installed by default</summary>
 
   ezodf imports documents into Exponential and exports items as documents: Word (DOCX, DOC), OpenDocument, RTF, PDF, Markdown, HTML, spreadsheets, presentations and the formats of OpenOffice.org 1.x and StarOffice, with LibreOffice as the converter.
 
@@ -6113,7 +6391,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Activate ezodf in (ExtensionSettings) ActiveExtensions() (the installation wizard activates it by default), regenerate the autoloads (PHP bin/php/ezpgenerateautoloads.php -e) and clear the caches.
 
-  Composer: `se7enxweb/ezodf` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezodf`
+  Composer: `se7enxweb/ezodf` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezodf` · [Packagist](https://packagist.org/packages/se7enxweb/ezodf)
 
   </details>
 
@@ -6143,7 +6421,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   The create, update and delete calls are written by the kernel's expContentWriter (Exponential 6.0.15 or later), so no other extension is needed; nxc_powercontent is no longer required. On an older kernel the write calls answer 501 and the reads work as before.
 
-  Composer: `se7enxweb/ezprestapi` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/ezprestapi` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/ezprestapi)
 
   </details>
 
@@ -6155,7 +6433,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/ezprestapi).
 
-  Composer: `se7enxweb/ezprestapiprovider` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezprestapiprovider` · Replaced by `se7enxweb/ezprestapi`
+  Composer: `se7enxweb/ezprestapiprovider` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezprestapiprovider` · Replaced by `se7enxweb/ezprestapi` · [Packagist](https://packagist.org/packages/se7enxweb/ezprestapiprovider)
 
   </details>
 
@@ -6177,7 +6455,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/expqueue).
 
-  Composer: `se7enxweb/ezscriptmonitor` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezscriptmonitor` · Replaced by `se7enxweb/expqueue`
+  Composer: `se7enxweb/ezscriptmonitor` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezscriptmonitor` · Replaced by `se7enxweb/expqueue` · [Packagist](https://packagist.org/packages/se7enxweb/ezscriptmonitor)
 
   </details>
 
@@ -6185,7 +6463,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezssp` · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/ezssp`
+  Composer: `se7enxweb/ezssp` · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/ezssp` · [Packagist](https://packagist.org/packages/se7enxweb/ezssp)
 
   </details>
 
@@ -6195,7 +6473,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Officially Deprecated for Exponential 6 (replaced by se7enxweb/git_manager).
 
-  Composer: `se7enxweb/ezsvn` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/ezsvn` · Replaced by `se7enxweb/git_manager`
+  Composer: `se7enxweb/ezsvn` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `ezpublishlegacyprojects/ezsvn` · Replaced by `se7enxweb/git_manager` · [Packagist](https://packagist.org/packages/se7enxweb/ezsvn)
 
   </details>
 
@@ -6203,7 +6481,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/eztagdescription` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/eztagdescription`
+  Composer: `se7enxweb/eztagdescription` · License: GPL-2.0 · Smarty · Fork of `OpencontentCoop/eztagdescription` · [Packagist](https://packagist.org/packages/se7enxweb/eztagdescription)
 
   </details>
 
@@ -6217,7 +6495,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   because the Bold Agency siteaccess has no fit-healthy subtree. With ezurlmultisite the same template code makes
 
-  Composer: `se7enxweb/ezurlmultisite` · PHP )=7.4 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/ezurlmultisite` · PHP )=7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/ezurlmultisite)
 
   </details>
 
@@ -6225,7 +6503,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ezxmlexport-ls` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezxmlexport`
+  Composer: `se7enxweb/ezxmlexport-ls` · License: GPL-2.0 · PHP · Fork of `ezsystems/ezxmlexport` · [Packagist](https://packagist.org/packages/se7enxweb/ezxmlexport-ls)
 
   </details>
 
@@ -6241,7 +6519,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   It is meant for developers who integrate Exponential with other systems, and for administrators who need to see what a remote service really answers.
 
-  Composer: `se7enxweb/ggwebservices` · PHP )=8.0 · License: GPL-2.0-or-later · JavaScript · Fork of `gggeek/ggwebservices`
+  Composer: `se7enxweb/ggwebservices` · PHP )=8.0 · License: GPL-2.0-or-later · JavaScript · Fork of `gggeek/ggwebservices` · [Packagist](https://packagist.org/packages/se7enxweb/ggwebservices)
 
   </details>
 
@@ -6265,7 +6543,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/jvlogout` · PHP )=8.0 · PHP · Fork of `lolautruche/jvLogout`
+  Composer: `se7enxweb/jvlogout` · PHP )=8.0 · PHP · Fork of `lolautruche/jvLogout` · [Packagist](https://packagist.org/packages/se7enxweb/jvlogout)
 
   </details>
 
@@ -6281,7 +6559,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   To export a translation file as a CSV, build a URL like this mugo_i18n/csv/&lt;extension_name&gt;/&lt;locale&gt;
 
-  Composer: `se7enxweb/mugo_i18n` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_i18n`
+  Composer: `se7enxweb/mugo_i18n` · License: GPL-2.0 · PHP · Fork of `mugoweb/mugo_i18n` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_i18n)
 
   </details>
 
@@ -6291,7 +6569,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/mugo_memcache` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_memcache`
+  Composer: `se7enxweb/mugo_memcache` · PHP )=8.0 · PHP · Fork of `mugoweb/mugo_memcache` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_memcache)
 
   </details>
 
@@ -6317,13 +6595,13 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   It is for sites that already run behind Varnish. The extension does not decide what Varnish caches or for how long (that is the job of your VCL and of the Cache-Control headers the site sends); it only makes sure the right objects are purged.
 
-  Composer: `se7enxweb/mugo_varnish` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `mugoweb/mugo_varnish`
+  Composer: `se7enxweb/mugo_varnish` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `mugoweb/mugo_varnish` · [Packagist](https://packagist.org/packages/se7enxweb/mugo_varnish)
 
   </details>
 
 - [mzcategoryselection](https://github.com/se7enxweb/mzcategoryselection) - A multi attribute content selection datatype. Great for developers!
 
-  <details><summary>⏳ Status pending</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   mzcategoryselection is a port of ezcategoryselection contribution for Exponential 4.1+
 
@@ -6341,7 +6619,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Netgen Class List Datatype is an Exponential extension that provides a datatype to select and store a list of content classes.
 
-  Composer: `se7enxweb/ngclasslist` · License: GPL-2.0-or-later · PHP · Fork of `netgen/ngclasslist`
+  Composer: `se7enxweb/ngclasslist` · License: GPL-2.0-or-later · PHP · Fork of `netgen/ngclasslist` · [Packagist](https://packagist.org/packages/se7enxweb/ngclasslist)
 
   </details>
 
@@ -6351,7 +6629,15 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Netgen Symfony Tools is an Exponential 4 extension that provides a way to include Twig templates, as well as running Symfony sub-requests, directly from the Exponential templates.
 
-  Composer: `se7enxweb/ngsymfonytools` · License: GPL-2.0-or-later · PHP · Fork of `netgen/ngsymfonytools`
+  Composer: `se7enxweb/ngsymfonytools` · License: GPL-2.0-or-later · PHP · Fork of `netgen/ngsymfonytools` · [Packagist](https://packagist.org/packages/se7enxweb/ngsymfonytools)
+
+  </details>
+
+- [nusoap](https://github.com/se7enxweb/nusoap) - Advanced Soap Web Service API Library for Exponential (Tested with Exponential 6.0).
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  PHP
 
   </details>
 
@@ -6361,7 +6647,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/nxc_export` · PHP )=8.0 · PHP · Fork of `nxc/nxc_export`
+  Composer: `se7enxweb/nxc_export` · PHP )=8.0 · PHP · Fork of `nxc/nxc_export` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_export)
 
   </details>
 
@@ -6369,7 +6655,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_import` · PHP )=8.0 · PHP · Fork of `nxc/nxc_import`
+  Composer: `se7enxweb/nxc_import` · PHP )=8.0 · PHP · Fork of `nxc/nxc_import` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_import)
 
   </details>
 
@@ -6385,7 +6671,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   $m = new nxcMemcache( 'profiles/bill_gates.txt' ); $m-)store( 'some content' );
 
-  Composer: `se7enxweb/nxc_memcache` · PHP )=8.0 · PHP · Fork of `nxc/nxc_memcache`
+  Composer: `se7enxweb/nxc_memcache` · PHP )=8.0 · PHP · Fork of `nxc/nxc_memcache` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_memcache)
 
   </details>
 
@@ -6393,7 +6679,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_restoretrash` · PHP )=8.0 · PHP · Fork of `nxc/nxc_restoretrash`
+  Composer: `se7enxweb/nxc_restoretrash` · PHP )=8.0 · PHP · Fork of `nxc/nxc_restoretrash` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_restoretrash)
 
   </details>
 
@@ -6409,7 +6695,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_translations` · PHP )=8.0 · PHP · Fork of `nxc/nxc_translations`
+  Composer: `se7enxweb/nxc_translations` · PHP )=8.0 · PHP · Fork of `nxc/nxc_translations` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_translations)
 
   </details>
 
@@ -6417,7 +6703,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/nxc_varnish` · PHP )=8.0 · PHP · Fork of `nxc/nxc_varnish`
+  Composer: `se7enxweb/nxc_varnish` · PHP )=8.0 · PHP · Fork of `nxc/nxc_varnish` · [Packagist](https://packagist.org/packages/se7enxweb/nxc_varnish)
 
   </details>
 
@@ -6429,7 +6715,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   L'estensione utilizza design.ini(StylesheetSettings) e design.ini(JavaScriptSettings) per includere gli asset, se il tuo design non usa queste configurazioni, devi includere manualmente i file javascript/jquery.ezinputcountchar.js e ...
 
-  Composer: `se7enxweb/occountchar` · License: GPL-2.0 · JavaScript · Fork of `OpencontentCoop/occountchar`
+  Composer: `se7enxweb/occountchar` · License: GPL-2.0 · JavaScript · Fork of `OpencontentCoop/occountchar` · [Packagist](https://packagist.org/packages/se7enxweb/occountchar)
 
   </details>
 
@@ -6443,7 +6729,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Without the tab the pages are reached through the Crontab viewer link the extension adds to the Setup menu ((Leftmenu_setup)).
 
-  Composer: `se7enxweb/occronjobs` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/occronjobs`
+  Composer: `se7enxweb/occronjobs` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `OpencontentCoop/occronjobs` · [Packagist](https://packagist.org/packages/se7enxweb/occronjobs)
 
   </details>
 
@@ -6459,7 +6745,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   You can add your own handler by creating a PHP class which implements oEmbedProviderInterface and adding a oEmbedProviders() in ocembed.ini.
 
-  Composer: `se7enxweb/ocembed` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocembed`
+  Composer: `se7enxweb/ocembed` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocembed` · [Packagist](https://packagist.org/packages/se7enxweb/ocembed)
 
   </details>
 
@@ -6467,7 +6753,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocexportas` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocexportas`
+  Composer: `se7enxweb/ocexportas` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocexportas` · [Packagist](https://packagist.org/packages/se7enxweb/ocexportas)
 
   </details>
 
@@ -6497,7 +6783,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/ocoperatorscollection` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocoperatorscollection`
+  Composer: `se7enxweb/ocoperatorscollection` · License: GPL-2.0 · PHP · Fork of `OpencontentCoop/ocoperatorscollection` · [Packagist](https://packagist.org/packages/se7enxweb/ocoperatorscollection)
 
   </details>
 
@@ -6539,7 +6825,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   This script gets all orphans object attributes and remove them from ezcontentobject_attribute table.
 
-  Composer: `se7enxweb/owdatabasecheckup` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWDatabaseCheckup`
+  Composer: `se7enxweb/owdatabasecheckup` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWDatabaseCheckup` · [Packagist](https://packagist.org/packages/se7enxweb/owdatabasecheckup)
 
   </details>
 
@@ -6547,7 +6833,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/owexportcontent` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWExportContent`
+  Composer: `se7enxweb/owexportcontent` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWExportContent` · [Packagist](https://packagist.org/packages/se7enxweb/owexportcontent)
 
   </details>
 
@@ -6561,7 +6847,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
-  Composer: `se7enxweb/owscriptlogger` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWScriptLogger`
+  Composer: `se7enxweb/owscriptlogger` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWScriptLogger` · [Packagist](https://packagist.org/packages/se7enxweb/owscriptlogger)
 
   </details>
 
@@ -6577,7 +6863,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   If you want more than 10 arguments for your operator, you have to override the $max_operator_parameter attribute.
 
-  Composer: `se7enxweb/owsimpleoperator` · PHP )=5.0.0 · License: GPL-3.0-or-later · PHP · Fork of `brookinsconsulting/OWSimpleOperator`
+  Composer: `se7enxweb/owsimpleoperator` · PHP )=5.0.0 · License: GPL-3.0-or-later · PHP · Fork of `brookinsconsulting/OWSimpleOperator` · [Packagist](https://packagist.org/packages/se7enxweb/owsimpleoperator)
 
   </details>
 
@@ -6589,7 +6875,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Due to the PHP function using the input array as result, it cannot be used via PHPOperatorList.
 
-  Composer: `se7enxweb/owsortoperator` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSortOperator`
+  Composer: `se7enxweb/owsortoperator` · PHP )=8.0 · PHP · Fork of `Open-Wide/OWSortOperator` · [Packagist](https://packagist.org/packages/se7enxweb/owsortoperator)
 
   </details>
 
@@ -6597,7 +6883,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   <details><summary>☑️ Officially Approved</summary>
 
-  Composer: `se7enxweb/responsys` · PHP )=8.0 · PHP · Fork of `nxc/responsys`
+  Composer: `se7enxweb/responsys` · PHP )=8.0 · PHP · Fork of `nxc/responsys` · [Packagist](https://packagist.org/packages/se7enxweb/responsys)
 
   </details>
 
@@ -6609,7 +6895,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Exponential 6.0.15 requires this extension and activates it on every new installation. There the Smarty engine is the kernel's own (lib/smarty, settings/smarty.ini, the .stpl templates of the design fallback), and the extension defers to it: it ships no class ...
 
-  Composer: `se7enxweb/sevenx_smarty` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_smarty` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_smarty)
 
   </details>
 
@@ -6621,11 +6907,11 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Cache entries are stored in Redis/Valkey with TTL based expiry, generation locks and reverse node / subtree indexes so that publishing content selectively purges the affected cache entries.
 
-  If the kernel does not yet contain these calls, the same hooks can be applied as a manual patch. The current rollout (which kernels are already patched) is tracked in /root/bin/doc/SEVENX_VALKEY_CACHE_ROLLOUT.md.
+  If the kernel does not yet contain these calls, the same hooks can be applied as a manual patch (doc/kernel_content_view.patch for the content view; see the note at its top).
 
-  Then activate the extension and regenerate autoloads as described above.
+  The current rollout (which kernels are already patched) is tracked in /root/bin/doc/SEVENX_VALKEY_CACHE_ROLLOUT.md.
 
-  Composer: `se7enxweb/sevenx_valkey_cache` · PHP )=8.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/sevenx_valkey_cache` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_valkey_cache)
 
   </details>
 
@@ -6641,7 +6927,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Allow internal PHP debugging to be used for a single use of sitelink without the debug output for all calls to sitelink.
 
-  Composer: `se7enxweb/sitelink` · PHP )=8.0 · PHP · Fork of `ezpublishlegacy/sitelink`
+  Composer: `se7enxweb/sitelink` · PHP )=8.0 · PHP · Fork of `ezpublishlegacy/sitelink` · [Packagist](https://packagist.org/packages/se7enxweb/sitelink)
 
   </details>
 
@@ -6655,7 +6941,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   The whole first import, step by step with screenshots: doc/getting-started.md.
 
-  Composer: `se7enxweb/sqliimport` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `lolautruche/sqliimport`
+  Composer: `se7enxweb/sqliimport` · PHP )=8.0 · License: GPL-2.0-only · PHP · Fork of `lolautruche/sqliimport` · [Packagist](https://packagist.org/packages/se7enxweb/sqliimport)
 
   </details>
 
@@ -6669,7 +6955,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   If the (ExtensionSettings) block already exists, just append the second line.
 
-  Composer: `se7enxweb/str_replace` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/str_replace` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/str_replace)
 
   </details>
 
@@ -6679,7 +6965,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   ParadoxPDF uses a java jar : paradoxpdf.jar built uppon Flying Saucer. Flying saucer is An XML/XHTML/CSS 2.1 Rendrer that has a native PDF output. Paradoxpdf.jar is a wrapper jar that can be used from command line. It contains all dependencies.
 
-  Composer: `se7enxweb/styleflasher-paradoxpdf` · PHP )=8.0 · PHP · Fork of `styleflasher/paradoxpdf`
+  Composer: `se7enxweb/styleflasher-paradoxpdf` · PHP )=8.0 · PHP · Fork of `styleflasher/paradoxpdf` · [Packagist](https://packagist.org/packages/se7enxweb/styleflasher-paradoxpdf)
 
   </details>
 
@@ -6701,7 +6987,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Make sure you use Exponential version 5.x (required) or higher.
 
-  Composer: `se7enxweb/swark` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/swark`
+  Composer: `se7enxweb/swark` · PHP )=5.0.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/swark` · [Packagist](https://packagist.org/packages/se7enxweb/swark)
 
   </details>
 
@@ -6723,7 +7009,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Each page also names the features the server cannot offer there.
 
-  Composer: `se7enxweb/xrowextract` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/xrowextract`
+  Composer: `se7enxweb/xrowextract` · PHP )=8.0 · License: GPL-2.0-or-later · PHP · Fork of `brookinsconsulting/xrowextract` · [Packagist](https://packagist.org/packages/se7enxweb/xrowextract)
 
   </details>
 
@@ -6739,7 +7025,7 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   (sqlserver) host = 192.168.0.xxx client charset = UTF-8 port = 1433 tds version = 8.0
 
-  Composer: `se7enxweb/xrowmssql` · PHP )=8.0 · Rich Text Format · Fork of `xrowgmbh/xrowmssql`
+  Composer: `se7enxweb/xrowmssql` · PHP )=8.0 · Rich Text Format · Fork of `xrowgmbh/xrowmssql` · [Packagist](https://packagist.org/packages/se7enxweb/xrowmssql)
 
   </details>
 
@@ -6772,7 +7058,6 @@ Libraries the Exponential kernel and its extensions depend on, and forks 7x keep
 - [MvcMailTiein](https://github.com/se7enxweb/MvcMailTiein) - Repository of the MvcMailTiein project.
 - [MvcTemplateTiein](https://github.com/se7enxweb/MvcTemplateTiein) - Repository of the MvcTemplateTiein project.
 - [netgen-vagrant-ansible-ezpublish](https://github.com/se7enxweb/netgen-vagrant-ansible-ezpublish) - Vagrant setup with Ansible provisioner configured for running Exponential projects.
-- [nusoap](https://github.com/se7enxweb/nusoap) - Advanced Soap Web Service API Library for Exponential (Tested with Exponential 6.0).
 - [oci18n](https://github.com/se7enxweb/oci18n) - Script per aggiornare i file di traduzione di estensioni Exponential usando come sorgente un Google Spreadsheet.
 - [ocsensorapi](https://github.com/se7enxweb/ocsensorapi) - Repository of the ocsensorapi project.
 - [payum-redsys](https://github.com/se7enxweb/payum-redsys) - An open source, community-driven project. Pull requests are very welcome.
