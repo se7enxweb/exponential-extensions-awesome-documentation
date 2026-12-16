@@ -64,38 +64,38 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "AlmaviaCXCalameoBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "AlmaviaCXIbexaRichTextExtraBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "AlmaviaCXIbexaTranslationUiBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "AlmaviaCXRestrictedSiteAccessBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "AlmaviaCXSyllabsBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -120,10 +120,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "automated-translation",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -190,10 +190,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "BcDocumentReaderBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -351,10 +351,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "better-ibexa-admin-ui",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -512,38 +512,38 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "CjwAdminBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "CjwConfigProcessorBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "CjwMultiSiteBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
-},
-{
-"account": "se7enxweb",
-"ambiguous": "weak",
-"list": "platform",
-"name": "CjwPublishToolsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "CjwPublishToolsBundle",
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
 "name": "CjwSummerCampBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -617,10 +617,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "CommentsBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -939,10 +939,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EabCommentBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -953,10 +953,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EabFancyGalleryBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -974,10 +974,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EabImageFilterBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -988,10 +988,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EabRelatedNodesBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -1002,10 +1002,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EabShareButtonsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -1037,31 +1037,31 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EdgarCronBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EdgarEzTFABundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EdgarEzUIAuditBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EdgarEzUICronBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -1079,10 +1079,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EmbedTagBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -1153,6 +1153,41 @@
 "list": "exponential",
 "name": "Execution",
 "why": "fork of an Exponential library (Zeta Components) or legacy extension vendor"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
+"name": "exp-file-mailer-bundle",
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
+"name": "exp-image-variations-bundle",
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
+"name": "exp-response-headers-bundle",
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
+"name": "exp-richtext-field-toolbar-bundle",
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
+"name": "exp-solr-index-extras-bundle",
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2012,6 +2047,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exp_announcement_banner",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exp_app_market",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -2040,7 +2082,28 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exp_attribute_tools",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_attribute_validation",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exp_code",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_content_archive",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -2068,6 +2131,34 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exp_find_index_extras",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_find_relevance",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_image_filters",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_ip_login",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exp_oe_tiptap",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -2082,7 +2173,21 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exp_proxy_purge",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exp_request_shield",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_richtext_inject",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -2109,16 +2214,30 @@
 {
 "account": "se7enxweb",
 "ambiguous": false,
-"list": "platform",
-"name": "ExtendFormBuilderFieldsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"list": "exponential",
+"name": "exp_typography",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_video_facade",
+"why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "ExtendFormBuilderFieldsBundle",
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": "strong",
+"list": "platform",
 "name": "ez-amp-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2129,10 +2248,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ez-class-select-bundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2185,10 +2304,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzAccordionBlockBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -2227,17 +2346,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzBlogBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzCDNBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2297,10 +2416,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzCoreExtraBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2318,24 +2437,24 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzCustomScheduleBlockTemplateBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezdatabasemigrationschema",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezdataflow-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2360,10 +2479,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezdemositemenubundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -2423,10 +2542,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZExceedBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -2451,10 +2570,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezfindsearchenginebundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2486,10 +2605,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezforms-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2507,10 +2626,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzGfmBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -2549,10 +2668,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezidentitymanagementbundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2563,10 +2682,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "eziftttbundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2584,17 +2703,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzLandingPageLayoutsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezlegacy-tools-bundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2612,17 +2731,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezloremipsumbundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzMatrixFieldTypeBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -2640,17 +2759,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezmenubundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezmigrationbundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3123,17 +3242,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzPriceBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpricesbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -3207,10 +3326,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-tools-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -3242,10 +3361,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzQueryTypeBackportBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3256,10 +3375,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzRelatedInverseContentBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -3270,10 +3389,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezrestdemobundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -3312,10 +3431,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezseobundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3333,24 +3452,24 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezsiteaccessmatchers-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezsmartcacheclear-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezsocialloginbundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3403,17 +3522,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzSyliusBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzSystemsPrivacyCookieBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3445,10 +3564,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "eztagsattributetype",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3473,10 +3592,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "eztoolbox",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3504,7 +3623,7 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "ezurlfilterchinese",
-"why": "files: settings/ tree (Exponential extension layout)"
+"why": "topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3515,10 +3634,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzURLTranslatorBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3543,10 +3662,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ezworkflowenginebundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3578,10 +3697,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "EzXmlSitemapBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3606,10 +3725,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "fieldtype-matrix",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3676,10 +3795,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ForlagshusetLegacyIniBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -3907,10 +4026,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "HtmlPdfApiBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4138,10 +4257,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "InlinePdfBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4183,7 +4302,7 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "jdfilter",
-"why": "files: settings/ tree (Exponential extension layout)"
+"why": "topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4243,10 +4362,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "KeyMediaBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -4502,10 +4621,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "LoginByEmailBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4537,17 +4656,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "MasevSettingsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "MatrixFieldTypeBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4607,10 +4726,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "metadata-bundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4792,7 +4911,7 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "mzcategoryselection",
-"why": "files: settings/ tree (Exponential extension layout)"
+"why": "topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4852,10 +4971,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "netgen-toolbar",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4873,31 +4992,31 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenAdminUIBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenAdminUISyliusBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenBirthdayBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenContentTypeListBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -4915,101 +5034,101 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenEnhancedBinaryFileBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenEnhancedSelectionBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenEzFormsBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenEzSocialConnectBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenEzSyliusBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "NetgenHybridApproachBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenInformationCollectionBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenOpenGraphBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenOpenWeatherMapBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenRemoteMediaBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenRichTextDataTypeBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenRSSFeedBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "netgensearchandfilterbundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NetgenSiteAccessRoutesBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -5104,10 +5223,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ngsymfonytools-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -5125,10 +5244,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "Nova-eZPlatform-Bundles",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -5146,136 +5265,136 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZAccelerator",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZAlgoliaSearchEngine",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZCloudinaryBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZEditHelpBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZEnhancedImageAssetBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
 "name": "NovaeZExtraBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZFastlyImageOptimizerBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZFormBuilderMigrationBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZLdapAuthenticatorBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZMailingBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZMaintenanceBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZMenuManagerBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZProtectedContentBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZRssFeedBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZSiteAccessFactoryBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZSlackBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZSolrSearchExtraBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaeZStaticTemplatesBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "NovaFormBuilderBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -5296,7 +5415,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "NtlmBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -6042,10 +6161,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "OpenMagazineBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -6329,10 +6448,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "PageBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -6497,17 +6616,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "product-catalog-date-attribute",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "ProductCategoryBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -6546,17 +6665,17 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "pvrEzCommentBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
 "name": "PvrEzSocialBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -6609,10 +6728,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "remote-media-ibexa",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -7218,10 +7337,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "TagsBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -7323,10 +7442,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiSitemapBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -7358,10 +7477,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "UniqueDatatypesBundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -7393,10 +7512,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "UserProfilingBlockBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -7484,10 +7603,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "Wordpress2Ibexa",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -7638,10 +7757,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": false,
+"ambiguous": "strong",
 "list": "platform",
 "name": "xrowmetadata-bundle",
-"why": "composer type: Symfony bundle"
+"why": "composer type: Symfony bundle; also: topic: exponential-extension"
 },
 {
 "account": "se7enxweb",
@@ -15030,10 +15149,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "BCPageLayoutOverrideTestBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15306,7 +15425,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "BootstrapBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15422,10 +15541,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "CjwPublishToolsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15530,7 +15649,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "DebugBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15618,10 +15737,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EditorialInterfaceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15702,10 +15821,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ez-completion-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15800,17 +15919,17 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ez-performance-measure-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZ-Publish-TextMate-Bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -15961,10 +16080,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzBlogBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16094,10 +16213,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzDebugBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16227,10 +16346,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZExceedBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16360,10 +16479,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eziftttdemobundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16591,17 +16710,17 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezperformanceloggerbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPersistenceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16738,10 +16857,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-AnalyticsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16808,10 +16927,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-frontendeditingbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -16927,10 +17046,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-migrations-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17039,10 +17158,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishSolrDocsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17053,17 +17172,17 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishToolsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishTwitterImportBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17200,10 +17319,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzSqlProfilerBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17312,10 +17431,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzSyliusBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17368,10 +17487,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzTapatalkBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17613,17 +17732,17 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "FetchBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "FieldTypeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17641,10 +17760,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ForumPhp2013DemoBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17746,10 +17865,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "GooglePlusCommentsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17865,17 +17984,17 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "HybridApproachBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
 "ambiguous": false,
 "list": "platform",
 "name": "iftttbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -17952,7 +18071,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "KeyMediaBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18082,10 +18201,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "LiveVotingBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18103,10 +18222,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "MasevSettingsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18285,10 +18404,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "MultiSiteBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18393,7 +18512,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "NetgenIntegerBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18516,10 +18635,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ngsymfonytools-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18817,10 +18936,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwEnhancedRelationListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18834,7 +18953,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "OwEnhancedSelectionBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18845,10 +18964,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwEzFetchAndListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -18887,10 +19006,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwHoneypotBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19135,7 +19254,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "PlatformUITypeListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19447,10 +19566,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "SocialTagsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19499,14 +19618,14 @@
 "ambiguous": false,
 "list": "platform",
 "name": "SummerCamp2013PublicApiBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
 "ambiguous": false,
 "list": "platform",
 "name": "SummerCamp2013RestApiBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19555,7 +19674,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "TapatalkBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19597,7 +19716,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "TestCommandsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19657,24 +19776,24 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiBaseBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiFormsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiSitemapBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -19685,10 +19804,10 @@
 },
 {
 "account": "ezpublishlegacy",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TweetFieldTypeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezpublishlegacy",
@@ -20644,10 +20763,10 @@
 },
 {
 "account": "brookinsconsulting",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "BCPageLayoutOverrideTestBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "brookinsconsulting",
@@ -20994,10 +21113,10 @@
 },
 {
 "account": "brookinsconsulting",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EditorialInterfaceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "brookinsconsulting",
@@ -21204,10 +21323,10 @@
 },
 {
 "account": "brookinsconsulting",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZExceedBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "brookinsconsulting",
@@ -22628,7 +22747,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "TweetFieldTypeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "brookinsconsulting",
@@ -22800,10 +22919,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "BCPageLayoutOverrideTestBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22831,7 +22950,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "BootstrapBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22849,17 +22968,17 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "CjwAdminBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "CjwPublishToolsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22905,10 +23024,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "DebugBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22947,10 +23066,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EabCommentBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22975,10 +23094,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EabShareButtonsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -22999,7 +23118,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "EdgarEzQRCodeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23017,10 +23136,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EditorialInterfaceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23034,7 +23153,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "ExtendingPlatformUIConferenceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23045,10 +23164,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ez-completion-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23066,17 +23185,17 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ez-performance-measure-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZ-Publish-TextMate-Bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23129,10 +23248,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzDebugBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23171,10 +23290,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "eZExceedBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23192,10 +23311,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzGfmBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23206,10 +23325,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzMatrixBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23255,17 +23374,17 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezperformanceloggerbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPersistenceBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23367,10 +23486,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-AnalyticsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23388,10 +23507,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-frontendeditingbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23409,10 +23528,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-migrations-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23430,10 +23549,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ezpublish-tools-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23444,24 +23563,24 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishSolrDocsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishToolsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzPublishTwitterImportBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23500,10 +23619,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzSqlProfilerBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23542,10 +23661,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzSyliusBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23577,10 +23696,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "EzTapatalkBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23612,10 +23731,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "FetchBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23626,10 +23745,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "FieldTypeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23640,17 +23759,17 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ForumPhp2013DemoBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "GieEzToolbarBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23661,10 +23780,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "GooglePlusCommentsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23696,24 +23815,24 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "HybridApproachBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "iftttbundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "import-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23727,7 +23846,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "KeyMediaBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23755,7 +23874,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "LiveVotingBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23780,17 +23899,17 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "MasevSettingsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "MultiSiteBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23885,10 +24004,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "ngsymfonytools-bundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23916,14 +24035,14 @@
 "ambiguous": false,
 "list": "platform",
 "name": "NovaeZExtraBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "NovaeZFOSUserBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23941,10 +24060,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "NovaeZResponsiveImagesBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -23986,7 +24105,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "OpenwidePdfJsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24004,31 +24123,31 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwEnhancedRelationListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "OwEnhancedSelectionBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwEzFetchAndListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "OwHoneypotBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24088,31 +24207,31 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "PlatformUIExtensionSkeletonBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "PlatformUITypeListBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "pvrEzCommentBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
 "ambiguous": false,
 "list": "platform",
 "name": "PvrEzSocialBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24172,10 +24291,10 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "SocialTagsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension; fork of an Exponential library (Zeta Components) or legacy extension vendor"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24203,7 +24322,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "SummerCamp2013PublicApiBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24252,7 +24371,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "TapatalkBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24266,7 +24385,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "TestCommandsBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
@@ -24277,24 +24396,24 @@
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiBaseBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TuteiSitemapBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",
-"ambiguous": "weak",
+"ambiguous": false,
 "list": "platform",
 "name": "TweetFieldTypeBundle",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "ezecosystem",

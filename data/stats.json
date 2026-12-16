@@ -7,43 +7,43 @@
   "ezecosystem": 10,
   "ezpublishlegacy": 653,
   "ezpublishlegacyprojects": 987,
-  "se7enxweb": 654
+  "se7enxweb": 666
  },
  "ambiguous": {
-  "strong": 0,
-  "weak": 167
+  "strong": 104,
+  "weak": 57
  },
  "built": "2026-12-14",
  "lists": {
-  "exponential": 2540,
+  "exponential": 2552,
   "none": 66,
-  "platform": 879
+  "platform": 884
  },
  "primary_by_category": {
   "AI and MCP": 2,
   "Admin UI and editing": 38,
   "Commerce": 23,
-  "Content, datatypes and workflows": 230,
-  "Developer, API and performance": 80,
+  "Content, datatypes and workflows": 232,
+  "Developer, API and performance": 86,
   "Documentation and community": 14,
   "Exponential Layouts": 18,
   "Installers and tooling": 16,
   "Kernel and distributions": 7,
-  "Libraries": 56,
-  "Newsletter and mail": 14,
+  "Libraries": 55,
+  "Newsletter and mail": 16,
   "SDKs and npm packages": 41,
-  "Search and SEO": 35,
-  "Security and users": 39,
+  "Search and SEO": 37,
+  "Security and users": 40,
   "Site packages and site projects": 20,
   "Themes and designs": 20,
   "Velocity and servers": 1
  },
  "primary_by_status": {
-  "approved": 190,
-  "community": 132,
+  "approved": 191,
+  "community": 138,
   "default": 94,
-  "deprecated": 38,
-  "pending": 212,
-  "supported": 82
+  "deprecated": 42,
+  "pending": 187,
+  "supported": 108
  }
 }
