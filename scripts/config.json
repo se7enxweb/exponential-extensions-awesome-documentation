@@ -41,7 +41,7 @@
  "fallback_other": "libraries",
  "intro": "> A curated list of Exponential CMS repositories, extensions and tools: the kernel, Exponential Layouts, Velocity, the SDKs, extensions by area, site packages, designs, installers and tooling. Exponential only: every entry runs on the Exponential kernel.",
  "intro2": "Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every Exponential repository of every 7x account on one outline.",
- "legend_intro": "The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated`, else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.",
+ "legend_intro": "The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated` (or, for a repository whose 20 topics are taken, the `status_overrides` map in scripts/config.json), else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.",
  "whole_list_intro": "The [whole list](WHOLE_LIST.md) shows every public Exponential repository of every 7x GitHub account (se7enxweb, ezpublishlegacyprojects, ezpublishlegacy, brookinsconsulting, ezecosystem and the Exponential organizations) as one outline per account, grouped by category and sorted by name, without pagination.",
  "parent_summaries": {
   "Extensions": "Extensions add features to an Exponential installation: datatypes, workflows, template operators, modules and designs. They install with Composer, from the App Store in the admin, or as a package. The sections below group them by area."
@@ -282,5 +282,9 @@
  "see_also": "Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See [Awesome Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation).",
  "whole_title": "Whole list of Exponential repositories",
  "whole_lead": "Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs.",
- "see_also_whole": "The curated list with summaries and status is the [README](README.md). Platform, Ibexa and Netgen repositories are in the [Awesome Exponential Platform whole list](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md)."
+ "see_also_whole": "The curated list with summaries and status is the [README](README.md). Platform, Ibexa and Netgen repositories are in the [Awesome Exponential Platform whole list](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md).",
+ "status_overrides_note": "Status for a repository whose topics cannot carry the label (GitHub allows 20 topics). Key: owner/name. Used only when no status topic is set.",
+ "status_overrides": {
+  "se7enxweb/exponential": "supported"
+ }
 }
