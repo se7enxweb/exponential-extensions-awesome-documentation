@@ -245,7 +245,7 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [owezxiti](https://github.com/ezpublishlegacy/owezxiti) - This extension provides a XiTi handler for eZ Publish.
 - [OWForm](https://github.com/ezpublishlegacy/OWForm) - Forms enhancement and utils for Exponential.
 - [OWMobile](https://github.com/ezpublishlegacy/OWMobile) - Exponential extension.
-- [OWMultiSite](https://github.com/ezpublishlegacy/OWMultiSite) - Provides multisite features for Exponential )= 4.4.
+- [OWMultiSite](https://github.com/ezpublishlegacy/OWMultiSite) - Provides multisite features for Exponential &gt;= 4.4.
 - [owner](https://github.com/ezpublishlegacy/owner) - Exponential Owner extension.
 - [OWOrFilter](https://github.com/ezpublishlegacy/OWOrFilter) - Provides an object relation(s) filter for fetch functions in Exponential.
 - [OWSimpleDom](https://github.com/ezpublishlegacy/OWSimpleDom) - Provides a simple dom access library for Exponential (simplehtmldom) and bonus features !
