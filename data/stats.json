@@ -16,8 +16,8 @@
  "built": "2026-12-20",
  "lists": {
   "exponential": 2606,
-  "none": 67,
-  "platform": 899
+  "none": 69,
+  "platform": 903
  },
  "primary_by_category": {
   "AI and MCP": 2,
@@ -39,11 +39,10 @@
   "Velocity and servers": 1
  },
  "primary_by_status": {
-  "approved": 190,
-  "community": 139,
+  "approved": 283,
+  "community": 165,
   "default": 97,
-  "deprecated": 42,
-  "pending": 240,
-  "supported": 109
+  "deprecated": 3,
+  "supported": 269
  }
 }

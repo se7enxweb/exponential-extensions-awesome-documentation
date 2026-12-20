@@ -87,7 +87,7 @@ The curated list with summaries and status is the [README](README.md).
 
 ## Status icons
 
-✅ Officially Supported · ☑️ Officially Approved · 🤝 Official Community Project · ⛔ Officially Deprecated · 📦 Installed by default · ⏳ Status pending (no public status label yet)
+✅ Officially Supported · ☑️ Officially Approved · 🤝 Official Community Project · ⛔ Officially Deprecated · 📦 Installed by default
 
 ---
 
