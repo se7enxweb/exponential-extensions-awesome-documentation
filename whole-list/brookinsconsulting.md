@@ -106,7 +106,7 @@ Contents: [Kernel and distributions (1)](#kernel-and-distributions) · [Installe
 - [objectvalidation](https://github.com/brookinsconsulting/objectvalidation) - No description.
 - [orange_delight](https://github.com/brookinsconsulting/orange_delight) - Orange Delight (Design : Package). This package was the winner of the Exponential 3.9 design contest.
 - [OWCalendar](https://github.com/brookinsconsulting/OWCalendar) - Provides an ajax calendar for Exponential.
-- [OWMultiSite](https://github.com/brookinsconsulting/OWMultiSite) - Provides multisite features for Exponential )= 4.4.
+- [OWMultiSite](https://github.com/brookinsconsulting/OWMultiSite) - Provides multisite features for Exponential &gt;= 4.4.
 - [OWOrFilter](https://github.com/brookinsconsulting/OWOrFilter) - Provides an object relation(s) filter for fetch functions in Exponential.
 - [payperdownload](https://github.com/brookinsconsulting/payperdownload) - Framework to set up a pay-per-download workflow in Exponential.
 - [powercontent](https://github.com/brookinsconsulting/powercontent) - No description.

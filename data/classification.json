@@ -346,6 +346,20 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "behat",
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "behat-screenshot-image-driver-cloudinary",
+"why": "fork of a Symfony-side library"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "BehatBundle",
 "why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
 },
@@ -751,6 +765,13 @@
 {
 "account": "se7enxweb",
 "ambiguous": false,
+"list": "platform",
+"name": "cron",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
 "list": "exponential",
 "name": "cryptemail",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
@@ -886,6 +907,13 @@
 "ambiguous": false,
 "list": "platform",
 "name": "doctrine-dbal-schema",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "doctrine-migrations",
 "why": "composer type: Symfony bundle"
 },
 {
@@ -1459,6 +1487,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exponential-app",
+"why": "words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponential-basic-composer-installer",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -1487,6 +1522,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exponential-edge",
+"why": "words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponential-editor-assets",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -1495,6 +1537,13 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "exponential-extensions-awesome-documentation",
+"why": "words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponential-graphql",
 "why": "words: Exponential, eZ Publish, legacy extension"
 },
 {
@@ -1648,6 +1697,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exponential-swift-server",
+"why": "words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponential-velocity",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -1732,7 +1788,301 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exponentialcms-cli",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponentialcms-client",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-ada",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-amiga",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-c",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-cfml",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-clojure",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-cobol",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-cpp",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-cppwinrt",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-crystal",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-d",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-dart",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-dos",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-dotnet",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-elixir",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-fsharp",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-go",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-haiku",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-haskell",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-java",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-julia",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-kotlin",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-lua",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-nim",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-ocaml",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-pascal",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-perl",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-php",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-python",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-qt",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-r",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-ruby",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-rust",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-scala",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-swift",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-tcl",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-typescript",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-vala",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-wasm",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-win32",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-client-zig",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-clients",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -1781,6 +2131,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exponentialcms-duckdb",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponentialcms-edge",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -1803,6 +2160,13 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "exponentialcms-ember",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-example-flutter",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -1866,6 +2230,20 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "exponentialcms-nuxt",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-pg-fdw",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exponentialcms-powershell",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -2054,6 +2432,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "exp_app_connect",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exp_app_market",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -2125,6 +2510,13 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "exp_enhanced_link",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_find",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {
@@ -2416,10 +2808,10 @@
 },
 {
 "account": "se7enxweb",
-"ambiguous": "strong",
+"ambiguous": false,
 "list": "platform",
 "name": "EzCoreExtraBundle",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework; also: topic: exponential-extension"
+"why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
 {
 "account": "se7enxweb",
@@ -2553,13 +2945,6 @@
 "list": "exponential",
 "name": "ezextensions",
 "why": "words: Exponential, eZ Publish, legacy extension"
-},
-{
-"account": "se7enxweb",
-"ambiguous": false,
-"list": "exponential",
-"name": "ezfind",
-"why": "files: ezinfo.php or extension.xml (Exponential extension)"
 },
 {
 "account": "se7enxweb",
@@ -2851,9 +3236,9 @@
 {
 "account": "se7enxweb",
 "ambiguous": false,
-"list": "platform",
+"list": "exponential",
 "name": "ezpedia",
-"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
+"why": "composer type: Exponential extension or package"
 },
 {
 "account": "se7enxweb",
@@ -3795,6 +4180,13 @@
 },
 {
 "account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "fork-exponential",
+"why": "words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
 "ambiguous": "strong",
 "list": "platform",
 "name": "ForlagshusetLegacyIniBundle",
@@ -4030,6 +4422,13 @@
 "list": "platform",
 "name": "HtmlPdfApiBundle",
 "why": "composer type: Symfony bundle; also: topic: exponential-extension"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "htmlpurifier",
+"why": "words: Exponential, eZ Publish, legacy extension"
 },
 {
 "account": "se7enxweb",
@@ -4352,6 +4751,13 @@
 "list": "exponential",
 "name": "jvLogout",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "none",
+"name": "jwt",
+"why": "no rule matched"
 },
 {
 "account": "se7enxweb",
@@ -4744,6 +5150,13 @@
 "list": "platform",
 "name": "mixedfeed",
 "why": "fork of a Symfony-side library"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "monolog-bundle",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",
@@ -5241,6 +5654,13 @@
 "list": "none",
 "name": "notetux-plus-plus",
 "why": "no rule matched"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "notifications",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",
@@ -6548,6 +6968,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "phpstan",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "PierSongs",
 "why": "fork of a Symfony-side library"
 },
@@ -6585,6 +7012,13 @@
 "list": "platform",
 "name": "polyfill-php82",
 "why": "fork of a Symfony-side library"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "polyfill-php84",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
 },
 {
 "account": "se7enxweb",
@@ -6651,6 +7085,13 @@
 },
 {
 "account": "se7enxweb",
+"ambiguous": "weak",
+"list": "platform",
+"name": "psr-http-message-bridge",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony; also: words: Exponential, eZ Publish, legacy extension"
+},
+{
+"account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
 "name": "PsyshBundle",
@@ -6704,6 +7145,13 @@
 "list": "exponential",
 "name": "recaptcha",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "recipes",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
 },
 {
 "account": "se7enxweb",
@@ -6822,6 +7270,13 @@
 "ambiguous": false,
 "list": "platform",
 "name": "sensiolabs-security-checker",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "serializer-pack",
 "why": "words: bundle, eZ Platform, Ibexa, Symfony"
 },
 {
@@ -7262,13 +7717,6 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
-"name": "symfony",
-"why": "words: bundle, eZ Platform, Ibexa, Symfony"
-},
-{
-"account": "se7enxweb",
-"ambiguous": false,
-"list": "platform",
 "name": "symfony-bundle-plugins",
 "why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
 },
@@ -7320,6 +7768,13 @@
 "list": "exponential",
 "name": "syndication",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "synergy",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
 },
 {
 "account": "se7enxweb",
@@ -7387,6 +7842,20 @@
 {
 "account": "se7enxweb",
 "ambiguous": false,
+"list": "platform",
+"name": "test-core",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "test-rest",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
 "list": "exponential",
 "name": "ticketsystem",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
@@ -7404,6 +7873,13 @@
 "list": "exponential",
 "name": "TranslationCacheTiein",
 "why": "fork of an Exponential library (Zeta Components) or legacy extension vendor"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "translations",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",
@@ -7444,6 +7920,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "ts-config-ibexa",
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "TuteiSitemapBundle",
 "why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)"
 },
@@ -7459,7 +7942,7 @@
 "ambiguous": false,
 "list": "platform",
 "name": "Twig",
-"why": "fork of a Symfony-side library"
+"why": "words: bundle, eZ Platform, Ibexa, Symfony"
 },
 {
 "account": "se7enxweb",
@@ -7551,6 +8034,13 @@
 "list": "none",
 "name": "webamp",
 "why": "no rule matched"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "webpack-encore-bundle",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",

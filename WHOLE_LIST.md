@@ -1,6 +1,6 @@
 # Whole list of Exponential repositories
 
-Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-14 by `scripts/build.py`; 2552 repositories in 8 accounts.
+Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-20 by `scripts/build.py`; 2606 repositories in 8 accounts.
 
 The curated list with summaries and status is the [README](README.md). Platform, Ibexa and Netgen repositories are in the [Awesome Exponential Platform whole list](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md).
 
@@ -8,7 +8,7 @@ The curated list with summaries and status is the [README](README.md).
 
 ## Accounts
 
-- [se7enxweb](whole-list/se7enxweb.md) - The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 666 repositories in this list.
+- [se7enxweb](whole-list/se7enxweb.md) - The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 720 repositories in this list.
 - [ezpublishlegacyprojects](whole-list/ezpublishlegacyprojects.md) - Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days. 987 repositories in this list.
 - [ezpublishlegacy](whole-list/ezpublishlegacy.md) - Archive of Exponential legacy extensions and libraries kept by 7x. 653 repositories in this list.
 - [brookinsconsulting](whole-list/brookinsconsulting.md) - Brookins Consulting, the company 7x grew out of: extensions, tools and solutions from many years of Exponential work. 236 repositories in this list.
@@ -19,23 +19,23 @@ The curated list with summaries and status is the [README](README.md).
 
 ## Outline
 
-- **se7enxweb** (666)
+- **se7enxweb** (720)
   - [Kernel and distributions](whole-list/se7enxweb.md#kernel-and-distributions) (7)
   - [Exponential Layouts](whole-list/se7enxweb.md#exponential-layouts) (18)
   - [Velocity and servers](whole-list/se7enxweb.md#velocity-and-servers) (1)
-  - [SDKs and npm packages](whole-list/se7enxweb.md#sdks-and-npm-packages) (41)
+  - [SDKs and npm packages](whole-list/se7enxweb.md#sdks-and-npm-packages) (87)
   - [Installers and tooling](whole-list/se7enxweb.md#installers-and-tooling) (16)
   - [Documentation and community](whole-list/se7enxweb.md#documentation-and-community) (14)
   - [Site packages and site projects](whole-list/se7enxweb.md#site-packages-and-site-projects) (20)
-  - [Content, datatypes and workflows](whole-list/se7enxweb.md#content-datatypes-and-workflows) (232)
-  - [Admin UI and editing](whole-list/se7enxweb.md#admin-ui-and-editing) (38)
+  - [Content, datatypes and workflows](whole-list/se7enxweb.md#content-datatypes-and-workflows) (234)
+  - [Admin UI and editing](whole-list/se7enxweb.md#admin-ui-and-editing) (39)
   - [Commerce](whole-list/se7enxweb.md#commerce) (23)
   - [Newsletter and mail](whole-list/se7enxweb.md#newsletter-and-mail) (16)
-  - [Security and users](whole-list/se7enxweb.md#security-and-users) (40)
+  - [Security and users](whole-list/se7enxweb.md#security-and-users) (42)
   - [Search and SEO](whole-list/se7enxweb.md#search-and-seo) (37)
   - [AI and MCP](whole-list/se7enxweb.md#ai-and-mcp) (2)
   - [Themes and designs](whole-list/se7enxweb.md#themes-and-designs) (20)
-  - [Developer, API and performance](whole-list/se7enxweb.md#developer-api-and-performance) (86)
+  - [Developer, API and performance](whole-list/se7enxweb.md#developer-api-and-performance) (89)
   - [Libraries](whole-list/se7enxweb.md#libraries) (55)
 - **ezpublishlegacyprojects** (987)
   - [Installers and tooling](whole-list/ezpublishlegacyprojects.md#installers-and-tooling) (1)
