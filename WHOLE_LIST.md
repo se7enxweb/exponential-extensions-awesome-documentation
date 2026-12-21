@@ -1,6 +1,6 @@
 # Whole list of Exponential repositories
 
-Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-20 by `scripts/build.py`; 2606 repositories in 8 accounts.
+Every public, non-archived Exponential repository of every GitHub account of 7x and the Exponential project: the kernel line, its extensions, site packages, designs, tools and SDKs. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-21 by `scripts/build.py`; 2606 repositories in 8 accounts.
 
 The curated list with summaries and status is the [README](README.md). Platform, Ibexa and Netgen repositories are in the [Awesome Exponential Platform whole list](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md).
 
