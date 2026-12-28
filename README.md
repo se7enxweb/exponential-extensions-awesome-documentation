@@ -1889,7 +1889,7 @@ Site packages install a complete site with content classes, content and design t
 
   The Exponential package (.ezpkg) of se7enxweb/exp_app_store, the App Store of the administration, for sites installed from packages (the setup wizard, the package servers).
 
-  The payload follows the extension: every release of exp_app_store updates this repository in the same step. The payload is the v1.1.7 release tag tree of exp_app_store.
+  The payload follows the extension: every release of exp_app_store updates this repository in the same step. The payload is the v1.1.11 release tag tree of exp_app_store.
 
   PHP
 
@@ -2311,6 +2311,8 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   exp_enhanced_link is an Exponential 4 datatype implementation of the ngenhancedlink field type. It is ported from the Netgen ibexa-fieldtype-enhanced-link package so that content classes and demo data using ngenhancedlink can be installed and rendered on ...
 
+  The script covers all stored versions in batches (--batch-size, default 500) and can run again without adding a row twice. It never changes a field value or a URL. A link whose URL no longer exists is listed and stays as it is.
+
   Composer: `se7enxweb/exp_enhanced_link` · PHP ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_enhanced_link)
 
   </details>
@@ -2581,7 +2583,7 @@ Datatypes, content classes, workflows, relations, media, forms, calendars, comme
 
   This extension is based on QH Autosave by Quoc-Huy NGUYEN DINH
 
-  {exp_config} {ezscript_require array 'ezjsc::jquery', 'exp::core::shared', 'exp::io', 'exp::autosave'  } Exp.readyfunction $ { var as = new Exp.autosave.AutoSubmit{ form: '#editform', action ...
+  Saving a draft (ezautosave::saveDraft, ::saveDraftPreview) needs the policy ezjscore / call with the function list ezautosave (ezjscore.ini (ezjscServer_ezautosave) Functions()=ezautosave, RequirePolicy=enabled).
 
   Composer: `se7enxweb/ezautosave` · License: GPL-2.0-or-later · PHP · Fork of `ezsystems/ezautosave` · [Packagist](https://packagist.org/packages/se7enxweb/ezautosave)
 
@@ -6453,7 +6455,19 @@ Exponential Intelligence: AI content creation in the editor and Exponential Tron
 
   </details>
 
-- [tron](https://github.com/se7enxweb/tron) - Exponential Tron is The True Blue open MCP server layer of Exponential. stdio and streamable HTTP transports, per-user tokens, Exponential roles and policies, an audit log, and programs loaded by convention. By 7x.
+- [expmcp](https://github.com/se7enxweb/expmcp) - MCP server exposing the Exponential kernel as agent tools.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  An MCP server that exposes the running Exponential kernel as tools for an AI agent. It reports runtime state — resolved configuration, actual content, index contents — which is not derivable from reading the source tree.
+
+  Built on mcp/sdk 0.10, the official PHP SDK of the Model Context Protocol Apache-2.0. It negotiates the MCP protocol versions 2024-11-05, 2025-03-26, 2025-06-18 and 2025-11-25 through initialize a client gets the version it asks for, an unknown one is ...
+
+  Composer: `se7enxweb/expmcp` · PHP ≥ 8.2 below 8.7 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expmcp)
+
+  </details>
+
+- [tron](https://github.com/se7enxweb/tron) - 7x Exponential Tron is "The True Blue" Libre / Free / Open MCP server layer of Exponential. stdio and streamable HTTP transports, per-user tokens, roles and policies, an audit log, and programs loaded by convention.
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
@@ -6488,8 +6502,6 @@ Front-end and admin designs: the media, simple and React themes, the classic and
   The design starter for Exponential 6: the look of the Nexus v2 CJW starter site, ported to plain Exponential template code. It draws the starter content (the CJW starter siteaccesses, English and German) with v2's markup, stylesheets and scripts.
 
   The extension is a global extension ActiveExtensions(). Global are only the custom XML tags settings/content.ini.append.php, the image aliases, the design and the extension's own settings files, so every siteaccess the admin and the online editor ...
-
-  See INSTALL.md to set it up and CHANGELOG.md for the releases.
 
   Composer: `se7enxweb/cjw_themes_jumper` · PHP ≥ 8.0 · License: GPL-2.0-or-later · Smarty · [Packagist](https://packagist.org/packages/se7enxweb/cjw_themes_jumper)
 
@@ -6889,11 +6901,11 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
   Change an existing content object's content class, mapping each attribute of the old class onto one of the new. Works on one object from the administration interface, or on every object of a class from the command line.
 
+  For Exponential Legacy / Exponential 6 on PHP 7.4 and PHP 8.0 to 8.6 (tested in CI on each).
+
   This is a fork of eZChangeclass by Bartek Modzelewski. Two forks of it were in circulation and neither was safe to run here.
 
-  The OpenContent fork fixed that and added guards, but carried its own faults: a conversion that failed part way through was never rolled back, and the batch script could not terminate if an object refused to convert.
-
-  Composer: `se7enxweb/expchangeclass` · PHP ≥ 8.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expchangeclass)
+  Composer: `se7enxweb/expchangeclass` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/expchangeclass)
 
   </details>
 
@@ -7611,11 +7623,11 @@ APIs, template operators, caching backends, database drivers, job queues, import
 
 - [sevenx_smarty](https://github.com/se7enxweb/sevenx_smarty) - Exponential extension which provides for a brand new way to use smarty based template engine templates enhanced with Exponential features for any Exponential compatible installations via a separate extension providing ...
 
-  <details><summary>✅ Officially Supported 📦 Installed by default</summary>
+  <details><summary>✅ Officially Supported</summary>
 
-  Official status: Officially Supported for Exponential 6. Smarty templates are built into Exponential 6.0.15 as a kernel feature; this extension brings the same engine to installations without it.
+  Official status: Officially Supported for Exponential 6. Smarty support is built into the Exponential kernel since Exponential 6.0.15, so this extension is no longer required there; it brings the same engine to installations without the kernel feature.
 
-  Exponential 6.0.15 requires this extension and activates it on every new installation. There the Smarty engine is the kernel's own (lib/smarty, settings/smarty.ini, the .stpl templates of the design fallback), and the extension defers to it: it ships no class ...
+  Smarty support is built into the Exponential kernel since Exponential 6.0.15: the Smarty engine is the kernel's own (lib/smarty with smarty/smarty ^5.9.5, settings/smarty.ini, the .stpl templates of the design fallback).
 
   Composer: `se7enxweb/sevenx_smarty` · PHP ≥ 5.0.0 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/sevenx_smarty)
 
