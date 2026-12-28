@@ -1,10 +1,10 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 720 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 721 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (39)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (42)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (2)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
+Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (39)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (42)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (3)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
 
 ## Kernel and distributions
 
@@ -602,7 +602,8 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 ## AI and MCP
 
 - ✅ [expai](https://github.com/se7enxweb/expai) - Exponential Intelligence An Exponential Powered AI Content Creation Engine for Exponential 6.0.15++.
-- ✅ [tron](https://github.com/se7enxweb/tron) - Exponential Tron is The True Blue open MCP server layer of Exponential.
+- ✅ [expmcp](https://github.com/se7enxweb/expmcp) - MCP server exposing the Exponential kernel as agent tools.
+- ✅ [tron](https://github.com/se7enxweb/tron) - 7x Exponential Tron is "The True Blue" Libre / Free / Open MCP server layer of Exponential.
 
 ## Themes and designs
 

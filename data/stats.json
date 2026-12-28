@@ -7,20 +7,20 @@
   "ezecosystem": 10,
   "ezpublishlegacy": 653,
   "ezpublishlegacyprojects": 987,
-  "se7enxweb": 720
+  "se7enxweb": 721
  },
  "ambiguous": {
   "strong": 103,
   "weak": 58
  },
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "lists": {
-  "exponential": 2606,
+  "exponential": 2607,
   "none": 69,
-  "platform": 914
+  "platform": 919
  },
  "primary_by_category": {
-  "AI and MCP": 2,
+  "AI and MCP": 3,
   "Admin UI and editing": 39,
   "Commerce": 23,
   "Content, datatypes and workflows": 234,
@@ -41,8 +41,8 @@
  "primary_by_status": {
   "approved": 283,
   "community": 165,
-  "default": 97,
+  "default": 96,
   "deprecated": 3,
-  "supported": 269
+  "supported": 270
  }
 }
