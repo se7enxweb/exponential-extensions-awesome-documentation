@@ -1,20 +1,20 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 721 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 722 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (39)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (42)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (3)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
+Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (38)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (44)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (3)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
 
 ## Kernel and distributions
 
 - ✅ [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential : Version 6.0.15-alpha13. Stable release in 2026/Q4. Fund Our Groundbreaking New Modern Work with a GitHub Sponsor ...
-- 🤝 [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - Exponential Basic Platform CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork to use to integreate Exponential 2 ...
+- 🤝 [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - Exponential Basic Platform CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork target to integreate Exponential Basic + ...
 - 🤝 [exponential-kernel-legacy](https://github.com/se7enxweb/exponential-kernel-legacy) - Exponential Kernel (PHP Classes; Private PHP Classes) for Exponential Kernel.
 - 🤝 [exponential-lib-legacy](https://github.com/se7enxweb/exponential-lib-legacy) - Exponential Kernel Libraries (ezdb, ezdbschema, ezdiff, ezfile, ezi18n, ezimage, ezlocale, ezmath, ezpdf, ezsession, ezsoap, eztemplate ...
 - ✅ [exponential-php-floor](https://github.com/se7enxweb/exponential-php-floor) - PHP-version floor metapackage for Exponential 6.0.15+: selects dependency versions that work on each PHP from 7.4 to 8.6.
 - ✅ [exponential-starter](https://github.com/se7enxweb/exponential-starter) - 7x : Exponential Starter Distribution - ESD - The ready to run installation of Exponential 6.0.13 (Fine tuned for SQLite Database Usage ...
-- ⛔ [exponentialbasicplatformlaravel](https://github.com/se7enxweb/exponentialbasicplatformlaravel) - Exponential Basic CMS v2.4.0.0.0.0 alpha fork to use to integreate Exponential 5 Legacy + eZ Platform + Ibexa OSS (Legacy Enabled Versions) ...
+- 🤝 [exponentialbasicplatformlaravel](https://github.com/se7enxweb/exponentialbasicplatformlaravel) - Exponential Basic Larvel CMS v2.4.0.0.0.0 based unstable alpha fork to use to integreate Exponential Basic + Platform + Symfony 8 / Larvel ...
 
 ## Exponential Layouts
 
@@ -450,7 +450,6 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ✅ [ezownerchange](https://github.com/se7enxweb/ezownerchange) - Exponential Extension allowing to reassign the Content Owner in the Admin Interface.
 - ✅ [ezpostgresqlcluster](https://github.com/se7enxweb/ezpostgresqlcluster) - Exponential PostgreSQL cluster Solution for using PostgreSQL as a Database backend.
 - ☑️ [eZRestDebugger](https://github.com/se7enxweb/eZRestDebugger) - Debugger application for Exponential REST interface.
-- 🤝 [ezs3upload](https://github.com/se7enxweb/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's ...
 - ☑️ [ggsysinfo](https://github.com/se7enxweb/ggsysinfo) - Extension for Exponential allowing administrators and developers to have better insight into their working installation.
 - ☑️ [merge](https://github.com/se7enxweb/merge) - Use by going to Admin -&gt; Setup -&gt; Merge objects, and choosing two content objects of the same class with the browse button.
 - ☑️ [mugo_codemirror](https://github.com/se7enxweb/mugo_codemirror) - Exponential extension based solution to allow editing HTML code within content objects with specially designed codemirror content editor.
@@ -522,6 +521,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [bugmebar](https://github.com/se7enxweb/bugmebar) - Exponential extension providing a cookie based pop-up notice.
 - 🤝 [eabresetusersmail](https://github.com/se7enxweb/eabresetusersmail) - CLI script to reset email address of all Exponential users.
 - ✅ [exp_app_connect](https://github.com/se7enxweb/exp_app_connect) - Exponential App Connect: connects an Exponential site to the Exponential App (public OAuth clients, CORS origins, app-link files).
+- ✅ [exp_matrix](https://github.com/se7enxweb/exp_matrix) - Exponential Matrix File Manager: the S3 compatible file storage datatype and bucket file management for Exponential.
 - ✅ [exp_request_shield](https://github.com/se7enxweb/exp_request_shield) - Request-shield for Exponential: a mini web application firewall that decides every request before the kernel starts, with Setup &gt; Request ...
 - ✅ [exp_sso](https://github.com/se7enxweb/exp_sso) - Exponential Single Sign-On: sign in once on a login site, signed in on every site of the group.
 - ✅ [exp_video_facade](https://github.com/se7enxweb/exp_video_facade) - Exponential Video Facade: click-to-load YouTube and Vimeo videos with a local poster, accessible play button and privacy-enhanced player ...
@@ -531,6 +531,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ☑️ [eZGithub](https://github.com/se7enxweb/eZGithub) - This extension allow you to list gists and repositories from GitHub to your Exponential website.
 - ☑️ [ezgpg](https://github.com/se7enxweb/ezgpg) - EZ GPG is an extension which provides simple, transparent, secure (openpgp compatible) encryption and decryption functionality to ...
 - 🤝 [ezopenid](https://github.com/se7enxweb/ezopenid) - OpenId integration extension for Exponential.
+- 🤝 [ezs3upload](https://github.com/se7enxweb/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's ...
 - ☑️ [ezswarm](https://github.com/se7enxweb/ezswarm) - Integration with Swarm server to retrieve user accounts.
 - ✅ [ezwt](https://github.com/se7enxweb/ezwt) - Exponential Website Toolbar - A useful editor control gui frontend control station for content changes on your user websites without ...
 - ✅ [fork-exponential](https://github.com/se7enxweb/fork-exponential) - Fork the official Exponential repositories into a GitHub organization or user account, keep the forks in sync and report ahead/behind ...

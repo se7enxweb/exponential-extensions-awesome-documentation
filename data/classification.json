@@ -1128,6 +1128,13 @@
 },
 {
 "account": "se7enxweb",
+"ambiguous": false,
+"list": "none",
+"name": "email-validator",
+"why": "no rule matched"
+},
+{
+"account": "se7enxweb",
 "ambiguous": "strong",
 "list": "platform",
 "name": "EmbedTagBundle",
@@ -2685,6 +2692,13 @@
 "ambiguous": false,
 "list": "exponential",
 "name": "exp_ip_login",
+"why": "name: Exponential kernel, distribution, SDK or tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
+"name": "exp_matrix",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
 {

@@ -51,7 +51,7 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
 
   </details>
 
-- [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork to use to integreate Exponential 2 Legacy + eZ Platform + Symfony 3.4 Style Dual Kernel Implementation to serve as a reference for future ...
+- [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork target to integreate Exponential Basic + Platform + Symfony 8 Style Dual Kernel Implementation to serve as a reference for future development of ...
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -109,9 +109,9 @@ The Exponential kernel, its libraries and the ready-to-run distributions built o
 
   </details>
 
-- [exponentialbasicplatformlaravel](https://github.com/se7enxweb/exponentialbasicplatformlaravel) - Exponential Basic CMS v2.4.0.0.0.0 alpha fork to use to integreate Exponential 5 Legacy + eZ Platform + Ibexa OSS (Legacy Enabled Versions) + Symfony 7 Style Dual Kernel Implementation using Larvel instead as a basis ...
+- [exponentialbasicplatformlaravel](https://github.com/se7enxweb/exponentialbasicplatformlaravel) - Exponential Basic Larvel CMS v2.4.0.0.0.0 based unstable alpha fork to use to integreate Exponential Basic + Platform + Symfony 8 / Larvel Style Dual Kernel Implementation using Larvel instead as a basis for future ...
 
-  <details><summary>⛔ Officially Deprecated</summary>
+  <details><summary>🤝 Official Community Project</summary>
 
   Exponential Basic is an open-source project to modernize the classic Exponential 2.x CMS, bringing its functionality up-to-date with PHP 8 standards while retaining its simplicity and community-focused design.
 
@@ -397,7 +397,7 @@ Velocity (vc) is the persistent PHP application server of Exponential: pre-warme
 
   Velocity is a PHP web server for real production work. It began as a fork of the Qbix web server engine, and the two projects have since drifted far apart: Velocity keeps the engine's copy-on-write worker model, WebSockets and live dashboard — and your PHP ...
 
-  Current version: v0.0.4.87 (see the Changelog; binaries and packages are attached to each GitHub release).
+  Current version: v0.0.5.1 (see the Changelog; binaries and packages are attached to each GitHub release).
 
   Composer: `se7enxweb/exponential-velocity` · PHP ≥ 8.0 · License: MIT · PHP · Fork of `Qbix/webserver`
 
@@ -4841,14 +4841,6 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   </details>
 
-- [ezs3upload](https://github.com/se7enxweb/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's S3 File Hosting Service.
-
-  <details><summary>🤝 Official Community Project</summary>
-
-  Composer: `se7enxweb/ezs3upload` · PHP ≥ 8.0 · PHP · Fork of `brookinsconsulting/ezs3upload` · [Packagist](https://packagist.org/packages/se7enxweb/ezs3upload)
-
-  </details>
-
 - [ggsysinfo](https://github.com/se7enxweb/ggsysinfo) - Extension for Exponential allowing administrators and developers to have better insight into their working installation.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -5597,6 +5589,22 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
   </details>
 
+- [exp_matrix](https://github.com/se7enxweb/exp_matrix) - Exponential Matrix File Manager: the S3 compatible file storage datatype and bucket file management for Exponential.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Exponential Matrix File Manager. The S3 compatible file storage datatype and bucket file management for Exponential.
+
+  Large files live in a bucket, your content holds their paths, and the site decides who gets them.
+
+  Exponential 6.0.15, PHP 7.4 to 8.6 with curl, JSON, mbstring and SimpleXML, and the extension ezformtoken for the file manager. A bucket at Amazon S3, or another service that speaks the S3 protocol, set as Endpoint: SeaweedFS, RustFS and Versity S3 Gateway ...
+
+  The package is on Packagist. The next steps are in INSTALL.md.
+
+  Composer: `se7enxweb/exp_matrix` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp_matrix)
+
+  </details>
+
 - [exp_request_shield](https://github.com/se7enxweb/exp_request_shield) - Request-shield for Exponential: a mini web application firewall that decides every request before the kernel starts, with Setup &gt; Request shield in the admin.
 
   <details><summary>✅ Officially Supported 📦 Installed by default</summary>
@@ -5706,6 +5714,14 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
   Official status: Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
 
   Composer: `novactive/ezopenid` · License: OSL-3 · PHP · Fork of `Novactive/ezopenid`
+
+  </details>
+
+- [ezs3upload](https://github.com/se7enxweb/ezs3upload) - EZ S3 Upload is a true Exponential extension that provides a simple datatype to upload files directly from a client web browser to Amazon's S3 File Hosting Service.
+
+  <details><summary>🤝 Official Community Project</summary>
+
+  Composer: `se7enxweb/ezs3upload` · PHP ≥ 8.0 · PHP · Fork of `brookinsconsulting/ezs3upload` · [Packagist](https://packagist.org/packages/se7enxweb/ezs3upload)
 
   </details>
 
