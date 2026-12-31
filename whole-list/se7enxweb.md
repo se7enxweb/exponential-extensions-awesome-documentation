@@ -1,14 +1,14 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 722 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 723 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (38)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (44)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (3)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
+Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponential Layouts (18)](#exponential-layouts) · [Velocity and servers (1)](#velocity-and-servers) · [SDKs and npm packages (87)](#sdks-and-npm-packages) · [Installers and tooling (16)](#installers-and-tooling) · [Documentation and community (14)](#documentation-and-community) · [Site packages and site projects (20)](#site-packages-and-site-projects) · [Content, datatypes and workflows (234)](#content-datatypes-and-workflows) · [Admin UI and editing (39)](#admin-ui-and-editing) · [Commerce (23)](#commerce) · [Newsletter and mail (16)](#newsletter-and-mail) · [Security and users (44)](#security-and-users) · [Search and SEO (37)](#search-and-seo) · [AI and MCP (3)](#ai-and-mcp) · [Themes and designs (20)](#themes-and-designs) · [Developer, API and performance (89)](#developer-api-and-performance) · [Libraries (55)](#libraries)
 
 ## Kernel and distributions
 
-- ✅ [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential : Version 6.0.15-alpha13. Stable release in 2026/Q4. Fund Our Groundbreaking New Modern Work with a GitHub Sponsor ...
+- ✅ [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential : Version 6.0.15-alpha13. Stable release in 2026/Q4. Fund the Groundbreaking New, Modern Work with a GitHub Sponsor ...
 - 🤝 [exponential-basic-platform](https://github.com/se7enxweb/exponential-basic-platform) - Exponential Basic Platform CMS v2.4.0.2 Beta / Incomplete / Unstable but is the free software fork target to integreate Exponential Basic + ...
 - 🤝 [exponential-kernel-legacy](https://github.com/se7enxweb/exponential-kernel-legacy) - Exponential Kernel (PHP Classes; Private PHP Classes) for Exponential Kernel.
 - 🤝 [exponential-lib-legacy](https://github.com/se7enxweb/exponential-lib-legacy) - Exponential Kernel Libraries (ezdb, ezdbschema, ezdiff, ezfile, ezi18n, ezimage, ezlocale, ezmath, ezpdf, ezsession, ezsoap, eztemplate ...
@@ -450,6 +450,7 @@ Contents: [Kernel and distributions (7)](#kernel-and-distributions) · [Exponent
 - ✅ [ezownerchange](https://github.com/se7enxweb/ezownerchange) - Exponential Extension allowing to reassign the Content Owner in the Admin Interface.
 - ✅ [ezpostgresqlcluster](https://github.com/se7enxweb/ezpostgresqlcluster) - Exponential PostgreSQL cluster Solution for using PostgreSQL as a Database backend.
 - ☑️ [eZRestDebugger](https://github.com/se7enxweb/eZRestDebugger) - Debugger application for Exponential REST interface.
+- [frontend-config](https://github.com/se7enxweb/frontend-config) - Webpack Encore configuration for the administration interface of Exponential Platform.
 - ☑️ [ggsysinfo](https://github.com/se7enxweb/ggsysinfo) - Extension for Exponential allowing administrators and developers to have better insight into their working installation.
 - ☑️ [merge](https://github.com/se7enxweb/merge) - Use by going to Admin -&gt; Setup -&gt; Merge objects, and choosing two content objects of the same class with the browse button.
 - ☑️ [mugo_codemirror](https://github.com/se7enxweb/mugo_codemirror) - Exponential extension based solution to allow editing HTML code within content objects with specially designed codemirror content editor.

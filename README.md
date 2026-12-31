@@ -4,7 +4,7 @@
 
 Looking for Exponential Platform, Ibexa, eZ Platform or Netgen bundles? See [Awesome Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation).
 
-Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every Exponential repository of every 7x account on one outline.
+Exponential is a PHP content management system with more than twenty years of history, maintained by 7x. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Every entry shows its official status; open an entry to read its summary. The whole list at the end shows every Exponential repository of every 7x account on one outline. An extension for the Exponential kernel carries the GitHub topic [`exponential-extension`](https://github.com/topics/exponential-extension); a Symfony bundle for Exponential Platform carries `exponential-platform-bundle`.
 
 ## Contents
 
@@ -33,13 +33,13 @@ Exponential is a PHP content management system with more than twenty years of hi
 
 The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated` (or, for a repository whose 20 topics are taken, the `status_overrides` map in scripts/config.json), else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.
 
-✅ Officially Supported · ☑️ Officially Approved · 🤝 Official Community Project · ⛔ Officially Deprecated · 📦 Installed by default
+✅ Officially Supported · ☑️ Officially Approved · 🤝 Official Community Project · ⛔ Officially Deprecated · 📦 Installed by default · ⏳ Status pending (no public status label yet)
 
 ## Kernel and distributions
 
 The Exponential kernel, its libraries and the ready-to-run distributions built on it: Exponential 6, its starter and the Basic line. Install the kernel with Composer or with the one-command installer.
 
-- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential : Version 6.0.15-alpha13. Stable release in 2026/Q4. Fund Our Groundbreaking New Modern Work with a GitHub Sponsor Subscription.
+- [exponential](https://github.com/se7enxweb/exponential) - 7x Exponential : Version 6.0.15-alpha13. Stable release in 2026/Q4. Fund the Groundbreaking New, Modern Work with a GitHub Sponsor Subscription.
 
   <details><summary>✅ Officially Supported</summary>
 
@@ -397,7 +397,7 @@ Velocity (vc) is the persistent PHP application server of Exponential: pre-warme
 
   Velocity is a PHP web server for real production work. It began as a fork of the Qbix web server engine, and the two projects have since drifted far apart: Velocity keeps the engine's copy-on-write worker model, WebSockets and live dashboard — and your PHP ...
 
-  Current version: v0.0.5.1 (see the Changelog; binaries and packages are attached to each GitHub release).
+  Current version: v0.0.5.3 (see the Changelog; binaries and packages are attached to each GitHub release).
 
   Composer: `se7enxweb/exponential-velocity` · PHP ≥ 8.0 · License: MIT · PHP · Fork of `Qbix/webserver`
 
@@ -4841,6 +4841,20 @@ The admin interface and editing tools: the admin UI port, the website toolbar, o
 
   </details>
 
+- [frontend-config](https://github.com/se7enxweb/frontend-config) - Webpack Encore configuration for the administration interface of Exponential Platform.
+
+  <details><summary>⏳ Status pending</summary>
+
+  This package builds the Webpack configurations of the Exponential Platform administration interface with Webpack Encore. The installed bundles name their scripts and style sheets in files of their own; the platform collects these files in var/encore/ when the ...
+
+  In an older installation, change this one line in package.json and run the installation again; nothing else has to be changed.
+
+  Always run Encore from the root folder of the project. All paths are relative to it.
+
+  JavaScript
+
+  </details>
+
 - [ggsysinfo](https://github.com/se7enxweb/ggsysinfo) - Extension for Exponential allowing administrators and developers to have better insight into their working installation.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -5591,7 +5605,7 @@ Login, two-factor authentication, single sign-on, captchas, spam protection, the
 
 - [exp_matrix](https://github.com/se7enxweb/exp_matrix) - Exponential Matrix File Manager: the S3 compatible file storage datatype and bucket file management for Exponential.
 
-  <details><summary>✅ Officially Supported</summary>
+  <details><summary>✅ Officially Supported 📦 Installed by default</summary>
 
   Exponential Matrix File Manager. The S3 compatible file storage datatype and bucket file management for Exponential.
 
